@@ -140,73 +140,104 @@
 
 // console.log(student.greet());   // Hi, I am Meera
 
-function Car(brand,model){
-    this.brand=brand;
-    this.model=model;
-};
-const car1=new Car("Suzuki","Maruti");
-const car2=new Car ("Suzuki,","Swift")
-console.log(car1,car2)
+// function Car(brand,model){
+//     this.brand=brand;
+//     this.model=model;
+// };
+// const car1=new Car("Suzuki","Maruti");
+// const car2=new Car ("Suzuki,","Swift")
+// console.log(car1,car2)
 
-// Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
-const car = {
-    brand: "Toyota",
-    model: "Camry",
-    year: 2020
-};
+// // Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
+// const car = {
+//     brand: "Toyota",
+//     model: "Camry",
+//     year: 2020
+// };
 
-console.log(car);
+// console.log(car);
 
-// Add a property whose key contains a space (for example "full name") to the same object and print the object again.
-car["full name"] = "John Doe";
-console.log(car);
+// // Add a property whose key contains a space (for example "full name") to the same object and print the object again.
+// car["full name"] = "John Doe";
+// console.log(car);
 
+
+// // const student = {
+// //     name: "David",
+// //     age: 18,
+// //     course: "CSE"
+// // };
+
+// // student.age = 19;
+// // student["name"] = "David Miller";
+
+// // console.log(student);
+
+// // Create a student object with name, age, and course. Update the age using dot notation and update the name using bracket notation. Print the object before and after the updates.
+// // Create a student object
+// let student = {
+//     name: "Rahul",
+//     age: 20,
+//     course: "Computer Science"
+// };
+
+// // Print object before updates
+// console.log("Before updates:");
+// console.log(student);
+
+// // Update age using dot notation
+// student.age = 21;
+
+// // Update name using bracket notation
+// student["name"] = "Amit";
+
+// // Print object after updates
+// console.log("After updates:");
+// console.log(student);
+
+// // Change the value of the course property to a different course and verify the change by printing only that property.
+// // Update the course property
+// student.course = "Information Technology";
+
+// // Print only the updated course property
+// console.log("Updated Course:", student.course);
 
 // const student = {
-//     name: "David",
+//     name: "Sneha",
 //     age: 18,
 //     course: "CSE"
 // };
 
-// student.age = 19;
-// student["name"] = "David Miller";
+// delete student.age;
+// console.log(student);   // age is removed
 
-// console.log(student);
-
-// Create a student object with name, age, and course. Update the age using dot notation and update the name using bracket notation. Print the object before and after the updates.
-// Create a student object
+// Create a student object with at least three properties. Delete one property using the delete operator and print the object to confirm it was removed.
+// Create a student object with at least three properties
 let student = {
     name: "Rahul",
     age: 20,
-    course: "Computer Science"
+    grade: "A",
+    city: "Pune"
 };
 
-// Print object before updates
-console.log("Before updates:");
-console.log(student);
-
-// Update age using dot notation
-student.age = 21;
-
-// Update name using bracket notation
-student["name"] = "Amit";
-
-// Print object after updates
-console.log("After updates:");
-console.log(student);
-
-// Change the value of the course property to a different course and verify the change by printing only that property.
-// Update the course property
-student.course = "Information Technology";
-
-// Print only the updated course property
-console.log("Updated Course:", student.course);
-
-const student = {
-    name: "Sneha",
-    age: 18,
-    course: "CSE"
-};
-
+// Delete one property using the delete operator
 delete student.age;
-console.log(student);   // age is removed
+delete student.grade;
+
+// Print the object
+console.log(student);
+
+const course = {
+    title: "JavaScript",
+    duration: 30,
+    topics: ["Basics", "Functions", "Scope", "Arrays"],
+    instructor: {
+        name: "Vikram",
+        experience: 12
+    },
+    getInfo: function() {
+        return this.title + " by " + this.instructor.name;
+    }
+};
+
+console.log(course.getInfo());
