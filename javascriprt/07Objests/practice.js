@@ -147,3 +147,16 @@ function Car(brand,model){
 const car1=new Car("Suzuki","Maruti");
 const car2=new Car ("Suzuki,","Swift")
 console.log(car1,car2)
+
+// Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
+const car = {
+    brand: "Toyota",
+    model: "Camry",
+    year: 2020
+};
+
+console.log(car);
+
+// Add a property whose key contains a space (for example "full name") to the same object and print the object again.
+car["full name"] = "John Doe";
+console.log(car);
