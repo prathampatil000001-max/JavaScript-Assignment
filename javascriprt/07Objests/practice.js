@@ -162,16 +162,16 @@ car["full name"] = "John Doe";
 console.log(car);
 
 
-const student = {
-    name: "David",
-    age: 18,
-    course: "CSE"
-};
+// const student = {
+//     name: "David",
+//     age: 18,
+//     course: "CSE"
+// };
 
-student.age = 19;
-student["name"] = "David Miller";
+// student.age = 19;
+// student["name"] = "David Miller";
 
-console.log(student);
+// console.log(student);
 
 // Create a student object with name, age, and course. Update the age using dot notation and update the name using bracket notation. Print the object before and after the updates.
 // Create a student object
@@ -194,3 +194,10 @@ student["name"] = "Amit";
 // Print object after updates
 console.log("After updates:");
 console.log(student);
+
+// Change the value of the course property to a different course and verify the change by printing only that property.
+// Update the course property
+student.course = "Information Technology";
+
+// Print only the updated course property
+console.log("Updated Course:", student.course);
