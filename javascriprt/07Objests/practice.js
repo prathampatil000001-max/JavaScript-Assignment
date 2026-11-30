@@ -130,3 +130,12 @@ console.log(student["favorite subject"]);    // Mathematics
 // When the key comes from a variable
 const key = "name";
 console.log(student[key]);                   
+
+// const student = {
+//     name: "Meera",
+//     greet: function() {
+//         return "Hi, I am " + this.name;
+//     }
+// };
+
+// console.log(student.greet());   // Hi, I am Meera
