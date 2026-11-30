@@ -201,3 +201,12 @@ student.course = "Information Technology";
 
 // Print only the updated course property
 console.log("Updated Course:", student.course);
+
+const student = {
+    name: "Sneha",
+    age: 18,
+    course: "CSE"
+};
+
+delete student.age;
+console.log(student);   // age is removed
