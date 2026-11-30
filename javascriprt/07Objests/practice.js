@@ -241,3 +241,16 @@ const course = {
 };
 
 console.log(course.getInfo());
+
+// Create a product object
+let product = {
+    name: "Laptop",
+    colors: ["Black", "Silver", "White"],
+    manufacturer: {
+        name: "Dell",
+        country: "USA"
+    }
+};
+
+// Print the manufacturer's country
+console.log(product.manufacturer.country);
