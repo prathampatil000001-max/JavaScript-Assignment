@@ -1,48 +1,48 @@
-const person = {
-    name: "John",                    // String
-    age: 25,                         // Number
-    isStudent: true,                 // Boolean
-    hobbies: ["reading", "coding"],  // Array
-    address: {                       // Nested object
-        city: "Delhi",
-        pincode: 110001
-    },
-    greet: function() {              // Method (function)
-        return "Hello, " + this.name;
-    }
-};
+// const person = {
+//     name: "John",                    // String
+//     age: 25,                         // Number
+//     isStudent: true,                 // Boolean
+//     hobbies: ["reading", "coding"],  // Array
+//     address: {                       // Nested object
+//         city: "Delhi",
+//         pincode: 110001
+//     },
+//     greet: function() {              // Method (function)
+//         return "Hello, " + this.name;
+//     }
+// };
 
-console.log(person.name);        // John
-console.log(person.hobbies[0]);  // reading
-console.log(person.address.city);// Delhi
-console.log(person.greet());     // Hello, John
+// console.log(person.name);        // John
+// console.log(person.hobbies[0]);  // reading
+// console.log(person.address.city);// Delhi
+// console.log(person.greet());     // Hello, John
 
-// Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
-const car = {
-    brand: "Toyota",
-    model: "Camry",
-    year: 2020
-};
+// // Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
+// const car = {
+//     brand: "Toyota",
+//     model: "Camry",
+//     year: 2020
+// };
 
-console.log(car);
+// console.log(car);
 
-// Create one object named employee that uses all of the following value types: a string, a number, a boolean, an array, a nested object, and a method. Print the object and also call the method.
-const employee = {
-    name: "Alice",
-    age: 30,
-    isManager: true,
-    skills: ["JavaScript", "Python"],
-    contact: {
-        email: "alice@example.com",
-        phone: "123-456-7890"
-    },
-    introduce: function() {
-        return "Hi, I'm " + this.name + ", and I'm a " + (this.isManager ? "manager" : "developer") + ".";
-    }
-};
+// // Create one object named employee that uses all of the following value types: a string, a number, a boolean, an array, a nested object, and a method. Print the object and also call the method.
+// const employee = {
+//     name: "Alice",
+//     age: 30,
+//     isManager: true,
+//     skills: ["JavaScript", "Python"],
+//     contact: {
+//         email: "alice@example.com",
+//         phone: "123-456-7890"
+//     },
+//     introduce: function() {
+//         return "Hi, I'm " + this.name + ", and I'm a " + (this.isManager ? "manager" : "developer") + ".";
+//     }
+// };
 
-console.log(employee);
-console.log(employee.introduce());
+// console.log(employee);
+// console.log(employee.introduce());
 
 // const student = {
 //     name: "Michael",
@@ -86,16 +86,16 @@ console.log(employee.introduce());
 // console.log(student1);
 // console.log(student2);
 
-function Student( name,age,marks){
-      this.name+name;
-      this.age=age;
-      this.marks=marks;
-};
-const student1=new Student("Ram",16,67)
-const student2=new Student("Pratham",19,99)
+// function Student( name,age,marks){
+//       this.name+name;
+//       this.age=age;
+//       this.marks=marks;
+// };
+// const student1=new Student("Ram",16,67)
+// const student2=new Student("Pratham",19,99)
 
-console.log(student1);
-console.log(student2);
+// console.log(student1);
+// console.log(student2);
 
 // Create a constructor function named Book that accepts two parameters: title and author. Using this constructor, create two book objects and print both objects.
 // function Book(title, author) {  
@@ -115,21 +115,21 @@ console.log(student2);
 // student.course="CSE"
 // console.log(student)
 
- const student={
-    name:"Wlliam",
-    age:22,
-    city:"Delhi"
+//  const student={
+//     name:"Wlliam",
+//     age:22,
+//     city:"Delhi"
 
- };
- console.log(student.city,student.age)
+//  };
+//  console.log(student.city,student.age)
 
 
- console.log(student["age"]);                 // 18
-console.log(student["favorite subject"]);    // Mathematics
+//  console.log(student["age"]);                 // 18
+// console.log(student["favorite subject"]);    // Mathematics
 
-// When the key comes from a variable
-const key = "name";
-console.log(student[key]);                   
+// // When the key comes from a variable
+// const key = "name";
+// console.log(student[key]);                   
 
 // const student = {
 //     name: "Meera",
@@ -139,3 +139,11 @@ console.log(student[key]);
 // };
 
 // console.log(student.greet());   // Hi, I am Meera
+
+function Car(brand,model){
+    this.brand=brand;
+    this.model=model;
+};
+const car1=new Car("Suzuki","Maruti");
+const car2=new Car ("Suzuki,","Swift")
+console.log(car1,car2)
