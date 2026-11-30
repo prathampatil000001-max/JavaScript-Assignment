@@ -160,3 +160,37 @@ console.log(car);
 // Add a property whose key contains a space (for example "full name") to the same object and print the object again.
 car["full name"] = "John Doe";
 console.log(car);
+
+
+const student = {
+    name: "David",
+    age: 18,
+    course: "CSE"
+};
+
+student.age = 19;
+student["name"] = "David Miller";
+
+console.log(student);
+
+// Create a student object with name, age, and course. Update the age using dot notation and update the name using bracket notation. Print the object before and after the updates.
+// Create a student object
+let student = {
+    name: "Rahul",
+    age: 20,
+    course: "Computer Science"
+};
+
+// Print object before updates
+console.log("Before updates:");
+console.log(student);
+
+// Update age using dot notation
+student.age = 21;
+
+// Update name using bracket notation
+student["name"] = "Amit";
+
+// Print object after updates
+console.log("After updates:");
+console.log(student);
