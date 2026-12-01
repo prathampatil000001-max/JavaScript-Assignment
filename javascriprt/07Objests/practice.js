@@ -213,19 +213,19 @@
 
 // Create a student object with at least three properties. Delete one property using the delete operator and print the object to confirm it was removed.
 // Create a student object with at least three properties
-let student = {
-    name: "Rahul",
-    age: 20,
-    grade: "A",
-    city: "Pune"
-};
+// let student = {
+//     name: "Rahul",
+//     age: 20,
+//     grade: "A",
+//     city: "Pune"
+// };
 
-// Delete one property using the delete operator
-delete student.age;
-delete student.grade;
+// // Delete one property using the delete operator
+// delete student.age;
+// delete student.grade;
 
 // Print the object
-console.log(student);
+// console.log(student);
 
 const course = {
     title: "JavaScript",
@@ -263,3 +263,28 @@ let person = {
     }
 };
 console.log(person.getFullName());
+
+// Add another method named isAdult that checks whether this.age is 18 or above and returns true or false. Test the method with different age va
+
+let person2 = {
+    firstName: "Alice",
+    lastName: "Smith",
+    age: 20,
+    isAdult: function() {
+        return this.age >= 18;
+    }
+};
+console.log(person2.isAdult());
+
+
+// Create a student object with at least four properties. Use a for...in loop to print only the values (not the keys) of all properties.
+let student = {
+    name: "Rahul",
+    age: 20,
+    grade: "A",
+    city: "Pune"
+};
+
+for (let key in student) {
+    console.log(student[key]);
+}
