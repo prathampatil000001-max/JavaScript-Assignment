@@ -243,14 +243,14 @@ const course = {
 console.log(course.getInfo());
 
 // Create a product object
-let product = {
-    name: "Laptop",
-    colors: ["Black", "Silver", "White"],
-    manufacturer: {
-        name: "Dell",
-        country: "USA"
-    }
-};
+// let product = {
+//     name: "Laptop",
+//     colors: ["Black", "Silver", "White"],
+//     manufacturer: {
+//         name: "Dell",
+//         country: "USA"
+//     }
+// };
 
 // Print the manufacturer's country
 console.log(product.manufacturer.country);
@@ -301,11 +301,11 @@ for (let key in student) {
 // }
 
 // Write a for...in loop that counts how many properties the object has and prints the total count at the end.
-let propertyCount = 0;
-for (let key in student) {
-    propertyCount++;
-}
-console.log("Total properties:", propertyCount);
+// let propertyCount = 0;
+// for (let key in student) {
+//     propertyCount++;
+// }
+// console.log("Total properties:", propertyCount);
 
 
 // const student = {
@@ -322,3 +322,15 @@ console.log("Total properties:", propertyCount);
 // for (let key in student.address) {
 //     console.log(key + ":", student.address[key]);
 // }
+
+
+// Create a product object that contains: name, an array of available colors, and a nested manufacturer object with name and country. Print the manufacturer’s country.
+// let product = {
+//     name: "Laptop",
+//     colors: ["Black", "Silver", "White"],
+//     manufacturer: {
+//         name: "Dell",
+//         country: "USA"
+//     }
+// };
+// console.log(product.colors[1]);
