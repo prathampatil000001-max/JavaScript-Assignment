@@ -334,3 +334,8 @@ for (let key in student) {
 //     }
 // };
 // console.log(product.colors[1]);
+// Add a method named getDetails to the product object that returns a string combining the product name and manufacturer name. Call the method and print the result.
+product.getDetails = function() {
+    return this.name + " by " + this.manufacturer.name;
+};
+console.log(product.getDetails());
