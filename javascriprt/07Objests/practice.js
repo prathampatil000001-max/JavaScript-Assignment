@@ -288,3 +288,14 @@ let student = {
 for (let key in student) {
     console.log(student[key]);
 }
+
+// const student = {
+//     name: "Karan",
+//     age: 18,
+//     course: "CSE"
+// };
+
+// // Using for...in
+// for (let key in student) {
+//     console.log(key + ":", student[key]);
+// }
