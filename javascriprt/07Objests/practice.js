@@ -299,3 +299,10 @@ for (let key in student) {
 // for (let key in student) {
 //     console.log(key + ":", student[key]);
 // }
+
+// Write a for...in loop that counts how many properties the object has and prints the total count at the end.
+let propertyCount = 0;
+for (let key in student) {
+    propertyCount++;
+}
+console.log("Total properties:", propertyCount);
