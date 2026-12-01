@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter</title>
+    <style>
+        body {
+            text-align: center;
+            margin-top: 100px;  
+        }
+        h1 {
+            font-size: 50px;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="count">0</h1>
+    <button id="inc">+</button>
+    <button id="dec">-</button>
+    <button id="reset">Reset</button>
+    <script>
+        let count = 0;
+        let number = document.getElementById("count");
+        let inc = document.getElementById("inc");
+        let dec = document.getElementById("dec");
+        inc.addEventListener("click", function() {
+            count++;
+            number.textContent = count;
+        });
+
+        dec.addEventListener("click", function() {
+        if (count > 0) {
+            count--;
+            number.innerText = count;
+            }
+        else {
+            alert("Counter cannot go below 0!");
+            }
+        });
+        let reset = document.getElementById("reset");
+        reset.addEventListener("click", function() {
+            count = 0;
+            number.textContent = count;
+        });
+    </script>
+</body>
+</html>
