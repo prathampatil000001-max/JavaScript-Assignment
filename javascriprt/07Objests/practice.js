@@ -254,3 +254,12 @@ let product = {
 
 // Print the manufacturer's country
 console.log(product.manufacturer.country);
+// Create a person object with properties firstName and lastName. Add a method called getFullName that returns the full name using this. Call the method and print the result.
+let person = {
+    firstName: "John",
+    lastName: "Doe",
+    getFullName: function() {
+        return this.firstName + " " + this.lastName;
+    }
+};
+console.log(person.getFullName());
