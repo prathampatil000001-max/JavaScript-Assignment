@@ -306,3 +306,19 @@ for (let key in student) {
     propertyCount++;
 }
 console.log("Total properties:", propertyCount);
+
+
+// const student = {
+//     name: "Robert",
+//     address: {
+//         city: "Mumbai",
+//         pincode: 400001
+//     }
+// };
+
+// console.log(student.address.city);   // Mumbai
+
+// // Looping through the nested object
+// for (let key in student.address) {
+//     console.log(key + ":", student.address[key]);
+// }
