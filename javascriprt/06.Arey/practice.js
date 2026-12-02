@@ -654,455 +654,468 @@
 //         }
 //     }
 
-//     console.log("All marks valid");
-// }
-// catch (e) {
-//     console.log("Error:", e);
-// }
-// finally {
-//     console.log("Validation complete");
-// }
-// try {
-//     console.log("Hello");
-// }
-// catch (e) {
-//     console.log("Error");
-// }
+// //     console.log("All marks valid");
+// // }
+// // catch (e) {
+// //     console.log("Error:", e);
+// // }
+// // finally {
+// //     console.log("Validation complete");
+// // }
+// // try {
+// //     console.log("Hello");
+// // }
+// // catch (e) {
+// //     console.log("Error");
+// // }
 
-// try {
-//     throw "Error in try";
-// }
-// catch (e) {
-//     console.log("Caught:", e);
-// }
-// finally {
-//     console.log("Completed");
-// }
+// // try {
+// //     throw "Error in try";
+// // }
+// // catch (e) {
+// //     console.log("Caught:", e);
+// // }
+// // finally {
+// //     console.log("Completed");
+// // }
 
-// const greet = (name = "Guest") => {
-//     console.log("Hello " + name);
-// };
+// // const greet = (name = "Guest") => {
+// //     console.log("Hello " + name);
+// // };
 
-// greet();      // Hello Guest
-// greet("Arjun"); // Hello Arjun
+// // greet();      // Hello Guest
+// // greet("Arjun"); // Hello Arjun
 
-// const student = {
-//     name: "Yashvi",
-//     show: function () {
-//         console.log(this.name);
-//     }
-// };
+// // const student = {
+// //     name: "Yashvi",
+// //     show: function () {
+// //         console.log(this.name);
+// //     }
+// // };
 
-// student.show(); // "Yashvi"
+// // student.show(); // "Yashvi"
 
-// const student = {
-//     name: "Yashvi",
-//     show: () => {
-//         console.log(this.name);
-//     }
-// };
+// // const student = {
+// //     name: "Yashvi",
+// //     show: () => {
+// //         console.log(this.name);
+// //     }
+// // };
 
-// student.show(); // undefined
+// // student.show(); // undefined
 
-// const obj = {
-//     a: 10,
-//     fn: () => {
-//         console.log(this.a);
-//     }
-// };
-// obj.fn();
-// function Person() {
-//     this.age = 18;
+// // const obj = {
+// //     a: 10,
+// //     fn: () => {
+// //         console.log(this.a);
+// //     }
+// // };
+// // obj.fn();
+// // function Person() {
+// //     this.age = 18;
 
-//     setInterval(function () {
-//         console.log(this.age);
-//     }, 1000);
-// }
-
-// new Person();
-
-// function Person() {
-//     this.age = 18;
-
-//     setInterval(() => {
-//         console.log(this.age);
-//     }, 1000);
-// }
+// //     setInterval(function () {
+// //         console.log(this.age);
+// //     }, 1000);
+// // }
 
 // // new Person();
 
-// // const greet = (name = "Guest") => {
-// //     console.log("Hello " + name);
-// // };
+// // function Person() {
+// //     this.age = 18;
 
-// // greet();      // Hello Guest
-// // greet("Arjun"); // Hello Arjun
+// //     setInterval(() => {
+// //         console.log(this.age);
+// //     }, 1000);
+// // }
 
-// // const greet = (name = "Guest") => {
-// //     console.log("Hello " + name);
-// // };
+// // // new Person();
 
-// // greet();      // Hello Guest
-// // greet("Arjun"); // Hello Arjun
+// // // const greet = (name = "Guest") => {
+// // //     console.log("Hello " + name);
+// // // };
 
-// const students = ["Jenil", "Mahir", "Priyesha"];
-// console.log(students[0]); // Jenil
-// console.log(students[2]); // Priyesha
+// // // greet();      // Hello Guest
+// // // greet("Arjun"); // Hello Arjun
 
-// let arr=[1,2,3,4,5,6,7,];
-// console.log(arr.slice(1,6).arr)
+// // // const greet = (name = "Guest") => {
+// // //     console.log("Hello " + name);
+// // // };
 
-// var nums = [10, 20, 30, 40, 50];
-// var part = nums.slice(1, 4);
-// console.log(part); // [20, 30, 40]
-// console.log(nums); // Original stays same
+// // // greet();      // Hello Guest
+// // // greet("Arjun"); // Hello Arjun
 
+// // const students = ["Jenil", "Mahir", "Priyesha"];
+// // console.log(students[0]); // Jenil
+// // console.log(students[2]); // Priyesha
 
-// // 13. splice()
-// // Modifies the array by removing or inserting elements.
+// // let arr=[1,2,3,4,5,6,7,];
+// // console.log(arr.slice(1,6).arr)
 
-// // var arre = [10, 20, 30, 40];
-// // arre.splice(1, 2);
-// // console.log(arre); // [10, 40]
-
-// // var arrey = [1, 4, 5];
-// // arrey.splice(1, 0, 2, 3);
-// // console.log(arrey); // [1, 2, 3, 4, 5]
-
-// // let nums = [1,2,3,4]
-// // nums.push(5)
-// // console.log(nums)
-// // nums.unshift(0)
-// // console.log(nums)
-
-// let numst = [1, 2, 3, 4, 5];
-
-// numst.unshift(0);
-
-// console.log(numst);
-
-// let arrh = [100, 200, 300, 400, 500];
-
-// arrh.pop();
-
-// console.log(arrh);
-
-// let arrd = [100, 200, 300, 400, 500];
-
-// arrd.shift();
-
-// console.log(arrd);
-
-// // const names = ["Jenil", "Mahir", "Arjun"];
-// // console.log(names.indexOf("Mahir")); // 1
-// // console.log(names.indexOf("Krishna")); // -1
-
-// var arrj = [10, 20, 30, 40];
-// arrj.splice(1, 2);
-// console.log(arrj); // [10, 40]
-
-// // Start with ["Jenil", "Mahir", "Arjun"]. Use splice() to insert "Krishna" between Jenil and Mahir
-// // let arrj = ["Jenil", "Mahir", "Arjun"];
-
-// // arrj.splice(1, 0, "Krishna");
-
-// // console.log(arrj);
+// // var nums = [10, 20, 30, 40, 50];
+// // var part = nums.slice(1, 4);
+// // console.log(part); // [20, 30, 40]
+// // console.log(nums); // Original stays same
 
 
-// let arrr = [10, 20, 30, 40, 50];
+// // // 13. splice()
+// // // Modifies the array by removing or inserting elements.
 
-// arrr.splice(1, 2, 100);
+// // // var arre = [10, 20, 30, 40];
+// // // arre.splice(1, 2);
+// // // console.log(arre); // [10, 40]
+
+// // // var arrey = [1, 4, 5];
+// // // arrey.splice(1, 0, 2, 3);
+// // // console.log(arrey); // [1, 2, 3, 4, 5]
+
+// // // let nums = [1,2,3,4]
+// // // nums.push(5)
+// // // console.log(nums)
+// // // nums.unshift(0)
+// // // console.log(nums)
+
+// // let numst = [1, 2, 3, 4, 5];
+
+// // numst.unshift(0);
+
+// // console.log(numst);
+
+// // let arrh = [100, 200, 300, 400, 500];
+
+// // arrh.pop();
+
+// // console.log(arrh);
+
+// // let arrd = [100, 200, 300, 400, 500];
+
+// // arrd.shift();
+
+// // console.log(arrd);
+
+// // // const names = ["Jenil", "Mahir", "Arjun"];
+// // // console.log(names.indexOf("Mahir")); // 1
+// // // console.log(names.indexOf("Krishna")); // -1
+
+// // var arrj = [10, 20, 30, 40];
+// // arrj.splice(1, 2);
+// // console.log(arrj); // [10, 40]
+
+// // // Start with ["Jenil", "Mahir", "Arjun"]. Use splice() to insert "Krishna" between Jenil and Mahir
+// // // let arrj = ["Jenil", "Mahir", "Arjun"];
+
+// // // arrj.splice(1, 0, "Krishna");
+
+// // // console.log(arrj);
 
 
-// console.log(arrr);
+// // let arrr = [10, 20, 30, 40, 50];
 
-// // let arrv = [10, 20, 30, 40, 50];
+// // arrr.splice(1, 2, 100);
 
-// // arrv.splice(1, 2, 100);
 
-// // console.log(arrdv);
+// // console.log(arrr);
 
-// // Convert an array of your 4 favorite movies into a string using toString() and print it.
-// let movies = ["Avatar", "Titanic", "Inception", "Avengers"];
+// // // let arrv = [10, 20, 30, 40, 50];
 
-// let result = movies.toString();
+// // // arrv.splice(1, 2, 100);
 
-// console.log(result);
+// // // console.log(arrdv);
 
-// // How is toString() different from join()? Give one advantage of each.
-// // let fruits = ["Apple", "Banana", "Mango"];
+// // // Convert an array of your 4 favorite movies into a string using toString() and print it.
+// // let movies = ["Avatar", "Titanic", "Inception", "Avengers"];
 
-// // console.log(fruits.toString());
+// // let result = movies.toString();
 
-// // Create an array of 6 fruits. Find the index of a fruit that exists and one that does not exist using indexOf().
+// // console.log(result);
 
-// // let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes", "Pineapple"];
+// // // How is toString() different from join()? Give one advantage of each.
+// // // let fruits = ["Apple", "Banana", "Mango"];
 
-// // console.log(fruits.indexOf("Mango"));
-// // console.log(fruits.indexOf("Watermelon"));
+// // // console.log(fruits.toString());
 
-// // What will indexOf() return if the element appears more than once? Write a short code to demonstrate.
+// // // Create an array of 6 fruits. Find the index of a fruit that exists and one that does not exist using indexOf().
+
+// // // let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes", "Pineapple"];
+
+// // // console.log(fruits.indexOf("Mango"));
+// // // console.log(fruits.indexOf("Watermelon"));
+
+// // // What will indexOf() return if the element appears more than once? Write a short code to demonstrate.
+// // // let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange"];
+
+// // // console.log(fruits.indexOf("Mango"));
+
+// // // let arrm = [100, "Hello", true, null];
+
+// // // console.log(arrm);
+
+// // // let arrc = [100, "Hello", true, null];
+
+// // // console.log(typeof arrc[0]);
+// // // console.log(typeof arrc[1]);
+// // // console.log(typeof arrc[2]);
+// // // console.log(typeof arrc[3]);
+
+
+// // // const matrix = [
+// // //     [1, 2],
+// // //     [3, 4],
+// // //     [5, 6]
+// // // ];
+// // // console.log(matrix[2][1]); // 6
+
+// // // // # Create a 3×3 matrix
+// // // matrix = [
+// // //     [1, 2, 3],
+// // //     [4, 5, 6],
+// // //     [7, 8, 9]
+// // // ]
+
+// // // // # Print element at row index 1, column index 2
+// // // print(matrix[1][2])
+
+
+// // // const marks=[
+// // //     [85, 90, 92], // Jenil
+// // //     [70, 75, 80], // Arjun
+// // //     [88, 82, 89]  // Krishna
+// // // ];
+
+// // // for (let i = 0; i < marks.length; i++) {
+// // //     const studentMarks = marks[i];
+// // //     const total = studentMarks[0] + studentMarks[1] + studentMarks[2];
+// // //     const avg = total / 3;
+// // //     console.log("Student " + (i + 1) + " average: " + avg);
+// // // }
+
+// // // const marks = [
+// // //     [85, 90, 92], // Jenil
+// // //     [70, 75, 80], // Arjun
+// // //     [88, 82, 89]  // Krishna
+// // // ];
+// // // marks.push([84,64,75])
+// // // for (let i = 0; i < marks.length; i++) {
+// // //     const studentMarks = marks[i];
+// // //     const total = studentMarks[0] + studentMarks[1] + studentMarks[2];
+// // //     const avg = total / 3;
+// // //     console.log("Student " + (i + 1) + " average: " + avg+"getting a total Marks"+total);
+// // // }
+
+// // // Create an array of 5 marks
+// // let markss = [85, 90, 75, 95, 80];
+
+// // // Calculate highest and lowest marks
+// // let highest = Math.max(...markss);
+// // let lowest = Math.min(...markss);
+
+// // // Calculate sum
+// // let sum = 0;
+
+// // for (let i = 0; i < marks.length; i++) {
+// //     sum += markss[i];
+// // }
+
+// // // Calculate average
+// // let average = sum / markss.length;
+
+// // // Display results
+// // console.log("Highest Marks:", highest);
+// // console.log("Lowest Marks:", lowest);
+// // console.log("Sum of Marks:", sum);
+// // console.log("Average Marks:", average);
+
+
+// // // Create an array
+// // let studentts = ["Rahul", "Priya", "Amit", "Neha"];
+
+// // // Insert Krishna at the beginning
+// // studentts.unshift("Krishna");
+
+// // // Display the updated array
+// // console.log(studentts);
+
+// // const students = ["Jenil", "Mahir", "Priyesha"];
+// // console.log(students[0]); // Jenil
+// // console.log(students[2]); // Priyesha
+
+
+// // const arr =[10,20,30,40];
+// // console.log(arr.unshift(-5))
+// // console.log(arr)
+
+// // let arr=[10,20,30,10];
+
+// // console.log(arr.shift());
+// // console.log(arr.shift());
+// // console.log(arr.shift());
+// // console.log(arr)
+
+// // const arr =[10,20,30,40,50,30];
+// // console.log(arr.lastIndexOf(30));
+// // console.log(arr.lastIndexOf(20))
+
+// // let fruits = ["Banana", "Mango", "Orange"];
+
+// // fruits.unshift("Apple", "Grapes", "Pineapple");
+
+// // console.log(fruits);
+
+// // let cities = ["Ahmedabad", "Mumbai", "Delhi", "Jaipur"];
+
+// // let removedCity = cities.shift();
+// // console.log("Removed City:", removedCity);
+
+// // console.log("Remaining Cities:", cities);
+
+// // let customers = ["Rahul", "Amit", "Priya"];
+
+// // let servedCustomer = customers.shift();
+
+// // console.log("Served:", servedCustomer);
+// // console.log("Remaining:", customers);
+
+// // let actions = ["Open File", "Edit File", "Save File"];
+
+// // let undoAction = actions.pop();
+
+// // console.log("Undo Action:", undoAction);
+// // console.log("Remaining Actions:", actions);
+
+// // let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes", "Papaya"];
+
+// // let result1 = fruits.indexOf("Mango");
+
+// // let result2 = fruits.indexOf("Watermelon");
+
+// // console.log("Index of Mango:", result1);
+// // console.log("Index of Watermelon:", result2);
+
+// // let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange"];
+
+// // // Find the index of Mango
+// // let result = fruits.indexOf("Mango");
+
+// // console.log("Index of Mango:", result);
+
+
+// // let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange", "Mango"];
+
+// // // Find the last occurrence of Mango
+// // let result = fruits.lastIndexOf("Mango");
+
+// // console.log("Last index of Mango:", result);
+
 // // let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange"];
 
 // // console.log(fruits.indexOf("Mango"));
 
-// // let arrm = [100, "Hello", true, null];
+// // let friends = ["Rahul", "Amit", "Priya", "Neha"];
 
-// // console.log(arrm);
-
-// // let arrc = [100, "Hello", true, null];
-
-// // console.log(typeof arrc[0]);
-// // console.log(typeof arrc[1]);
-// // console.log(typeof arrc[2]);
-// // console.log(typeof arrc[3]);
-
-
-// // const matrix = [
-// //     [1, 2],
-// //     [3, 4],
-// //     [5, 6]
-// // ];
-// // console.log(matrix[2][1]); // 6
-
-// // // # Create a 3×3 matrix
-// // matrix = [
-// //     [1, 2, 3],
-// //     [4, 5, 6],
-// //     [7, 8, 9]
-// // ]
-
-// // // # Print element at row index 1, column index 2
-// // print(matrix[1][2])
-
-
-// // const marks=[
-// //     [85, 90, 92], // Jenil
-// //     [70, 75, 80], // Arjun
-// //     [88, 82, 89]  // Krishna
-// // ];
-
-// // for (let i = 0; i < marks.length; i++) {
-// //     const studentMarks = marks[i];
-// //     const total = studentMarks[0] + studentMarks[1] + studentMarks[2];
-// //     const avg = total / 3;
-// //     console.log("Student " + (i + 1) + " average: " + avg);
+// // if (friends.includes("Priya")) {
+// //     console.log("Name is present");
+// // } else {
+// //     console.log("Name is not present");
 // // }
 
-// // const marks = [
-// //     [85, 90, 92], // Jenil
-// //     [70, 75, 80], // Arjun
-// //     [88, 82, 89]  // Krishna
-// // ];
-// // marks.push([84,64,75])
-// // for (let i = 0; i < marks.length; i++) {
-// //     const studentMarks = marks[i];
-// //     const total = studentMarks[0] + studentMarks[1] + studentMarks[2];
-// //     const avg = total / 3;
-// //     console.log("Student " + (i + 1) + " average: " + avg+"getting a total Marks"+total);
-// // }
+// // Sort an array of 5 student names alphabetically and print the result.
+// let students = ["Rahul", "Amit", "Priya", "Neha", "Karan"];
 
-// // Create an array of 5 marks
-// let markss = [85, 90, 75, 95, 80];
+// students.sort();
 
-// // Calculate highest and lowest marks
-// let highest = Math.max(...markss);
-// let lowest = Math.min(...markss);
+// console.log("Student names in alphabetical order:");
 
-// // Calculate sum
-// let sum = 0;
+// console.log(students);
 
-// for (let i = 0; i < marks.length; i++) {
-//     sum += markss[i];
-// }
+// // Create an array of numbers [40, 100, 5, 25] and sort it. Why is the result incorrect? Explain.
 
-// // Calculate average
-// let average = sum / markss.length;
+// let numbers = [40, 100, 5, 25];
 
-// // Display results
-// console.log("Highest Marks:", highest);
-// console.log("Lowest Marks:", lowest);
-// console.log("Sum of Marks:", sum);
-// console.log("Average Marks:", average);
+// numbers.sort();
 
+// console.log(numbers);
 
-// // Create an array
-// let studentts = ["Rahul", "Priya", "Amit", "Neha"];
+// var subjects = ["HTML", "CSS", "JavaScript"];
+// var s = subjects.join(" - ");
+// console.log(s); // HTML - CSS - JavaScript
 
-// // Insert Krishna at the beginning
-// studentts.unshift("Krishna");
+// const arr= [10 ,20,30,40];
+// let str=arr.join("---");
+// console.log(str)
+// // Convert an array of 4 programming languages into a string separated by " | ".
 
-// // Display the updated array
-// console.log(studentts);
+// let languages=["Hindi","English","Geo","Math----|"];
+// let strr=languages.join("----|-----");
+// console.log(strr)
 
-// const students = ["Jenil", "Mahir", "Priyesha"];
-// console.log(students[0]); // Jenil
-// console.log(students[2]); // Priyesha
+// var arr1 = [1, 2];
+// var arr2 = [3, 4];
+// var result = arr1.concat(arr2);
+// console.log(result); // [1, 2, 3, 4]
 
+// // Create two arrays of numbers and combine them using concat(). Print the new array and both original arrays.
+// let array1 = [1, 2, 3];
+// let array2 = [4, 5, 6];
+// let combinedArray = array1.concat(array2);
+// console.log("Combined Array:", combinedArray);
+// console.log("Original Array 1:", array1);
+// console.log("Original Array 2:", array2);
+// // Can you combine more than two arrays using a single concat() call? Write an example.
 
-// const arr =[10,20,30,40];
-// console.log(arr.unshift(-5))
-// console.log(arr)
+// let array3 = [7, 8, 9];
+// let combinedArray2 = array1.concat(array2, array3);
+// console.log("Combined Array 2:", combinedArray2);
 
-// let arr=[10,20,30,10];
 
-// console.log(arr.shift());
-// console.log(arr.shift());
-// console.log(arr.shift());
-// console.log(arr)
+// var arre = [1, 2, 3];
+// console.log(arre.toString()); // "1,2,3"
 
-// const arr =[10,20,30,40,50,30];
-// console.log(arr.lastIndexOf(30));
-// console.log(arr.lastIndexOf(20))
+// // Convert an array of your 4 favorite movies into a string using toString() and print it.
+// let movies = ["3 Idiots", "Dangal", "KGF", "Pushpa"];
 
-// let fruits = ["Banana", "Mango", "Orange"];
+// let resultt = movies.toString();
 
-// fruits.unshift("Apple", "Grapes", "Pineapple");
+// console.log(resultt);
 
-// console.log(fruits);
+// let fruits = ["Apple", "Banana", "Mango"];
+// console.log(fruits.toString());
+// console.log(fruits.join(" - "));
 
-// let cities = ["Ahmedabad", "Mumbai", "Delhi", "Jaipur"];
+// var arrtt = [1, 2, 3, 4];
+// arrtt.fill(1000000);
+// console.log(arrtt); // [0, 0, 0, 0]
 
-// let removedCity = cities.shift();
-// console.log("Removed City:", removedCity);
 
-// console.log("Remaining Cities:", cities);
+// // Create an array of 6 numbers and fill the entire array with the value 10.
 
-// let customers = ["Rahul", "Amit", "Priya"];
+// let part=[1,1,1,1,1,1,];
+//  let strrr=part.fill(400000);
+// console.log(strrr)
 
-// let servedCustomer = customers.shift();
+// let fog=[1,2,3,4,5,6,7,8,17];
+// console.log(fog.splice(3,8))
 
-// console.log("Served:", servedCustomer);
-// console.log("Remaining:", customers);
+// // ///////
 
-// let actions = ["Open File", "Edit File", "Save File"];
+// // const nums=[2,3,5,7,9,12,14,16,19];
+// // nums.splice(4,4,11,13,17)
+// // console.log(nums)
 
-// let undoAction = actions.pop();
+// let names = ["Jenil", "Mahir", "Arjun"];
 
-// console.log("Undo Action:", undoAction);
-// console.log("Remaining Actions:", actions);
+// names.splice(1, 0, "Krishna");
 
-// let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes", "Papaya"];
+// console.log(names);
 
-// let result1 = fruits.indexOf("Mango");
+const students = [
+    { name: "Rahul", marks: 85 },
+    { name: "Amit", marks: 92 },
+    { name: "Priya", marks: 78 },
+    { name: "Neha", marks: 96 }
+];
 
-// let result2 = fruits.indexOf("Watermelon");
+const topper = students.reduce((max, student) =>
+    student.marks > max.marks ? student : max
+);
 
-// console.log("Index of Mango:", result1);
-// console.log("Index of Watermelon:", result2);
-
-// let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange"];
-
-// // Find the index of Mango
-// let result = fruits.indexOf("Mango");
-
-// console.log("Index of Mango:", result);
-
-
-// let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange", "Mango"];
-
-// // Find the last occurrence of Mango
-// let result = fruits.lastIndexOf("Mango");
-
-// console.log("Last index of Mango:", result);
-
-// let fruits = ["Apple", "Mango", "Banana", "Mango", "Orange"];
-
-// console.log(fruits.indexOf("Mango"));
-
-// let friends = ["Rahul", "Amit", "Priya", "Neha"];
-
-// if (friends.includes("Priya")) {
-//     console.log("Name is present");
-// } else {
-//     console.log("Name is not present");
-// }
-
-// Sort an array of 5 student names alphabetically and print the result.
-let students = ["Rahul", "Amit", "Priya", "Neha", "Karan"];
-
-students.sort();
-
-console.log("Student names in alphabetical order:");
-
-console.log(students);
-
-// Create an array of numbers [40, 100, 5, 25] and sort it. Why is the result incorrect? Explain.
-
-let numbers = [40, 100, 5, 25];
-
-numbers.sort();
-
-console.log(numbers);
-
-var subjects = ["HTML", "CSS", "JavaScript"];
-var s = subjects.join(" - ");
-console.log(s); // HTML - CSS - JavaScript
-
-const arr= [10 ,20,30,40];
-let str=arr.join("---");
-console.log(str)
-// Convert an array of 4 programming languages into a string separated by " | ".
-
-let languages=["Hindi","English","Geo","Math----|"];
-let strr=languages.join("----|-----");
-console.log(strr)
-
-var arr1 = [1, 2];
-var arr2 = [3, 4];
-var result = arr1.concat(arr2);
-console.log(result); // [1, 2, 3, 4]
-
-// Create two arrays of numbers and combine them using concat(). Print the new array and both original arrays.
-let array1 = [1, 2, 3];
-let array2 = [4, 5, 6];
-let combinedArray = array1.concat(array2);
-console.log("Combined Array:", combinedArray);
-console.log("Original Array 1:", array1);
-console.log("Original Array 2:", array2);
-// Can you combine more than two arrays using a single concat() call? Write an example.
-
-let array3 = [7, 8, 9];
-let combinedArray2 = array1.concat(array2, array3);
-console.log("Combined Array 2:", combinedArray2);
-
-
-var arre = [1, 2, 3];
-console.log(arre.toString()); // "1,2,3"
-
-// Convert an array of your 4 favorite movies into a string using toString() and print it.
-let movies = ["3 Idiots", "Dangal", "KGF", "Pushpa"];
-
-let resultt = movies.toString();
-
-console.log(resultt);
-
-let fruits = ["Apple", "Banana", "Mango"];
-console.log(fruits.toString());
-console.log(fruits.join(" - "));
-
-var arrtt = [1, 2, 3, 4];
-arrtt.fill(1000000);
-console.log(arrtt); // [0, 0, 0, 0]
-
-
-// Create an array of 6 numbers and fill the entire array with the value 10.
-
-let part=[1,1,1,1,1,1,];
- let strrr=part.fill(400000);
-console.log(strrr)
-
-let fog=[1,2,3,4,5,6,7,8,17];
-console.log(fog.splice(3,8))
-
-// ///////
-
-// const nums=[2,3,5,7,9,12,14,16,19];
-// nums.splice(4,4,11,13,17)
-// console.log(nums)
-
-let names = ["Jenil", "Mahir", "Arjun"];
-
-names.splice(1, 0, "Krishna");
-
-console.log(names);
+console.log("Student with highest marks:", topper.name);
