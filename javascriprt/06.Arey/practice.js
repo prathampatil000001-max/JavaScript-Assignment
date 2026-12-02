@@ -1107,6 +1107,8 @@
 
 // console.log(names);
 
+// From an array of student objects (each having name and marks), find and print the name of the student who has the highest marks.
+
 const students = [
     { name: "Rahul", marks: 85 },
     { name: "Amit", marks: 92 },
