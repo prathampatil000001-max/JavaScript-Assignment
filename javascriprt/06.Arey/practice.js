@@ -1148,3 +1148,13 @@ console.log(Object.values(student));      // ["Ananya", 18, "CSE"]
 // Get both keys and values as pairs
 console.log(Object.entries(student));     
 // [["name","Ananya"], ["age",18], ["course","CSE"]]
+
+let Product={
+    name:"Iphone",
+    discount:0,
+    calculateFinalPrice:function(){
+        let finalPrice= this.price-(this.price * (this.discount/100));
+     return finalPrice
+    }
+}
+console.log(Product.name+"has a fimnal price"+Product.calculateFinalPrice()+"RS")
