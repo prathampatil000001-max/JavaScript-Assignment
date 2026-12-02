@@ -1108,16 +1108,43 @@
 // console.log(names);
 
 // From an array of student objects (each having name and marks), find and print the name of the student who has the highest marks.
+// const students = [
+//     { name: "Rahul", marks: 85 },
+//     { name: "Amit", marks: 92 },
+//     { name: "Priya", marks: 78 },
+//     { name: "Neha", marks: 96 }
+// ];
 
-const students = [
-    { name: "Rahul", marks: 85 },
-    { name: "Amit", marks: 92 },
-    { name: "Priya", marks: 78 },
-    { name: "Neha", marks: 96 }
-];
+// const topper = students.reduce((max, student) =>
+//     student.marks > max.marks ? student : max
+// );
 
-const topper = students.reduce((max, student) =>
-    student.marks > max.marks ? student : max
-);
+// console.log("Student with highest marks:", topper.name);
 
-console.log("Student with highest marks:", topper.name);
+// const profile={
+//     username:"Gavrav",
+//     password:"Gaurav@123",
+//     age:14
+// }
+// console.log(profile.age[0]("email"))
+
+
+const student = {
+    name: "Ananya",
+    age: 18,
+    course: "CSE"
+};
+
+// Check if a property exists
+console.log("name" in student);           // true
+console.log("marks" in student);          // false
+
+// Get all keys
+console.log(Object.keys(student));        // ["name", "age", "course"]
+
+// Get all values
+console.log(Object.values(student));      // ["Ananya", 18, "CSE"]
+
+// Get both keys and values as pairs
+console.log(Object.entries(student));     
+// [["name","Ananya"], ["age",18], ["course","CSE"]]
