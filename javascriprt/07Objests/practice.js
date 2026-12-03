@@ -409,3 +409,8 @@ var profile = {
 var displayData = profile;   // Only reference is copied
 
 displayData.marks = 95;
+
+// var person1 = { city: "Ahmedabad" };
+// var person2 = person1;
+// person2.city = "Surat";
+// console.log(person1.city);
