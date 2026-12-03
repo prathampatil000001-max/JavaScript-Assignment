@@ -399,3 +399,13 @@ student2.name = "Rahul";
 
 console.log(student1.name);
 console.log(student2.name);
+
+var profile = {
+    name: "Chirag",
+    course: "CSE",
+    marks: 90
+};
+
+var displayData = profile;   // Only reference is copied
+
+displayData.marks = 95;
