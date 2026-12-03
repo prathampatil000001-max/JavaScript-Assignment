@@ -370,3 +370,32 @@ let a=10;
 let b=a;
 b=15
 console.log(a)
+
+// Create an object with your own name and age. Then create another variable and assign the first object to it. Do both variables point to the same object in memory?
+// Create an object
+let person1 = {
+    name: "Pratham",
+    age: 18
+};
+
+// Assign first object to another variable
+let person2 = person1;
+
+console.log(person1);
+console.log(person2);
+
+// Check whether both point to the same object
+console.log(person1 === person2);
+
+let student1 = {
+    name: "Pratham",
+    age: 18
+};
+
+let student2 = student1;
+
+// Change student2 name
+student2.name = "Rahul";
+
+console.log(student1.name);
+console.log(student2.name);
