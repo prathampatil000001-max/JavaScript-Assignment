@@ -95,263 +95,278 @@
 // const student2=new Student("Pratham",19,99)
 
 // console.log(student1);
-// console.log(student2);
+// // console.log(student2);
 
-// Create a constructor function named Book that accepts two parameters: title and author. Using this constructor, create two book objects and print both objects.
-// function Book(title, author) {  
-//     this.title = title;
-//     this.author = author;
-// }
+// // Create a constructor function named Book that accepts two parameters: title and author. Using this constructor, create two book objects and print both objects.
+// // function Book(title, author) {  
+// //     this.title = title;
+// //     this.author = author;
+// // }
 
-// const book1 = new Book("1984", "George Orwell");
-// const book2 = new Book("To Kill a Mockingbird", "Harper Lee");
+// // const book1 = new Book("1984", "George Orwell");
+// // const book2 = new Book("To Kill a Mockingbird", "Harper Lee");
 
-// console.log(book1);
-// console.log(book2);
+// // console.log(book1);
+// // console.log(book2);
 
-// let student=new Object()
-// student.name="Arnav";
-// student.age=22;
-// student.course="CSE"
-// console.log(student)
+// // let student=new Object()
+// // student.name="Arnav";
+// // student.age=22;
+// // student.course="CSE"
+// // console.log(student)
 
-//  const student={
-//     name:"Wlliam",
-//     age:22,
-//     city:"Delhi"
+// //  const student={
+// //     name:"Wlliam",
+// //     age:22,
+// //     city:"Delhi"
 
-//  };
-//  console.log(student.city,student.age)
+// //  };
+// //  console.log(student.city,student.age)
 
 
-//  console.log(student["age"]);                 // 18
-// console.log(student["favorite subject"]);    // Mathematics
+// //  console.log(student["age"]);                 // 18
+// // console.log(student["favorite subject"]);    // Mathematics
 
-// // When the key comes from a variable
-// const key = "name";
-// console.log(student[key]);                   
-
-// const student = {
-//     name: "Meera",
-//     greet: function() {
-//         return "Hi, I am " + this.name;
-//     }
-// };
-
-// console.log(student.greet());   // Hi, I am Meera
-
-// function Car(brand,model){
-//     this.brand=brand;
-//     this.model=model;
-// };
-// const car1=new Car("Suzuki","Maruti");
-// const car2=new Car ("Suzuki,","Swift")
-// console.log(car1,car2)
-
-// // Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
-// const car = {
-//     brand: "Toyota",
-//     model: "Camry",
-//     year: 2020
-// };
-
-// console.log(car);
-
-// // Add a property whose key contains a space (for example "full name") to the same object and print the object again.
-// car["full name"] = "John Doe";
-// console.log(car);
-
+// // // When the key comes from a variable
+// // const key = "name";
+// // console.log(student[key]);                   
 
 // // const student = {
-// //     name: "David",
+// //     name: "Meera",
+// //     greet: function() {
+// //         return "Hi, I am " + this.name;
+// //     }
+// // };
+
+// // console.log(student.greet());   // Hi, I am Meera
+
+// // function Car(brand,model){
+// //     this.brand=brand;
+// //     this.model=model;
+// // };
+// // const car1=new Car("Suzuki","Maruti");
+// // const car2=new Car ("Suzuki,","Swift")
+// // console.log(car1,car2)
+
+// // // Create an object named car that contains three properties: brand (string), model (string), and year (number). After creating the object, use console.log() to print the entire object.
+// // const car = {
+// //     brand: "Toyota",
+// //     model: "Camry",
+// //     year: 2020
+// // };
+
+// // console.log(car);
+
+// // // Add a property whose key contains a space (for example "full name") to the same object and print the object again.
+// // car["full name"] = "John Doe";
+// // console.log(car);
+
+
+// // // const student = {
+// // //     name: "David",
+// // //     age: 18,
+// // //     course: "CSE"
+// // // };
+
+// // // student.age = 19;
+// // // student["name"] = "David Miller";
+
+// // // console.log(student);
+
+// // // Create a student object with name, age, and course. Update the age using dot notation and update the name using bracket notation. Print the object before and after the updates.
+// // // Create a student object
+// // let student = {
+// //     name: "Rahul",
+// //     age: 20,
+// //     course: "Computer Science"
+// // };
+
+// // // Print object before updates
+// // console.log("Before updates:");
+// // console.log(student);
+
+// // // Update age using dot notation
+// // student.age = 21;
+
+// // // Update name using bracket notation
+// // student["name"] = "Amit";
+
+// // // Print object after updates
+// // console.log("After updates:");
+// // console.log(student);
+
+// // // Change the value of the course property to a different course and verify the change by printing only that property.
+// // // Update the course property
+// // student.course = "Information Technology";
+
+// // // Print only the updated course property
+// // console.log("Updated Course:", student.course);
+
+// // const student = {
+// //     name: "Sneha",
 // //     age: 18,
 // //     course: "CSE"
 // // };
 
-// // student.age = 19;
-// // student["name"] = "David Miller";
+// // delete student.age;
+// // console.log(student);   // age is removed
 
+// // Create a student object with at least three properties. Delete one property using the delete operator and print the object to confirm it was removed.
+// // Create a student object with at least three properties
+// // let student = {
+// //     name: "Rahul",
+// //     age: 20,
+// //     grade: "A",
+// //     city: "Pune"
+// // };
+
+// // // Delete one property using the delete operator
+// // delete student.age;
+// // delete student.grade;
+
+// // Print the object
 // // console.log(student);
 
-// // Create a student object with name, age, and course. Update the age using dot notation and update the name using bracket notation. Print the object before and after the updates.
-// // Create a student object
-// let student = {
-//     name: "Rahul",
-//     age: 20,
-//     course: "Computer Science"
-// };
-
-// // Print object before updates
-// console.log("Before updates:");
-// console.log(student);
-
-// // Update age using dot notation
-// student.age = 21;
-
-// // Update name using bracket notation
-// student["name"] = "Amit";
-
-// // Print object after updates
-// console.log("After updates:");
-// console.log(student);
-
-// // Change the value of the course property to a different course and verify the change by printing only that property.
-// // Update the course property
-// student.course = "Information Technology";
-
-// // Print only the updated course property
-// console.log("Updated Course:", student.course);
-
-// const student = {
-//     name: "Sneha",
-//     age: 18,
-//     course: "CSE"
-// };
-
-// delete student.age;
-// console.log(student);   // age is removed
-
-// Create a student object with at least three properties. Delete one property using the delete operator and print the object to confirm it was removed.
-// Create a student object with at least three properties
-// let student = {
-//     name: "Rahul",
-//     age: 20,
-//     grade: "A",
-//     city: "Pune"
-// };
-
-// // Delete one property using the delete operator
-// delete student.age;
-// delete student.grade;
-
-// Print the object
-// console.log(student);
-
-const course = {
-    title: "JavaScript",
-    duration: 30,
-    topics: ["Basics", "Functions", "Scope", "Arrays"],
-    instructor: {
-        name: "Vikram",
-        experience: 12
-    },
-    getInfo: function() {
-        return this.title + " by " + this.instructor.name;
-    }
-};
-
-console.log(course.getInfo());
-
-// Create a product object
-// let product = {
-//     name: "Laptop",
-//     colors: ["Black", "Silver", "White"],
-//     manufacturer: {
-//         name: "Dell",
-//         country: "USA"
+// const course = {
+//     title: "JavaScript",
+//     duration: 30,
+//     topics: ["Basics", "Functions", "Scope", "Arrays"],
+//     instructor: {
+//         name: "Vikram",
+//         experience: 12
+//     },
+//     getInfo: function() {
+//         return this.title + " by " + this.instructor.name;
 //     }
 // };
 
-// Print the manufacturer's country
-console.log(product.manufacturer.country);
-// Create a person object with properties firstName and lastName. Add a method called getFullName that returns the full name using this. Call the method and print the result.
-let person = {
-    firstName: "John",
-    lastName: "Doe",
-    getFullName: function() {
-        return this.firstName + " " + this.lastName;
-    }
-};
-console.log(person.getFullName());
+// console.log(course.getInfo());
 
-// Add another method named isAdult that checks whether this.age is 18 or above and returns true or false. Test the method with different age va
+// // Create a product object
+// // let product = {
+// //     name: "Laptop",
+// //     colors: ["Black", "Silver", "White"],
+// //     manufacturer: {
+// //         name: "Dell",
+// //         country: "USA"
+// //     }
+// // };
 
-let person2 = {
-    firstName: "Alice",
-    lastName: "Smith",
-    age: 20,
-    isAdult: function() {
-        return this.age >= 18;
-    }
-};
-console.log(person2.isAdult());
+// // Print the manufacturer's country
+// // console.log(product.manufacturer.country);
+// // Create a person object with properties firstName and lastName. Add a method called getFullName that returns the full name using this. Call the method and print the result.
+// let person = {
+//     firstName: "John",
+//     lastName: "Doe",
+//     getFullName: function() {
+//         return this.firstName + " " + this.lastName;
+//     }
+// };
+// console.log(person.getFullName());
 
+// // Add another method named isAdult that checks whether this.age is 18 or above and returns true or false. Test the method with different age va
 
-// Create a student object with at least four properties. Use a for...in loop to print only the values (not the keys) of all properties.
-// let student = {
-//     name: "Rahul",
+// let person2 = {
+//     firstName: "Alice",
+//     lastName: "Smith",
 //     age: 20,
-//     grade: "A",
-//     city: "Pune"
-// };
-
-// for (let key in student) {
-//     console.log(student[key]);
-// }
-
-// const student = {
-//     name: "Karan",
-//     age: 18,
-//     course: "CSE"
-// };
-
-// // Using for...in
-// for (let key in student) {
-//     console.log(key + ":", student[key]);
-// }
-
-// Write a for...in loop that counts how many properties the object has and prints the total count at the end.
-// let propertyCount = 0;
-// for (let key in student) {
-//     propertyCount++;
-// }
-// console.log("Total properties:", propertyCount);
-
-
-// const student = {
-//     name: "Robert",
-//     address: {
-//         city: "Mumbai",
-//         pincode: 400001
+//     isAdult: function() {
+//         return this.age >= 18;
 //     }
 // };
-
-// console.log(student.address.city);   // Mumbai
-
-// // Looping through the nested object
-// for (let key in student.address) {
-//     console.log(key + ":", student.address[key]);
-// }
+// console.log(person2.isAdult());
 
 
-// Create a product object that contains: name, an array of available colors, and a nested manufacturer object with name and country. Print the manufacturer’s country.
-// let product = {
-//     name: "Laptop",
-//     colors: ["Black", "Silver", "White"],
-//     manufacturer: {
-//         name: "Dell",
-//         country: "USA"
-//     }
-// };
-// console.log(product.colors[1]);
-// Add a method named getDetails to the product object that returns a string combining the product name and manufacturer name. Call the method and print the result.
-// product.getDetails = function() {
-//     return this.name + " by " + this.manufacturer.name;
-// };
-// console.log(product.getDetails());
+// // Create a student object with at least four properties. Use a for...in loop to print only the values (not the keys) of all properties.
+// // let student = {
+// //     name: "Rahul",
+// //     age: 20,
+// //     grade: "A",
+// //     city: "Pune"
+// // };
 
-// let student =
+// // for (let key in student) {
+// //     console.log(student[key]);
+// // }
+
+// // const student = {
+// //     name: "Karan",
+// //     age: 18,
+// //     course: "CSE"
+// // };
+
+// // // Using for...in
+// // for (let key in student) {
+// //     console.log(key + ":", student[key]);
+// // }
+
+// // Write a for...in loop that counts how many properties the object has and prints the total count at the end.
+// // let propertyCount = 0;
+// // for (let key in student) {
+// //     propertyCount++;
+// // }
+// // console.log("Total properties:", propertyCount);
 
 
-// let student={
-//     name:"abc"
-//     age:22
-// }
+// // const student = {
+// //     name: "Robert",
+// //     address: {
+// //         city: "Mumbai",
+// //         pincode: 400001
+// //     }
+// // };
 
-var a = 10;
-var b = a;   
+// // console.log(student.address.city);   // Mumbai
 
-b = 20;
+// // // Looping through the nested object
+// // for (let key in student.address) {
+// //     console.log(key + ":", student.address[key]);
+// // }
 
-console.log(a); 
-console.log(b); 
+
+// // Create a product object that contains: name, an array of available colors, and a nested manufacturer object with name and country. Print the manufacturer’s country.
+// // let product = {
+// //     name: "Laptop",
+// //     colors: ["Black", "Silver", "White"],
+// //     manufacturer: {
+// //         name: "Dell",
+// //         country: "USA"
+// //     }
+// // };
+// // console.log(product.colors[1]);
+// // Add a method named getDetails to the product object that returns a string combining the product name and manufacturer name. Call the method and print the result.
+// // product.getDetails = function() {
+// //     return this.name + " by " + this.manufacturer.name;
+// // };
+// // console.log(product.getDetails());
+
+// // let student =
+
+
+// // let student={
+// //     name:"abc"
+// //     age:22
+// // }
+
+// var a = 10;
+// var b = a;   
+
+// b = 20;
+
+// console.log(a); 
+// console.log(b); 
+
+// var x=50;
+// var y=x;
+// y=100;
+// x=200;
+// x=500;
+// console.log(x)
+// console.log(y)
+
+
+
+let a=10;
+let b=10;
+b=15
+console.log(a==b)
