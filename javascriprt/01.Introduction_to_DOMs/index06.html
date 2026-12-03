@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        .btn{
+            height: 110px;
+            width:200px;
+            
+        }
+    </Style>
+</head>
+<body>
+<button class="btn"></button>
+<button class="btn"></button>
+<button class="btn"></button><br>
+<button class="btn"></button>
+<button class="btn"></button>
+<button class="btn"></button><br>
+<button class="btn"></button>
+<button class="btn"></button>
+<button class="btn"></button>
+
+
+<script>
+let btn=document.getElementsByClassName("btn")
+console.log(btn)
+let prev=true
+for(let i=0; i<btn.length;i++){
+    btn[i].addEventListener("click",function(){
+        if(prev){
+            btn[i].innerHTML="X"
+            prev=false
+        }
+        else{
+            btn[i].innerHTML="0"
+            prev=true;
+        }
+    })
+}
+
+
+</script>
+
+</body>
+</html>

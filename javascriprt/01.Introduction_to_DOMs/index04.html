@@ -3,24 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>practice</title>
-    <script src="practice1.js" defer></script>
+    <title>Document</title>
+    <style>.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+}
+
+.cell {
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #ffffff;
+  border: 2px solid #333333;
+  border-radius: 6px;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.cell:hover:not(:disabled) {
+  background-color: #f4f6f8;
+  transform: scale(1.03);
+}</style>
 </head>
 <body>
-    <h3>Hello Student</h3>
-    <input type="text" id="title" value=""> <span> <strong>title</strong> </span>
-    <form action="" id="form">
-        <input type="text" name="" id="article" placeholder="Article">
-        <input type="submit" value="submit" id="submit">
-    </form>
-<script> title = document.getElementById("title")
-let form = document.getElementById("form")
-let article = document.getElementById("article")
+    <div id="board" class="board" role="grid" aria-label="Tic-Tac-Toe Board">
+  <button class="cell" data-index="0" aria-label="Row 1, Column 1"></button>
+  <button class="cell" data-index="1" aria-label="Row 1, Column 2"></button>
+  <button class="cell" data-index="2" aria-label="Row 1, Column 3"></button>
+  <button class="cell" data-index="3" aria-label="Row 2, Column 1"></button>
+  <button class="cell" data-index="4" aria-label="Row 2, Column 2"></button>
+  <button class="cell" data-index="5" aria-label="Row 2, Column 3"></button>
+  <button class="cell" data-index="6" aria-label="Row 3, Column 1"></button>
+  <button class="cell" data-index="7" aria-label="Row 3, Column 2"></button>
+  <button class="cell" data-index="8" aria-label="Row 3, Column 3"></button>
+</div>
 
-form.addEventListener("submit",fxnname)
-function fxnname(e){
-}
-</script>
+<script>const cells = document.querySelectorAll(".cell");
+let boardState = Array(9).fill(null);
+let currentPlayer = "X";
 
+cells.forEach((cell) => {
+  cell.addEventListener("click", () => {
+    const index = Number(cell.dataset.index);
+
+    if (boardState[index] !== null) return;
+
+    boardState[index] = currentPlayer;
+    cell.textContent = currentPlayer;
+    cell.disabled = true;
+
+    currentPlayer = currentPlayer === "X" ? "O" : "X";
+  });
+});</script>
 </body>
 </html>
