@@ -418,3 +418,10 @@ displayData.marks = 95;
 const countrise1=["India","USA","UK","UAE"]
 const countrise2=countrise1
 console.log(countrise2)
+
+let s1={
+    name:"gautam"
+}
+let s2={}
+s2.name="pratham"
+console.log(s1)
