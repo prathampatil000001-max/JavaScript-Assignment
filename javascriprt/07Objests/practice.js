@@ -278,16 +278,16 @@ console.log(person2.isAdult());
 
 
 // Create a student object with at least four properties. Use a for...in loop to print only the values (not the keys) of all properties.
-let student = {
-    name: "Rahul",
-    age: 20,
-    grade: "A",
-    city: "Pune"
-};
+// let student = {
+//     name: "Rahul",
+//     age: 20,
+//     grade: "A",
+//     city: "Pune"
+// };
 
-for (let key in student) {
-    console.log(student[key]);
-}
+// for (let key in student) {
+//     console.log(student[key]);
+// }
 
 // const student = {
 //     name: "Karan",
@@ -335,7 +335,23 @@ for (let key in student) {
 // };
 // console.log(product.colors[1]);
 // Add a method named getDetails to the product object that returns a string combining the product name and manufacturer name. Call the method and print the result.
-product.getDetails = function() {
-    return this.name + " by " + this.manufacturer.name;
-};
-console.log(product.getDetails());
+// product.getDetails = function() {
+//     return this.name + " by " + this.manufacturer.name;
+// };
+// console.log(product.getDetails());
+
+// let student =
+
+
+// let student={
+//     name:"abc"
+//     age:22
+// }
+
+var a = 10;
+var b = a;   // a copy of the value 10 is created
+
+b = 20;
+
+console.log(a); // 10
+console.log(b); // 20
