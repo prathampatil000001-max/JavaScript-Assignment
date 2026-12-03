@@ -414,3 +414,7 @@ displayData.marks = 95;
 // var person2 = person1;
 // person2.city = "Surat";
 // console.log(person1.city);
+
+const countrise1=["India","USA","UK","UAE"]
+const countrise2=countrise1
+console.log(countrise2)
