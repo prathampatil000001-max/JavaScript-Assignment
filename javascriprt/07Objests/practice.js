@@ -349,9 +349,9 @@ console.log(person2.isAdult());
 // }
 
 var a = 10;
-var b = a;   // a copy of the value 10 is created
+var b = a;   
 
 b = 20;
 
-console.log(a); // 10
-console.log(b); // 20
+console.log(a); 
+console.log(b); 
