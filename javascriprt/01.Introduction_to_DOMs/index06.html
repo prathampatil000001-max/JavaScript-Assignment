@@ -41,6 +41,23 @@ for(let i=0; i<btn.length;i++){
     })
 }
 
+let winCond=[[0,1,2],[3,4,5],[6,7,8],[0,4,8],[2,4,6],[0,3,6],[1,4,7],[2,5,8]]
+
+function win(){
+    for (let i=0; i<winCond.length;i++){
+        let text1="";
+        let text2="";
+        let text3="";
+        for(let j=0; j<3;j++){
+            let ind=winCond[i][j]
+            text1[j]=btn[ind].innerHTML
+            text2[j]=btn[ind].innerHTML
+            text3[j]=btn[ind].innerHTML
+            
+        }
+    }
+}
+
 
 </script>
 

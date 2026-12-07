@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe (X O Game)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-color: #f4f4f9;
+    }
+
+    h1 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    /* Turn Indicator Section */
+    .turn-container {
+      display: flex;
+      gap: 10px;
+      width: 310px;
+      margin-bottom: 15px;
+    }
+
+    .turn-box {
+      flex: 1;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      border: 2px solid #222;
+      border-radius: 8px;
+      background-color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .turn-box.active {
+      background-color: #222;
+      color: #fff;
+      transform: scale(1.03);
+    }
+
+    /* 3x3 Game Board */
+    .board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      grid-template-rows: repeat(3, 100px);
+      gap: 5px;
+    }
+
+    .cell {
+      width: 100px;
+      height: 100px;
+      background-color: #fff;
+      border: 2px solid #222;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .cell:hover {
+      background-color: #eaeaea;
+    }
+
+    /* Jeetne wali line ko highlight karne ke liye */
+    .cell.win {
+      background-color: #4caf50;
+      color: white;
+      border-color: #388e3c;
+    }
+
+    /* Result Message & Reset Button */
+    #status-message {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+      min-height: 28px;
+    }
+
+    #reset-btn {
+      margin-top: 12px;
+      padding: 10px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      background-color: #222;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    #reset-btn:hover {
+      background-color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Tic-Tac-Toe</h1>
+
+  <!-- X Turn / O Turn Section -->
+  <div class="turn-container">
+    <div id="player-x" class="turn-box active">Player X</div>
+    <div id="player-o" class="turn-box">Player O</div>
+  </div>
+
+  <!-- 3x3 Grid -->
+  <div class="board" id="board">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+  </div>
+
+  <!-- Result & Reset -->
+  <p id="status-message">Player X's Turn</p>
+  <button id="reset-btn">Restart Game</button>
+
+  <script>
+    const cells = document.querySelectorAll(".cell");
+    const playerXBox = document.getElementById("player-x");
+    const playerOBox = document.getElementById("player-o");
+    const statusMessage = document.getElementById("status-message");
+    const resetBtn = document.getElementById("reset-btn");
+
+    let currentPlayer = "X";
+    let gameActive = true;
+    let boardState = ["", "", "", "", "", "", "", "", ""];
+
+    // Jeetne ke 8 possible combinations (Rows, Columns, Diagonals)
+    const winningConditions = [
+      [0, 1, 2], [3, 4, 5], [6, 7, 8], // Rows
+      [0, 3, 6], [1, 4, 7], [2, 5, 8], // Columns
+      [0, 4, 8], [2, 4, 6]             // Diagonals
+    ];
+
+    // Har box par click event lagana
+    cells.forEach((cell) => {
+      cell.addEventListener("click", handleCellClick);
+    });
+
+    function handleCellClick(event) {
+      const clickedCell = event.target;
+      const cellIndex = clickedCell.getAttribute("data-index");
+
+      // Agar box pehle se bhara hai ya game khatam ho chuka hai toh ruk jayein
+      if (boardState[cellIndex] !== "" || !gameActive) {
+        return;
+      }
+
+      // State aur UI update karein
+      boardState[cellIndex] = currentPlayer;
+      clickedCell.textContent = currentPlayer;
+
+      checkWinner();
+    }
+
+    function checkWinner() {
+      let roundWon = false;
+      let winningCombo = [];
+
+      for (let i = 0; i < winningConditions.length; i++) {
+        const [a, b, c] = winningConditions[i];
+        if (boardState[a] && boardState[a] === boardState[b] && boardState[a] === boardState[c]) {
+          roundWon = true;
+          winningCombo = [a, b, c];
+          break;
+        }
+      }
+
+      // 1. Agar koi jeet gaya
+      if (roundWon) {
+        statusMessage.textContent = `🎉 Player ${currentPlayer} Wins!`;
+        gameActive = false;
+        // Jeetne wale 3 boxes ko green highlight karein
+        winningCombo.forEach(index => cells[index].classList.add("win"));
+        return;
+      }
+
+    
+      if (!boardState.includes("")) {
+        statusMessage.textContent = "🤝 Match Draw!";
+        gameActive = false;
+        return;
+      }
+
+     
+      switchTurn();
+    }
+
+    function switchTurn() {
+      currentPlayer = currentPlayer === "X" ? "O" : "X";
+      statusMessage.textContent = `Player ${currentPlayer}'s Turn`;
+
+      if (currentPlayer === "X") {
+        playerXBox.classList.add("active");
+        playerOBox.classList.remove("active");
+      } else {
+        playerOBox.classList.add("active");
+        playerXBox.classList.remove("active");
+      }
+    }
+
+    // Game Reset karne ka logic
+    resetBtn.addEventListener("click", () => {
+      currentPlayer = "X";
+      gameActive = true;
+      boardState = ["", "", "", "", "", "", "", "", ""];
+      statusMessage.textContent = "Player X's Turn";
+
+      playerXBox.classList.add("active");
+      playerOBox.classList.remove("active");
+
+      cells.forEach((cell) => {
+        cell.textContent = "";
+        cell.classList.remove("win");
+      });
+    });
+  </script>
+
+</body>
+</html>
