@@ -426,3 +426,5 @@ let s2={}
 s2.name="pratham"
 console.log(s1)
 
+
+pratham=(1,2,3,3,4,5,6)  //number in pratham 
