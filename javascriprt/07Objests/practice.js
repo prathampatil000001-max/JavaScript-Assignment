@@ -434,3 +434,11 @@ console.log(s1)
 // }
 // let nums =[10,20,30]
 // test(nums)
+
+let greetMsg="Hello"
+greetMsg[0]="h"
+console.log(greetMsg)
+
+let pet='CAT'
+let loud=pet.toUpperCase();
+console.log(pet,loud)
