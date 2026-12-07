@@ -427,3 +427,10 @@ s2.name="pratham"
 console.log(s1)
 
 
+// const test=function(arr){
+//     arr[1]=99;
+//     arr.push(100)
+
+// }
+// let nums =[10,20,30]
+// test(nums)
