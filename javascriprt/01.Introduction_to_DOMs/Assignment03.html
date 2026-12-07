@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <div id="box" style="padding: 20px; background-color: lightgray; width: 200px;">
+    State A
+  </div>
+  <button id="toggleBtn">Toggle</button>
+
+  <script>
+    const box = document.getElementById("box");
+    const toggleBtn = document.getElementById("toggleBtn");
+    let isToggled = false;
+
+    toggleBtn.addEventListener("click", () => {
+      isToggled = !isToggled;
+      if (isToggled) {
+        box.innerHTML = "State B";
+        box.style.backgroundColor = "lightgreen";
+      } else {
+        box.innerHTML = "State A";
+        box.style.backgroundColor = "lightgray";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="heading">Hello, DOM!</h1>
+  <button id="styleBtn">Change Style</button>
+
+  <script>
+    const heading = document.getElementById("heading");
+    const styleBtn = document.getElementById("styleBtn");
+
+    styleBtn.addEventListener("click", () => {
+      heading.style.color = "white";
+      heading.style.fontSize = "42px";
+      heading.style.backgroundColor = "#2563eb";
+    });
+  </script>
+</body>
+</html>

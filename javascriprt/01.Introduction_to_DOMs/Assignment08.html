@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body style="background-color: white; color: black; transition: 0.3s;">
+  <h1>Light / Dark Mode</h1>
+  <button id="themeBtn">Switch to Dark Mode</button>
+
+  <script>
+    const themeBtn = document.getElementById("themeBtn");
+    let isDark = false;
+
+    themeBtn.addEventListener("click", () => {
+      isDark = !isDark;
+      if (isDark) {
+        document.body.style.backgroundColor = "#121212";
+        document.body.style.color = "#ffffff";
+        themeBtn.innerHTML = "Switch to Light Mode";
+      } else {
+        document.body.style.backgroundColor = "#ffffff";
+        document.body.style.color = "#000000";
+        themeBtn.innerHTML = "Switch to Dark Mode";
+      }
+    });
+  </script>
+</body>
+</html>

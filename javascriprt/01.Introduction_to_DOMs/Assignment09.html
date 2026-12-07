@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <blockquote id="quoteText">Click the button for a quote!</blockquote>
+  <p id="quoteAuthor"></p>
+  <button id="quoteBtn">New Quote</button>
+
+  <script>
+    const quotes = [
+      { text: "Code is like humor. When you have to explain it, it’s bad.", author: "Cory House" },
+      { text: "First, solve the problem. Then, write the code.", author: "John Johnson" },
+      { text: "Simplicity is the soul of efficiency.", author: "Austin Freeman" },
+      { text: "Make it work, make it right, make it fast.", author: "Kent Beck" }
+    ];
+
+    const quoteText = document.getElementById("quoteText");
+    const quoteAuthor = document.getElementById("quoteAuthor");
+
+    document.getElementById("quoteBtn").addEventListener("click", () => {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      quoteText.innerHTML = `"${quotes[randomIndex].text}"`;
+      quoteAuthor.innerHTML = `— ${quotes[randomIndex].author}`;
+    });
+  </script>
+</body>
+</html>

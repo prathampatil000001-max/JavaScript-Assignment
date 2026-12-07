@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <form id="myForm">
+    <input type="text" id="nameInput" placeholder="Enter your name" required />
+    <button type="submit">Submit</button>
+  </form>
+  <p id="message"></p>
+
+  <script>
+    const form = document.getElementById("myForm");
+    const nameInput = document.getElementById("nameInput");
+    const message = document.getElementById("message");
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault(); // Prevents page reload
+      message.innerHTML = `Thank you, ${nameInput.value}!`;
+      nameInput.value = ""; // Clears the input
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="countDisplay">0</h2>
+  <button id="incBtn">Increase</button>
+  <button id="decBtn">Decrease</button>
+  <button id="resetBtn">Reset</button>
+
+  <script>
+    let count = 0;
+    const display = document.getElementById("countDisplay");
+
+    function updateCounter() {
+      display.innerHTML = count;
+      if (count > 0) {
+        display.style.color = "green";
+      } else if (count < 0) {
+        display.style.color = "red";
+      } else {
+        display.style.color = "black";
+      }
+    }
+
+    document.getElementById("incBtn").addEventListener("click", () => {
+      count++;
+      updateCounter();
+    });
+
+    document.getElementById("decBtn").addEventListener("click", () => {
+      count--;
+      updateCounter();
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      count = 0;
+      updateCounter();
+    });
+  </script>
+</body>
+</html>

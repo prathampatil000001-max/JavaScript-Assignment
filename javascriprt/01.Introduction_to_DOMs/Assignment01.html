@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <p id="para">Original paragraph text.</p>
+  <button id="btn">Change Text</button>
+
+  <script>
+    const para = document.getElementById("para");
+    const btn = document.getElementById("btn");
+
+    btn.addEventListener("click", () => {
+      para.innerHTML = "The text has been updated!";
+    });
+  </script>
+</body>
+</html>
