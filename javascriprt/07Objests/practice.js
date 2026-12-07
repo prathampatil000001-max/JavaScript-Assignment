@@ -425,3 +425,4 @@ let s1={
 let s2={}
 s2.name="pratham"
 console.log(s1)
+
