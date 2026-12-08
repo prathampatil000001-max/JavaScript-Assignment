@@ -4,6 +4,7 @@
   <div id="box" style="padding: 20px; background-color: lightgray; width: 200px;">
     State A
   </div>
+  <br>
   <button id="toggleBtn">Toggle</button>
 
   <script>
@@ -15,10 +16,10 @@
       isToggled = !isToggled;
       if (isToggled) {
         box.innerHTML = "State B";
-        box.style.backgroundColor = "lightgreen";
+        box.style.backgroundColor = "red";
       } else {
         box.innerHTML = "State A";
-        box.style.backgroundColor = "lightgray";
+        box.style.backgroundColor = "orange";
       }
     });
   </script>
