@@ -442,3 +442,7 @@ console.log(greetMsg)
 let pet='CAT'
 let loud=pet.toUpperCase();
 console.log(pet,loud)
+
+var target = { a: 1 };
+Object.assign(target, { b: 2 }, { c: 3 });
+console.log(target);   // { a: 1, b: 2, c: 3 }
