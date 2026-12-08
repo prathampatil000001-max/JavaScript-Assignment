@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    #box {
+      width: 200px;
+      height: 100px;
+      background-color: lightgray;
+      text-align: center;
+      line-height: 100px;
+      font-family: sans-serif;
+      cursor: pointer;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="box">Click & Hold Me</div>
+
+  <script>
+    const box = document.getElementById("box");
+
+    // 1. Jab mouse button dabaya jaye (Press)
+    box.addEventListener("mousedown", function() {
+      box.style.backgroundColor = "tomato";
+      box.innerText = "Button Pressed! (mousedown)";
+    });
+
+    // 2. Jab mouse button chhoda jaye (Release)
+    box.addEventListener("mouseup", function() {
+      box.style.backgroundColor = "lightgreen";
+      box.innerText = "Button Released! (mouseup)";
+    });
+  </script>
+
+</body>
+</html>
