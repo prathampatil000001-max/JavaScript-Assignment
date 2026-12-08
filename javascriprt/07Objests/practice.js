@@ -446,3 +446,8 @@ console.log(pet,loud)
 var target = { a: 1 };
 Object.assign(target, { b: 2 }, { c: 3 });
 console.log(target);   // { a: 1, b: 2, c: 3 }
+
+var arr1 = [10, 20, 30];
+var arr2 = arr1.slice();
+arr2.push(40);
+console.log(arr1);       // [10, 20, 30]
