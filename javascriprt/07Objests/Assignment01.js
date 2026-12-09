@@ -72,3 +72,31 @@ let student = {
 };
 
 console.log(student.greet());
+
+
+const order = [
+    {
+        orderId: 1,
+        product: [
+            { name: "Laptop", price: 50000, quantity: 1 },
+            { name: "Mouse", price: 500, quantity: 2 }
+        ]
+    },
+    {
+        orderId: 2,
+        product: [
+            { name: "Mobile", price: 20000, quantity: 2 },
+            { name: "Headphone", price: 2000, quantity: 1 }
+        ]
+    }
+];
+
+// Calculate total of each order
+order.forEach((item) => {
+    let total = item.product.reduce((sum, p) => {
+        return sum + (p.price * p.quantity);
+    }, 0);
+
+    console.log("Order ID:", item.orderId);
+    console.log("Total:", total);
+});
