@@ -452,9 +452,11 @@ var arr2 = arr1.slice();
 arr2.push(40);
 consolog(arr1);       
 
-
-const employee=[
-    {name:"Amit",department:"IT"},
-    {name:"Rahul",department:"HR"},
-    {name:'Priya",department:"IT"},
-]
+// var students = [
+//     { name: "Meera", marks: 88 },
+//     { name: "Kabir", marks: 76 },
+//     { name: "Ananya", marks: 92 }
+// ];
+// let sortedArr=students.sort(functuion(a,b)){
+//     return a.marks-b.marks
+// });
