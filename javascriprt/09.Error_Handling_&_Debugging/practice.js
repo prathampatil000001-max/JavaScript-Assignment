@@ -79,3 +79,12 @@ add(10,20);
 
 const sayHi=name=>"hii"+name;
 console.log(sayHi(" kartik"))
+
+let arr=[1,2,3,4,7]
+arr.forEach(()=>{})
+
+const numbers = [10, 20, 30, 40];
+
+numbers.forEach(num => {
+    console.log(num);
+});
