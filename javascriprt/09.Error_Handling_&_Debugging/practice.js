@@ -76,3 +76,6 @@ let add=(a,b) =>{
   console.log(a+b)
 }
 add(10,20);
+
+const sayHi=name=>"hii"+name;
+console.log(sayHi(" kartik"))
