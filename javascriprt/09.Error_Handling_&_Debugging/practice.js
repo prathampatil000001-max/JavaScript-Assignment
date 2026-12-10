@@ -83,8 +83,14 @@ console.log(sayHi(" kartik"))
 let arr=[1,2,3,4,7]
 arr.forEach(()=>{})
 
-const numbers = [10, 20, 30, 40];
+// const numbers = [10, 20, 30, 40];
 
-numbers.forEach(num => {
-    console.log(num);
-});
+// numbers.forEach(num => {
+//     console.log(num);
+// });
+
+const numbers = [1, 2, 3, 4];
+
+const squares = numbers.map(num => num * num);
+
+console.log(squares);
