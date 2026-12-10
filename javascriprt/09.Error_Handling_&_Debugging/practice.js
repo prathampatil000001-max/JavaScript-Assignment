@@ -16,3 +16,16 @@ try {
 } catch (error) {
   console.log("Error message:", error.message);
 }
+
+function test() {
+  try {
+    console.log("Inside try");
+    return "Returning from try";
+  } catch (error) {
+    console.log("Error occurred");
+  } finally {
+    console.log("Finally still runs");
+  }
+}
+
+console.log(test());
