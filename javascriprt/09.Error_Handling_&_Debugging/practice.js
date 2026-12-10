@@ -70,4 +70,4 @@ const square = num => {
     console.log(num * num);
 };
 
-square(5);;;;;;;;
+square(5);
