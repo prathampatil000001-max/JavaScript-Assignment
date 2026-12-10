@@ -46,14 +46,22 @@ console.log(test());
 // let greet=function(){
 
 // }
-const greet = () => {
-    console.log("Hello Students!");
-};
+// const greet = () => {
+//     console.log("Hello Students!");
+// };
 
-greet();
+// greet();
 
 const add = (a, b) => {
     console.log(a + b);
 };
 
 add(10, 20);
+
+
+
+const greet = () => {
+    console.log("Hello Students!");
+};
+
+greet();
