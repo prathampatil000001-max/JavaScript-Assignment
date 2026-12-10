@@ -52,11 +52,11 @@ console.log(test());
 
 // greet();
 
-const add = (a, b) => {
-    console.log(a + b);
-};
+// const add = (a, b) => {
+//     console.log(a + b);
+// };
 
-add(10, 20);
+// add(10, 20);
 
 
 
@@ -71,3 +71,8 @@ const square = num => {
 };
 
 square(5);
+
+let add=(a,b) =>{
+  console.log(a+b)
+}
+add(10,20);
