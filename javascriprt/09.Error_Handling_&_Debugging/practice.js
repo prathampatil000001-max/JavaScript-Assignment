@@ -30,11 +30,11 @@ function test() {
 
 console.log(test());
 
-try {
-  console.log(studentName);          // Error here
-} catch (error) {
-  console.log("Caught the error");
-  throw error;                      // Re-throw the error
-} finally {
-  console.log("Finally still runs");
-}
+// try {
+//   console.log(studentName);          // Error here
+// } catch (error) {
+//   console.log("Caught the error");
+//   throw error;                      // Re-throw the error
+// } finally {
+//   console.log("Finally still runs");
+// }
