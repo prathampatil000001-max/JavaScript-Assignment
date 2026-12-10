@@ -38,3 +38,11 @@ console.log(test());
 // } finally {
 //   console.log("Finally still runs");
 // }
+
+// function greet(){
+//   console.log("GOOD AFTERNOON..!!")
+
+// }
+// let greet=function(){
+
+// }
