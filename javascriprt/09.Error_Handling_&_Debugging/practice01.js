@@ -46,3 +46,4 @@ console.log(averageSalaryByDepartment);
 
 // Note: Make sure to run this code in an environment that supports JavaScript, such as a web browser console or Node.js.
 
+//
