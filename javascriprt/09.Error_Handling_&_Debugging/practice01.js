@@ -35,5 +35,6 @@ const averageSalaryByDepartment = Object.entries(groupedByDepartment).map(
 );
 
 console.log(averageSalaryByDepartment);
+//
 
 
