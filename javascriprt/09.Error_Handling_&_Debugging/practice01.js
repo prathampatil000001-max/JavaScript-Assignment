@@ -35,6 +35,11 @@ const averageSalaryByDepartment = Object.entries(groupedByDepartment).map(
 );
 
 console.log(averageSalaryByDepartment);
-
+// Output:
+// [
+//   { department: 'HR', averageSalary: 55000 },
+//   { department: 'Engineering', averageSalary: 75000 },
+//   { department: 'Sales', averageSalary: 57500 }
+// ]
 
 
