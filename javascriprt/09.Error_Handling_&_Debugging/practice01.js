@@ -35,15 +35,3 @@ const averageSalaryByDepartment = Object.entries(groupedByDepartment).map(
 );
 
 console.log(averageSalaryByDepartment);
-// Output:
-// [
-//   { department: 'HR', averageSalary: 55000 },
-//   { department: 'Engineering', averageSalary: 75000 },
-//   { department: 'Sales', averageSalary: 57500 }
-// ]
-
-// This code first groups the employees by their department using the `reduce` method. It then calculates the average salary for each department by dividing the total salary by the count of employees in that department. Finally, it logs the result to the console.
-
-// Note: Make sure to run this code in an environment that supports JavaScript, such as a web browser console or Node.js.
-
-//
