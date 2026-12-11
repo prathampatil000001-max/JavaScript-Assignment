@@ -97,3 +97,15 @@ console.log(sayHi(" kartik"))
 
 let arr=[1,2,3,4,5]
 arr.forEach((num)=>console.log(num**(1/2)));
+
+let prices=[100,200,300,400]
+prices.forEach((e,i,arr)=>{
+  arr[i]=e-e*0.10
+
+})
+console.log(prices)
+
+let colors=["red","green","blue"]
+colors.forEach((color)=>{
+  console.log(color.toUpperCase())
+})
