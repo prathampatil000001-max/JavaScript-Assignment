@@ -120,3 +120,18 @@ console.log(squares);
 let students = ["Aman", "Kartik", "Rohit", "Sakshi"];
 let upperCaseStudents = students.map((student) =>  student.toUpperCase());
 console.log(upperCaseStudents);
+
+let cart = [
+  { item: "Shirt", price: 500,rating:4.5 },
+  { item: "Pants", price: 800,rating:4.0 },
+  { item: "Shoes", price: 1200,rating:4.8 }
+];
+
+const discountedCart = cart.map((product) => {
+  return {
+    ...product,
+    discountedPrice: product.price - product.price * 0.10
+  };
+});
+
+console.log(discountedCart);
