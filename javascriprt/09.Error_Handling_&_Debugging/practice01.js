@@ -42,4 +42,5 @@ console.log(averageSalaryByDepartment);
 //   { department: 'Sales', averageSalary: 57500 }
 // ]
 
+// This code first groups the employees by their department using the `reduce` method. It then calculates the average salary for each department by dividing the total salary by the count of employees in that department. Finally, it logs the result to the console.
 
