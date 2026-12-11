@@ -116,3 +116,7 @@ const numbers = [1, 2, 3, 4];
 const squares = numbers.map(num => num * num);
 
 console.log(squares);
+
+let students = ["Aman", "Kartik", "Rohit", "Sakshi"];
+let upperCaseStudents = students.map((student) => { return student.toUpperCase(); });
+console.log(upperCaseStudents);
