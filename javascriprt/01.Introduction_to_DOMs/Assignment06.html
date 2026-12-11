@@ -9,7 +9,7 @@
 
     document.addEventListener("keydown", (event) => {
       if (event.code === "Space") {
-        event.preventDefault(); // Prevents page scrolling on Space
+        event.preventDefault(); 
         const randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16).padStart(6, "0");
         colorBox.style.backgroundColor = randomColor;
       }

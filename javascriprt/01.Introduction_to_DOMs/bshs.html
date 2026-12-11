@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Internal JS</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOM Create Element Demo</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1 id="heading">Hello</h1>
-  <button id="btn">Click Me</button>
+  <main id="app" class="container"></main>
 
   <script>
-    document.getElementById("btn").addEventListener("click", function() {
-      document.getElementById("heading").innerHTML = "Hello JavaScript!";
-      document.getElementById("heading").style.backgroundColor = "red";
-    });
+    const heading = document.createElement("h1");
+    heading.textContent = "Hello World!";
+    heading.classList.add("hero-heading", "pop-in");
+
+    document.getElementById("app").append(heading);
   </script>
 </body>
 </html>
