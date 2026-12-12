@@ -135,3 +135,5 @@ const discountedCart = cart.map((product) => {
 });
 
 console.log(discountedCart);
+
+// let promt=require("promt-sync")();
