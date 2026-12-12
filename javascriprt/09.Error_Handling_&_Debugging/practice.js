@@ -150,3 +150,11 @@ let max=nums.reduce((acc,curr)=>{
     return curr>acc?curr:acc;
 },nums[0]);
 console.log(max)
+
+
+// let cart ={
+//   product:[
+//     {name:"Samsung TV",Price:25000,rating:4.5},
+//     {name:"Redmii SmartPhone",price:13000,rating:4.1},
+//   ]
+// }
