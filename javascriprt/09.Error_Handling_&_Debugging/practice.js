@@ -137,3 +137,10 @@ const discountedCart = cart.map((product) => {
 console.log(discountedCart);
 
 // let promt=require("promt-sync")();
+const numberss = [10, 20, 30, 40];
+
+const total = numberss.reduce((sum, num) => {
+    return sum + num;
+}, 0);
+
+console.log(total);
