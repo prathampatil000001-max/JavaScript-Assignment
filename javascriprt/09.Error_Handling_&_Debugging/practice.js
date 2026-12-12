@@ -144,3 +144,9 @@ const total = numberss.reduce((sum, num) => {
 }, 0);
 
 console.log(total);
+
+let nums=[77.88,99,45];
+let max=nums.reduce((acc,curr)=>{
+    return curr>acc?curr:acc;
+},nums[0]);
+console.log(max)
