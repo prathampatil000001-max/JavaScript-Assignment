@@ -1,0 +1,39 @@
+<!-- Assignment 19 — Add Shadow and Background -->
+<!-- Build a card. On button click, add a shadow and change its background to light gray. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Shadow and Background</title>
+</head>
+<body>
+
+    <h1>Card Example</h1>
+
+    <!-- Create Card -->
+
+    <div id="myCard">
+
+        <h2>My Card</h2>
+
+        <p>Hello! This is my first card.</p>
+
+    </div>
+
+    <br>
+
+    <button onclick="changeCard()">Change Card</button>
+      <script>
+
+        function changeCard() {
+            document.getElementById("myCard").style.boxShadow =
+                "5px 5px 10px gray";
+            document.getElementById("myCard").style.backgroundColor =
+                "lightgray";
+
+        }
+
+    </script>
+
+</body>
+</html>

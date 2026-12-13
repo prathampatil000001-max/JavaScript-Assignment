@@ -1,32 +1,38 @@
-<!-- Assignment 17 — Update Box Border and Padding -->
-<!-- Make a box. On button click, change its border to 3px solid green and increase its padding. -->
+<!-- Assignment 16 — Change Multiple Styles -->
+<!-- Create a heading. On button click, change its color to purple, font-size to 28px, and background color to light yellow. -->
 
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Change Box Style</title>
+    <title>Change Multiple Styles</title>
 </head>
 <body>
 
-    <h1>Update Box Border and Padding</h1>
-    <div id="myBox">
-        Hello! I am a Box.
-    </div>
-     <br>
+    <h1 id="myHeading">Hello JavaScript!</h1>
+
     <button onclick="changeStyle()">Change Style</button>
+
     <script>
 
-    function changeStyle() {
+        function changeStyle() {
 
-    document.getElementById("myBox").style.border =
-                "3px solid green";
+            
+            document.getElementById("myHeading").style.color =
+                "purple";
 
-    document.getElementById("myBox").style.padding =
-                "30px";
+            
+            document.getElementById("myHeading").style.fontSize =
+                "28px";
 
-     }
+            
+            document.getElementById("myHeading").style.backgroundColor =
+                "lightyellow";
+
+        }
 
     </script>
 
 </body>
 </html>
+
+

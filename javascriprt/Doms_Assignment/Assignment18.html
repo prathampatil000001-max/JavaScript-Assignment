@@ -1,0 +1,34 @@
+<!-- !-- Assignment 18 — Change Font and Text Color --> -->
+<!-- Create a paragraph. On button click, change its font family to “Courier New” and text color to dark blue. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Font and Color</title>
+</head>
+<body>
+
+    <h1>Change Font Example</h1>
+    <p id="myText">
+        Hello! Welcome to JavaScript.
+    </p>
+    <button onclick="changeStyle()">Change Style</button>
+
+    <script>
+
+        function changeStyle() {
+
+            document.getElementById("myText").style.fontFamily =
+                "Courier New";
+            document.getElementById("myText").style.color =
+                "darkblue";
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+
