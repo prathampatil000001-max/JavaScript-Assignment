@@ -1,0 +1,40 @@
+<!-- Assignment 9 — Random Quote Generator -->
+<!-- Make an array of quotes. On button click, show a random quote and its author on the page. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Quote Generator</title>
+</head>
+<body>
+
+    <h1>Random Quote Generator</h1>
+
+    <h3 id="quote">Click the button</h3>
+
+    <button onclick="showQuote()">New Quote</button>
+
+    <script>
+
+        let quotes = [
+            "Believe in yourself",
+            "Never give up",
+            "Work hard",
+            "Dream big",
+            "Keep learning"
+        ];
+
+        function showQuote() {
+             let randomNumber = Math.floor(
+                Math.random() * quotes.length
+            );
+
+            document.getElementById("quote").innerHTML =
+                quotes[randomNumber];
+
+        }
+
+    </script>
+
+</body>
+</html>

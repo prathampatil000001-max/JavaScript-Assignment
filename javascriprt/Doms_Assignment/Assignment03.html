@@ -1,0 +1,33 @@
+<!-- Assignment 3 — Toggle Text and Color -->
+<!-- Create a box with some text and a button. Each time the button is clicked, change both the text (innerHTML) and the background color of the box. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Text and Color</title>
+</head>
+<body>
+
+    <div id="box" style="background-color: lightblue; padding: 30px;">
+        Hello Students!
+    </div>
+
+    <br>
+
+    <button onclick="change()">Click Me</button>
+
+    <script>
+        function change() {
+
+            document.getElementById("box").innerHTML =
+            "Welcome to JavaScript!";
+
+            document.getElementById("box").style.backgroundColor =
+            "lightgreen";
+
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!-- Assignment 1 — Change Text on Click
+Create a paragraph and a button. When the button is clicked, change the text of the paragraph using innerHTML. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Text</title>
+</head>
+<body>
+
+    <h2>JavaScript DOM Manipulation</h2>
+
+    <p id="myPara">Hello! Welcome to JavaScript.</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("myPara").innerHTML =
+                "Hello! Text has been changed successfully.";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!-- Assignment 4 — Live Character Counter -->
+<!-- Create a text input and show how many characters the user has typed. Update the count live while typing. If length > 40, make the count red using .style. -->
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Character Counter</h2>
+
+    <input type="text" id="myInput" onkeyup="count()">
+
+    <h3 id="result">0</h3>
+
+    <script>
+
+        function count() {
+
+            let a = document.getElementById("myInput").value;
+
+            let b = a.length;
+
+            document.getElementById("result").innerHTML = b;
+
+            if (b > 40) {
+                document.getElementById("result").style.color = "red";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!-- Assignment 7 — Counter App -->
+<!-- Build a Counter App with Increase, Decrease, and Reset buttons. Show the number and change its color (green when positive, red when negative). -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter App</title>
+</head>
+<body>
+
+    <h1>Counter App</h1>
+
+    <h2 id="count">0</h2>
+
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+    <button onclick="reset()">Reset</button>
+
+    <script>
+
+        let number = 0;
+
+        function increase() {
+            number++;
+            document.getElementById("count").innerHTML = number;
+            changeColor();
+        }
+
+        function decrease() {
+            number--;
+            document.getElementById("count").innerHTML = number;
+            changeColor();
+        }
+
+        function reset() {
+            number = 0;
+            document.getElementById("count").innerHTML = number;
+            changeColor();
+        }
+
+        function changeColor() {
+
+            if (number > 0) {
+                document.getElementById("count").style.color = "green";
+            }
+            else if (number < 0) {
+                document.getElementById("count").style.color = "red";
+            }
+            else {
+                document.getElementById("count").style.color = "black";
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

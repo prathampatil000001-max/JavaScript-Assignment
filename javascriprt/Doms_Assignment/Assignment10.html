@@ -1,0 +1,41 @@
+<!-- Assignment 10 — Mini Todo List -->
+<!-- Build a small Todo List. User can add tasks. Each task must have a Delete button that removes it from the list. -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Todo List</title>
+</head>
+<body>
+
+    <h1>My Todo List</h1>
+
+    <input type="text" id="task" placeholder="Enter your task">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <script>
+
+        function addTask() {
+            let myTask = document.getElementById("task").value;
+            if (myTask === "") {
+
+                alert("Please enter a task");
+
+            } else {
+                document.getElementById("taskList").innerHTML +=
+                    "<li>" + myTask +
+                    " <button onclick='this.parentElement.remove()'>Delete</button></li>";
+                document.getElementById("task").value = "";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
