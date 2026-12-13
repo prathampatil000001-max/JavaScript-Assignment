@@ -1,0 +1,24 @@
+<!-- Assignment 13 — Insert Text into Empty Div -->
+<!-- Create an empty div and a button. When the button is clicked, insert the text “Content loaded successfully” inside the div. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insert Text</title>
+</head>
+<body>
+
+    <h1>Insert Text Example</h1>
+    <div id="myDiv"></div>
+     <br>
+    <button onclick="addText()">Load Content</button>
+    <script>
+
+        function addText() {
+            document.getElementById("myDiv").innerHTML =
+                "Content loaded successfully";
+
+        }</script>
+
+</body>
+</html>

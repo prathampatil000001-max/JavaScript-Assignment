@@ -1,0 +1,27 @@
+<!-- Assignment 15 — Change Status Message -->
+<!-- Create a status message that starts as “Waiting…”. On button click, change it to “Process completed”. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Status Message</title>
+</head>
+<body>
+
+    <h1>Status Message</h1>
+    <p id="status">Waiting...</p>
+    <button onclick="changeStatus()">Complete Process</button>
+
+    <script>
+
+        function changeStatus() {
+
+        document.getElementById("status").innerHTML =
+        "Process completed";
+
+        }
+
+    </script>
+
+</body>
+</html>

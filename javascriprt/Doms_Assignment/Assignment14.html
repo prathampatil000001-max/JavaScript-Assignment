@@ -1,0 +1,28 @@
+<!-- Assignment 14 — Copy Text Between Paragraphs -->
+<!-- Build two paragraphs. On button click, change the text of the first paragraph to match the second paragraph’s text. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Copy Text</title>
+</head>
+<body>
+
+    <h1>Copy Text Example</h1>
+    <p id="para1">Hello Student</p>
+    <p id="para2">Welcome to JavaScript Learning</p>
+    <button onclick="copyText()">Copy Text</button>
+
+    <script>
+    function copyText() {
+
+    let text = document.getElementById("para2").innerHTML;
+
+    document.getElementById("para1").innerHTML = text;
+
+    }
+
+    </script>
+
+</body>
+</html>

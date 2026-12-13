@@ -1,0 +1,26 @@
+<!-- Assignment 12 — Update Heading Text -->
+<!-- Make a heading that says “Old Title”. On button click, replace it with “New Title Updated”. -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Heading</title>
+</head>
+<body>
+
+    <h1 id="heading">Old Title</h1>
+
+    <button onclick="changeHeading()">Change Title</button>
+
+    <script>
+
+        function changeHeading() {
+
+            document.getElementById("heading").innerHTML =
+                "New Title Updated";
+
+        }
+
+    </script>
+
+</body>
+</html>
