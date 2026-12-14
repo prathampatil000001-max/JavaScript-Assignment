@@ -46,3 +46,11 @@ let c=50;
 let d=90;
 [c,d]=[d,c];
 console.log(d,b);
+
+var students = ["Jenil", "Arjun", "Krishna", "Yashvi","Yashika","Yashomati"];
+
+var [first, second, ...others] = students;
+
+console.log(first);   // Jenil
+console.log(second);  // Arjun
+console.log(others);  // ["Krishna", "Yashvi"]
