@@ -54,3 +54,8 @@ var [first, second, ...others] = students;
 console.log(first);   // Jenil
 console.log(second);  // Arjun
 console.log(others);  // ["Krishna", "Yashvi"]
+
+
+const student=["ved","het","dev","aditya","Aman"]
+let =[sub1,sub2,...lab3]=student
+console.log(lab3,sub1,sub2)
