@@ -33,3 +33,16 @@ var [name, age = 18] = arr;
 
 console.log(name); // Krishna
 console.log(age);  // 18 (default)
+
+var a = 10;
+var b = 20;
+
+[a, b] = [b, a];
+
+console.log(a, b); // 20 10
+
+
+let c=50;
+let d=90;
+[c,d]=[d,c];
+console.log(d,b);
