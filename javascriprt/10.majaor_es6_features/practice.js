@@ -22,7 +22,7 @@ console.log(sub1,sub2)
 
 var marks = [90, 85, 78, 92];
 
-var [first, , third] = marks;
+var [first,  ,third] = marks;//skip method 
 
 console.log(first); // 90
 console.log(third); // 78
