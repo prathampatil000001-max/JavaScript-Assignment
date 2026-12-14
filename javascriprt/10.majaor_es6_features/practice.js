@@ -26,3 +26,10 @@ var [first,  ,third] = marks;//skip method
 
 console.log(first); // 90
 console.log(third); // 78
+
+var arr = ["Krishna"];
+
+var [name, age = 18] = arr;
+
+console.log(name); // Krishna
+console.log(age);  // 18 (default)
