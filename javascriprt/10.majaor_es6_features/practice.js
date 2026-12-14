@@ -1,6 +1,17 @@
-var student = ["Arjun", 18, "CSE"];
+// var student = ["Arjun", 18, "CSE"];
 
-var name = student[0];
-var age = student[1];
-var branch = student[2];
+// var name = student[0];
+// var age = student[1];
+// var branch = student[2];
 
+var arr = ["Mahir", 19, "CSE"];
+
+var [name, age, branch] = arr;
+
+console.log(name);   // Mahir
+console.log(age);    // 19
+console.log(branch); // CSE
+
+let subjects=["HTML","CSS", "JS","Python"]
+let [sub1,sub2,sub3,sub4]=subjects;
+console.log(sub1,sub2)
