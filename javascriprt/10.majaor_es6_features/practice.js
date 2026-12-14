@@ -59,3 +59,10 @@ console.log(others);  // ["Krishna", "Yashvi"]
 const student=["ved","het","dev","aditya","Aman"]
 let =[sub1,sub2,...lab3]=student
 console.log(lab3,sub1,sub2)
+
+// var student = { name: "Yashvi" };
+
+// var { name, branch = "CSE" } = student;
+
+// console.log(branch); // CSE (default)
+
