@@ -16,6 +16,13 @@ let subjects=["HTML","CSS", "JS","Python"]
 let [sub1,sub2,sub3,sub4]=subjects;
 console.log(sub1,sub2)
 
-let marks=[95,88,53]
-let [math,chemistry,physics]=marks
-console.log(math,chemistry,physics)
+// let marks=[95,88,53]
+// let [math,chemistry,physics]=marks
+// console.log(math,chemistry,physics)
+
+var marks = [90, 85, 78, 92];
+
+var [first, , third] = marks;
+
+console.log(first); // 90
+console.log(third); // 78
