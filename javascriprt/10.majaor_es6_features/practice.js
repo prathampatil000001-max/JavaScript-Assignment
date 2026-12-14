@@ -66,3 +66,14 @@ var { name, branch = "CSE" } = students;
 
 console.log(branch); // CSE (default)
 
+var studentss = {
+    name: "Jenil",
+    marks: {
+        math: 90,
+        physics: 88
+    }
+};
+
+var { name, marks: { math, physics } } = studentss;
+
+console.log(math, physics); // 90 88
