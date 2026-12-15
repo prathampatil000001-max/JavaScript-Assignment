@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "age": 21,
+    "contact": "9000000001",
+    "img": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "name": "Priya Patel",
+    "age": 22,
+    "contact": "9000000002",
+    "img": "https://i.pravatar.cc/150?img=2"
+  }
+]
