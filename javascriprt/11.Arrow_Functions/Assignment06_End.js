@@ -300,5 +300,30 @@ const movies = [
     { title: "Tenet", rating: 7.5 }
 ];
 
+// ======================================/////////////////////////////////////////////////////===========================================
+
+// C. filter()
+// 01]Guess the output of the following code:
+const numbers = [10, 15, 20, 25, 30];
+
+const result = numbers.filter(num => num >= 20);
+
+console.log(result);
 
 
+// 02]
+const numbers = [5, 12, 18, 7, 25];
+
+const result = numbers.filter(num => {
+    return num > 10;
+});
+
+console.log(result);
+
+// 03]What is the purpose of the filter() method? What does it return?
+
+const numbers = [5, 12, 18, 7, 25];
+
+const result = numbers.filter(num => num > 10);
+
+console.log(result);
