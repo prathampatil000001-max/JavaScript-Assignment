@@ -77,3 +77,8 @@ var studentss = {
 var { name, marks: { math, physics } } = studentss;
 
 console.log(math, physics); // 90 88
+
+let m1=90;
+let m2=99;
+let total=m1+m2
+console.log(`the first student marks is ${m1} and the second student marks is${m2} and the total marks is ${total}`)
