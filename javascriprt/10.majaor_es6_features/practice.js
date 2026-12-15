@@ -82,3 +82,16 @@ let m1=90;
 let m2=99;
 let total=m1+m2
 console.log(`the first student marks is ${m1} and the second student marks is${m2} and the total marks is ${total}`)
+
+var students = {
+    name: "Priyesha",
+    age: 19,
+    scores: {
+        html: 88,
+        css: 92,
+        js: 94
+    },
+    hobbies: ["Reading", "Coding", "Music"]
+};
+
+console.log(studentss)
