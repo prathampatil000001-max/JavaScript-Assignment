@@ -95,3 +95,7 @@ var students = {
 };
 
 console.log(studentss)
+
+let isAdmin=true;
+console.log(`The Admin panel is ${isAdmin ?`accessible`:`not accesseable`}`)
+
