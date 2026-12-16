@@ -1,14 +1,24 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>JSON Data</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
 <body>
+  <button id="btn">change background color</button>
 
-    <h1>User Details</h1>
+  <script >
+  let btn = document.getElementById("btn");
+btn.addEventListener("click", function () {
+  localStorage.setItem("color", "red");
 
-    <div id="container"></div>
+  document.body.style.backgroundColor = "blue";
+});
 
-    <script src="script.js"></script>
+let color = localStorage.getItem("color");
+console.log(color);
+
+document.body.style.backgroundColor = color;</script>
 </body>
 </html>

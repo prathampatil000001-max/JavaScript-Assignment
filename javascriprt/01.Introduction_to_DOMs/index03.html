@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="practice.js" defer></script>
+    <style>
+        #main-content{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            row-gap: 40px;
+            
+        }
+        #main-content > div{
+            width: 300px;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-radius: 30px;
+            padding: 20px 0;
+            box-shadow: 2px 4px 5px;
+            margin: 0;
+        }
+         #main-content > div>img{
+            border-radius: 50%;
+         }
+         .name{
+            color: rgb(49, 49, 188);
+            font-size: 30px;
+         }
+    </style>
+</head>
+<body>
+    <h1>Welcome to JS class</h1>
+
+    <div id="main-content"></div>
+    
+</body>
+</html>
