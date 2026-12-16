@@ -34,3 +34,7 @@ console.log(sum(...numbers));     // 60
 console.log(Math.min(...[85, 92, 78]));  // 92
 
 console.log(Math.max(...[85, 92, 78])); 
+
+let studentss=["darshit","daksh","darsh","dev","om"]
+let [s1,s2,s3, ...others]=studentss
+console.log(others,s1,s2,s3)
