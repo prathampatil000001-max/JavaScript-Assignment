@@ -9,3 +9,12 @@ let marks = { html: 90, css: 88 };
 let student = { ...info, ...marks };
 
 console.log(student)
+
+function sum(a, b, c) {
+  return a + b + c;
+}
+
+let nums = [10, 20, 30];
+console.log(sum(...nums));     // 60
+
+console.log(Math.max(...[85, 92, 78]));  // 92
