@@ -104,3 +104,9 @@ console.log(`The Admin panel is ${isAdmin ?`accessible`:`not accesseable`}`)
 let html = ["HTML", "Tags"];
 let css = ["CSS", "Selectors"];
 let topics = [...html, ...css];  // ["HTML", "Tags", "CSS", "Selectors"]
+
+let arrrey = [1, 2, 3];
+let result = [0, ...arrrey, 4];     // [0, 1, 2, 3, 4]
+console.log(result)
+
+
