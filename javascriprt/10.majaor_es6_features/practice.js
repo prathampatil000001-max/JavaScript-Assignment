@@ -109,4 +109,6 @@ let arrrey = [1, 2, 3];
 let result = [0, ...arrrey, 4];     // [0, 1, 2, 3, 4]
 console.log(result)
 
-
+let names = "Krishna";
+let letters = [...names];         // ["K", "r", "i", "s", "h", "n", "a"]
+console.log(letters)
