@@ -32,3 +32,5 @@ let numbers = [10, 20, 30];
 console.log(sum(...numbers));     // 60
 
 console.log(Math.min(...[85, 92, 78]));  // 92
+
+console.log(Math.max(...[85, 92, 78])); 
