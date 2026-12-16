@@ -18,3 +18,8 @@ let nums = [10, 20, 30];
 console.log(sum(...nums));     // 60
 
 console.log(Math.max(...[85, 92, 78]));  // 92
+
+let students = { name: "Jenil", age: 19 };
+let updated = { ...students, age: 20, branch: "CSE" };
+// age becomes 20, branch is added
+console.log(updated)
