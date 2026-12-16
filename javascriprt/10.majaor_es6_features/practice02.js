@@ -23,3 +23,12 @@ let students = { name: "Jenil", age: 19 };
 let updated = { ...students, age: 20, branch: "CSE" };
 // age becomes 20, branch is added
 console.log(updated)
+
+function sum(a, b, c) {
+  return a + b + c;
+}
+
+let numbers = [10, 20, 30];
+console.log(sum(...numbers));     // 60
+
+console.log(Math.max(...[85, 92, 78]));  // 92
