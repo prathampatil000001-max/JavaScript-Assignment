@@ -114,7 +114,7 @@ let letters = [...names];         // ["K", "r", "i", "s", "h", "n", "a"]
 console.log(letters)
 
 
-let studentsss = { name: "Arjun", age: 18 };
-let newStudent = { ...studentsss };
+let coders = { name: "Arjun", age: 18 };
+let newStudent = { ...coders };
 
 console.log(students)
