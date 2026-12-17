@@ -118,3 +118,82 @@ let coders = { name: "Arjun", age: 18 };
 let newStudent = { ...coders };
 
 console.log(students)
+
+
+// 2. Property Shorthand
+// When the variable name and the property name are the same, you can omit the value.
+
+// Before ES6:
+
+// const name = "Arjun";
+// const age = 19;
+
+// const students = {
+//   name: name,
+//   age: age
+// };
+
+// const user={
+//     name :username,
+//     age,
+//     city:address.split(",")[0]
+// } 
+// console.log(user)
+
+//   ======================================  Property shorthand    ============================
+/*
+const name = "Krishna";
+const age = 19;
+const city="varanasi"
+
+// const student = {
+//   name: name,
+//   age: age,
+//   city:city
+// };
+
+// or 
+
+// const student = {
+//   name,
+//   age,
+//   city,
+// };
+
+// or  
+
+let student={name,age,city}
+console.log(student)
+
+let username="anjalee"
+let age=21
+let address="Rajatalab,Varanasi"
+let user={
+    name:username,
+    age,     //prop shorthand
+    city:address.split(",")[0]
+}
+console.log(user)
+*/
+function creatCars(brand,model,type){
+    return {brand,model,type}
+}
+let car1=creatCars("Toyato","fortunar","Petrol")
+let car2=creatCars("Tata","Nexon","Diesel")
+console.log(car1,car2)
+// ======================================   Method Shorthand  ============================
+
+// const user={
+//     name:"Krishna",
+//     userInfo:function(){
+//         return `Hi I am ${this.name}`
+//     }
+// }
+// or
+const user1={
+    name:"Krishna",
+    userInfo(){
+        return `Hi I am ${this.name}`
+    }
+}
+console.log(userInfo())
