@@ -1158,3 +1158,10 @@ let Product={
     }
 }
 console.log(Product.name+"has a fimnal price"+Product.calculateFinalPrice()+"RS")
+
+const menu={
+    10:"Pizaa",
+    9:"dosaa",
+    name:"Madras cafe:"
+}
+console.log(objest.key(menu))

@@ -24,6 +24,12 @@ document.addEventListener("keydown", function(event) {
 
 });
 
+let color = localStorage.getItem("color");
+console.log(color);
+let text = localStorage.getItem("text");
+btn.innerHTML = text;
+
+document.body.style.backgroundColor = color;</script>
 </script>
 
 </body>

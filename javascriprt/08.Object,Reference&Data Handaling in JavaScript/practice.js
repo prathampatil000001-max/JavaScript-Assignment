@@ -5,3 +5,4 @@ var students = [
 ];
 console.log(students[0]);         // first object
 console.log(students[1].name);    // Kabir
+
