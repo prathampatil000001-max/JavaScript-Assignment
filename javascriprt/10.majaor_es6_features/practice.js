@@ -206,3 +206,19 @@ let cafe={
 }
 
 console.log(cafe)
+
+
+const name = "Arjun";
+const age = 19;
+const subject = "Maths";
+
+const student = {
+  name,                // Property shorthand
+  age,
+  [subject]: 90,       // Computed property
+  greet() {            // Method shorthand
+    console.log(`Hi, I am ${this.age}year old`);
+  }
+};
+
+student.greet(); // Hi, I am Arjun
