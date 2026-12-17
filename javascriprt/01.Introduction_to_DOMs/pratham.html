@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter App</title>
+</head>
+<body>
+
+    <h1>Counter App</h1>
+
+    <h2 id="count">0</h2>
+
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+    <button onclick="reset()">Reset</button>
+
+    <script>
+        // 1. Page load hone par saved value uthao, agar nahi hai to 0 rakho
+        let number = Number(localStorage.getItem("savedCount")) || 0;
+
+        // 2. Starting mein hi number aur color screen par show karo
+        document.getElementById("count").innerHTML = number;
+        changeColor();
+
+        function increase() {
+            number++;
+            updateDisplay();
+        }
+
+        function decrease() {
+            number--;
+            updateDisplay();
+        }
+
+        function reset() {
+            number = 0;
+            updateDisplay();
+        }
+
+        // 3. Number update karne aur localStorage mein save karne ka common function
+        function updateDisplay() {
+            document.getElementById("count").innerHTML = number;
+            localStorage.setItem("savedCount", number); // Value yahan store ho rahi hai
+            changeColor();
+        }
+
+        function changeColor() {
+            if (number > 0) {
+                document.getElementById("count").style.color = "green";
+            }
+            else if (number < 0) {
+                document.getElementById("count").style.color = "red";
+            }
+            else {
+                document.getElementById("count").style.color = "black";
+            }
+        }
+    </script>
+
+</body>
+</html>
