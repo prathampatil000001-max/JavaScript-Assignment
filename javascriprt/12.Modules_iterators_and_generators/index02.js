@@ -1,4 +1,4 @@
 import * as tools from "./utils.js";
 
-tools.sayHi();
+tools.sayBye();
 console.log(tools.company);
