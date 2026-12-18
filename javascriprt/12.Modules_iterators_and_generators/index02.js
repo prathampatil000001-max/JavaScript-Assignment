@@ -1,0 +1,1 @@
+import mainCourse, { duration, getFees } from "./jcwjid.js";
