@@ -16,3 +16,7 @@ class Student {
     console.log(`hii, I am ${this.name}`)
   }
 }
+let s1=new Student("Vinod ");
+console.log(s1);
+console.log(s1.name);
+s1.introduce(); 
