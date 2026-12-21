@@ -133,4 +133,3 @@ const s1 = new Student("Rahul", 21, "BTech CSE");
 
 s1.display();
 
-//
