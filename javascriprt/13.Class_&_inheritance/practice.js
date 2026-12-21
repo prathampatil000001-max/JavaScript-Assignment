@@ -159,6 +159,5 @@ class Manager extends Employee {
   }
 }
 
-// Example usage
 const manager1 = new Manager("Aniket", 101, "IT", 10);
 manager1.displayDetails();
