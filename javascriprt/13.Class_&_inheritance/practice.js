@@ -1,21 +1,21 @@
-class Student {
-    constructor(name, age) {
-        this.name = name;
-        this.age = age;
-    }
+// class Student {
+//     constructor(name, age) {
+//         this.name = name;
+//         this.age = age;
+//     }
 
-    introduce() {
-        console.log(`My name is ${this.name}`);
-        console.log(`My age is ${this.age}`);
-    }
-}
+//     introduce() {
+//         console.log(`My name is ${this.name}`);
+//         console.log(`My age is ${this.age}`);
+//     }
+// }
 
-// Creating objects
-const s1 = new Student("Rahul", 21);
-const s2 = new Student("Priya", 22);
+// // Creating objects
+// const s1 = new Student("Rahul", 21);
+// const s2 = new Student("Priya", 22);
 
-s1.introduce();
-s2.introduce();
+// s1.introduce();
+// s2.introduce();
 
 
 class product{
@@ -31,3 +31,55 @@ class product{
 let product1 = new product("Vivo V80 FE",51000)
 console.log(product1)
 product1.displayDeatls()
+
+// Parent class
+class Person {
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    introduce() {
+        console.log(`Name: ${this.name}`);
+        console.log(`Age: ${this.age}`);
+    }
+}
+
+// Child class
+class Student extends Person {
+    study() {
+        console.log(`${this.name} is studying`);
+    }
+}
+
+// Creating object
+const s1 = new Student("Rahul", 21);
+
+s1.introduce();
+s1.study();
+
+// class BankAccount{
+//     constructor(accHolder,balance){
+//         this.accHolder=accHolder
+//         this.balance=balance
+//     }
+// }
+// deposite(amount){
+//        this.balance=amount
+ 
+// }
+// withdraw(amount){
+//     if (this.balance>=0 && amount<=this.balance){
+//         this.balance-=amount;
+
+//     }
+//     else{
+//         console.log("Insufficent Balance")
+
+//     }
+//     checkBalance(){
+//         return this.balance;
+//     }
+// }
+// let BankAccount=new BankAccount("vinod",5000)
+// console.log(BankAccount.accHolder,balance)
