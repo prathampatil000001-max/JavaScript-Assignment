@@ -133,3 +133,32 @@ const s1 = new Student("Rahul", 21, "BTech CSE");
 
 s1.display();
 
+class Employee {
+  constructor(name, employeeId, department) {
+    this.name = name;
+    this.employeeId = employeeId;
+    this.department = department;
+  }
+
+  displayDetails() {
+    console.log(`Name: ${this.name}`);
+    console.log(`Employee ID: ${this.employeeId}`);
+    console.log(`Department: ${this.department}`);
+  }
+}
+
+class Manager extends Employee {
+  constructor(name, employeeId, department, teamSize) {
+    super(name, employeeId, department);
+    this.teamSize = teamSize;
+  }
+
+  displayDetails() {
+    super.displayDetails();
+    console.log(`Team Size: ${this.teamSize}`);
+  }
+}
+
+// Example usage
+const manager1 = new Manager("Aniket", 101, "IT", 10);
+manager1.displayDetails();
