@@ -18,45 +18,45 @@
 // s2.introduce();
 
 
-class product{
-    constructor(name,price){
-        this.name =name;
-        this.price=price;
-    }
-    displayDeatls(){
-        console.log(`The Product ${this.name} is of the price  ${this.price}`)
-    }
+// class product{
+//     constructor(name,price){
+//         this.name =name;
+//         this.price=price;
+//     }
+//     displayDeatls(){
+//         console.log(`The Product ${this.name} is of the price  ${this.price}`)
+//     }
 
-}
-let product1 = new product("Vivo V80 FE",51000)
-console.log(product1)
-product1.displayDeatls()
+// }
+// let product1 = new product("Vivo V80 FE",51000)
+// console.log(product1)
+// product1.displayDeatls()
 
-// Parent class
-class Person {
-    constructor(name, age) {
-        this.name = name;
-        this.age = age;
-    }
+// // Parent class
+// class Person {
+//     constructor(name, age) {
+//         this.name = name;
+//         this.age = age;
+//     }
 
-    introduce() {
-        console.log(`Name: ${this.name}`);
-        console.log(`Age: ${this.age}`);
-    }
-}
+//     introduce() {
+//         console.log(`Name: ${this.name}`);
+//         console.log(`Age: ${this.age}`);
+//     }
+// }
 
-// Child class
-class Student extends Person {
-    study() {
-        console.log(`${this.name} is studying`);
-    }
-}
+// // Child class
+// class Student extends Person {
+//     study() {
+//         console.log(`${this.name} is studying`);
+//     }
+// }
 
-// Creating object
-const s1 = new Student("Rahul", 21);
+// // Creating object
+// const s1 = new Student("Rahul", 21);
 
-s1.introduce();
-s1.study();
+// s1.introduce();
+// s1.study();
 
 // class BankAccount{
 //     constructor(accHolder,balance){
@@ -105,3 +105,30 @@ class Car extends Vehicle {
 const myCar = new Car("Toyota", "Camry");
 myCar.start(); // Toyota Camry is starting.
 myCar.drive(); // Toyota Camry is driving.
+
+
+class Person {
+    constructor(name, age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+
+class Student extends Person {
+    constructor(name, age, course) {
+
+        super(name, age);
+
+        this.course = course;
+    }
+
+    display() {
+        console.log(this.name);
+        console.log(this.age);
+        console.log(this.course);
+    }
+}
+
+const s1 = new Student("Rahul", 21, "BTech CSE");
+
+s1.display();
