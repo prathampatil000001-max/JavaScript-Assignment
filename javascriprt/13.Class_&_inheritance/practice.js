@@ -83,3 +83,25 @@ s1.study();
 // }
 // let BankAccount=new BankAccount("vinod",5000)
 // console.log(BankAccount.accHolder,balance)
+
+class Vehicle {
+  constructor(brand, model) {
+    this.brand = brand;
+    this.model = model;
+  }
+
+  start() {
+    console.log(`${this.brand} ${this.model} is starting.`);
+  }
+}
+
+class Car extends Vehicle {
+  drive() {
+    console.log(`${this.brand} ${this.model} is driving.`);
+  }
+}
+
+// Example usage
+const myCar = new Car("Toyota", "Camry");
+myCar.start(); // Toyota Camry is starting.
+myCar.drive(); // Toyota Camry is driving.
