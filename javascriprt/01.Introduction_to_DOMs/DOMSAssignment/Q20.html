@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <body onload="applyTheme()">
+
+<script>
+    function applyTheme() {
+        let theme = localStorage.getItem("theme");
+
+        if (theme === "dark") {
+            document.body.style.background = "black";
+            document.body.style.color = "white";
+        } else if (theme === "blue") {
+            document.body.style.background = "lightblue";
+        } else {
+            document.body.style.background = "white";
+        }
+    }
+</script>
+</body>
+</body>
+</html>

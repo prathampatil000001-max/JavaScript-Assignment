@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="movies"></ul>
+
+<script>
+    function saveMovies() {
+        let movies = ["Pushpa", "KGF", "RRR", "Dangal", "3 Idiots"];
+
+        localStorage.setItem("movies", JSON.stringify(movies));
+    }
+
+    function getMovies() {
+        let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+        document.getElementById("movies").innerHTML =
+            movies.map(movie => `<li>${movie}</li>`).join("");
+    }
+
+    saveMovies();
+    getMovies();
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="list"></ul>
+
+<script>
+    function showMovies() {
+        let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+        document.getElementById("list").innerHTML =
+            movies.map((m, i) =>
+                `<li>${m} <button onclick="deleteMovie(${i})">Delete</button></li>`
+            ).join("");
+    }
+
+    function deleteMovie(index) {
+        let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+        movies.splice(index, 1);
+
+        localStorage.setItem("movies", JSON.stringify(movies));
+
+        showMovies();
+    }
+
+    showMovies();
+</script>
+</body>
+</html>

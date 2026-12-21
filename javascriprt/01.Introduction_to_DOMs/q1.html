@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Save Theme</title>
+</head>
+<body>
+
+    <h2>LocalStorage Theme</h2>
+
+    <button onclick="saveTheme()">Save Theme</button>
+    <button onclick="getTheme()">Get Theme</button>
+
+    <p id="result"></p>
+
+    <script>
+        function saveTheme() {
+            localStorage.setItem("theme", "dark");
+        }
+
+        function getTheme() {
+            let theme = localStorage.getItem("theme");
+            document.getElementById("result").innerHTML = theme;
+        }
+    </script>
+
+</body>
+</html>

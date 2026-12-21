@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="skills"></ul>
+
+<script>
+    let skills = [
+        { name: "HTML", learned: false },
+        { name: "CSS", learned: false },
+        { name: "JavaScript", learned: false }
+    ];
+
+    localStorage.setItem("skills", JSON.stringify(skills));
+
+    function showSkills() {
+        skills = JSON.parse(localStorage.getItem("skills"));
+
+        document.getElementById("skills").innerHTML =
+            skills.map((s, i) =>
+                `<li>${s.name}
+                <button onclick="learn(${i})">Learned</button>
+                </li>`
+            ).join("");
+    }
+
+    function learn(index) {
+        skills[index].learned = true;
+
+        localStorage.setItem("skills", JSON.stringify(skills));
+
+        showSkills();
+    }
+
+    showSkills();
+</script>
+</body>
+</html>

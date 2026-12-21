@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="deleteKey('name')">Delete Name</button>
+<button onclick="deleteKey('age')">Delete Age</button>
+<button onclick="deleteKey('city')">Delete City</button>
+<button onclick="deleteKey('hobby')">Delete Hobby</button>
+
+<script>
+    localStorage.setItem("name", "Rahul");
+    localStorage.setItem("age", "20");
+    localStorage.setItem("city", "Surat");
+    localStorage.setItem("hobby", "Cricket");
+
+    function deleteKey(key) {
+        localStorage.removeItem(key);
+        alert(key + " Deleted");
+    }
+</script>
+</body>
+</html>

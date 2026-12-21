@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="showColor()">Show Color</button>
+    <h2 id="result"></h2>
+
+    <script>
+        localStorage.setItem("favColor", "Blue");
+
+        function showColor() {
+            document.getElementById("result").innerHTML =
+                localStorage.getItem("favColor");
+        }
+    </script>
+</body>
+</html>

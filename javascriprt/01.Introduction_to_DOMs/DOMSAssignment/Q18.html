@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="skills"></ul>
+
+<script>
+    let skills = JSON.parse(localStorage.getItem("skills")) || [];
+
+    document.getElementById("skills").innerHTML =
+        skills.map(s =>
+            `<li style="color:${s.learned ? 'green' : 'gray'}">
+                ${s.name}
+            </li>`
+        ).join("");
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="toggle()">Toggle Notifications</button>
+
+<script>
+    function toggle() {
+        let value = localStorage.getItem("notificationsEnabled");
+
+        let newValue = value !== "true";
+
+        localStorage.setItem("notificationsEnabled", newValue);
+
+        alert(newValue);
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function saveCity(city) {
+        localStorage.setItem("city", city);
+    }
+
+    function getCity() {
+        return localStorage.getItem("city") || "Not found";
+    }
+
+    saveCity("Ahmedabad");
+    console.log(getCity());
+</script>
+</body>
+</html>

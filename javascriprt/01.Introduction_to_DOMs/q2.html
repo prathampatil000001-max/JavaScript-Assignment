@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Todo App</h2>
+    <input id="todoInput" type="text" placeholder="Enter a todo">
+    <button id="addBtn">Add Todo</button>
+    <ul id="todoList"></ul>
+
+    <script>function saveUsername(name) {
+  localStorage.setItem("username", name);
+}
+function getUsername() {
+  return localStorage.getItem("username"); // null if not found
+}
+saveUsername("darsh");
+console.log(getUsername());</script>
+</body>
+</html>
+</html>

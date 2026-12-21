@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="saveData()">Save Data</button>
+<button onclick="removeData()">Remove Name</button>
+
+<script>
+    function saveData() {
+        localStorage.setItem("name", "Rahul");
+        localStorage.setItem("age", 20);
+        localStorage.setItem("city", "Ahmedabad");
+    }
+
+    function removeData() {
+        localStorage.removeItem("name");
+    }
+</script>
+</body>
+</html>

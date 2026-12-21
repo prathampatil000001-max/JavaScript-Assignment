@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<h2 id="result"></h2>
+
+<script>
+    localStorage.setItem("siblings", 2);
+
+    let siblings = Number(localStorage.getItem("siblings"));
+
+    document.getElementById("result").innerHTML =
+        siblings + " - " + typeof siblings;
+</script>
+</body>
+</html>
