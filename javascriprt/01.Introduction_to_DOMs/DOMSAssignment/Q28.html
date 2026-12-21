@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select id="mood">
+    <option>Happy</option>
+    <option>Neutral</option>
+    <option>Sad</option>
+</select>
+
+<button onclick="saveMood()">Save Mood</button>
+
+<h2 id="result"></h2>
+
+<script>
+    function saveMood() {
+        let data = {
+            mood: mood.value,
+            date: new Date().toDateString()
+        };
+
+        localStorage.setItem("mood", JSON.stringify(data));
+
+        showMood();
+    }
+
+    function showMood() {
+        let data = JSON.parse(localStorage.getItem("mood"));
+
+        if (data) {
+            result.innerHTML = data.mood + " - " + data.date;
+        }
+    }
+
+    showMood();
+</script>
+</body>
+</html>

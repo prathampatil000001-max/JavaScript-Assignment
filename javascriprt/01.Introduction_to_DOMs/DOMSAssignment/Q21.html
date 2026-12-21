@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="changeSize('small')">Small</button>
+<button onclick="changeSize('medium')">Medium</button>
+<button onclick="changeSize('large')">Large</button>
+
+<script>
+    function changeSize(size) {
+        localStorage.setItem("fontSize", size);
+        applySize();
+    }
+
+    function applySize() {
+        let size = localStorage.getItem("fontSize") || "medium";
+
+        document.body.style.fontSize =
+            size === "small" ? "14px" :
+            size === "large" ? "24px" : "18px";
+    }
+
+    applySize();
+</script>
+</body>
+</html>

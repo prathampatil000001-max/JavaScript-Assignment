@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="note" placeholder="Write note">
+<button onclick="addNote()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+    function showNotes() {
+        let notes = JSON.parse(localStorage.getItem("notes")) || [];
+
+        list.innerHTML = notes.map((n, i) =>
+            `<li>${n} <button onclick="deleteNote(${i})">Delete</button></li>`
+        ).join("");
+    }
+
+    function addNote() {
+        let notes = JSON.parse(localStorage.getItem("notes")) || [];
+
+        if (note.value.trim() === "") return;
+
+        notes.push(note.value);
+
+        localStorage.setItem("notes", JSON.stringify(notes));
+
+        note.value = "";
+        showNotes();
+    }
+
+    function deleteNote(index) {
+        let notes = JSON.parse(localStorage.getItem("notes")) || [];
+
+        notes.splice(index, 1);
+
+        localStorage.setItem("notes", JSON.stringify(notes));
+
+        showNotes();
+    }
+
+    showNotes();
+</script>
+</body>
+</html>

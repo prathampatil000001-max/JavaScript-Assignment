@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div onclick="view('Laptop')">Laptop</div>
+<div onclick="view('Mobile')">Mobile</div>
+<div onclick="view('Tablet')">Tablet</div>
+<div onclick="view('Watch')">Watch</div>
+
+<h2>Recently Viewed</h2>
+<ul id="list"></ul>
+
+<script>
+    function view(product) {
+        let items = JSON.parse(localStorage.getItem("recent")) || [];
+
+        items = items.filter(p => p !== product);
+
+        items.unshift(product);
+
+        items = items.slice(0, 3);
+
+        localStorage.setItem("recent", JSON.stringify(items));
+
+        show();
+    }
+
+    function show() {
+        let items = JSON.parse(localStorage.getItem("recent")) || [];
+
+        list.innerHTML = items.map(p => `<li>${p}</li>`).join("");
+    }
+
+    show();
+</script>
+</body>
+</html>

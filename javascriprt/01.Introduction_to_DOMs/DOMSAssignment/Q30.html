@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Favorite Quotes</h2>
+
+<div id="quotes"></div>
+
+<h2>My Favorites</h2>
+<ul id="favorites"></ul>
+
+<script>
+    let quotes = [
+        "Never Give Up",
+        "Believe in Yourself",
+        "Work Hard",
+        "Dream Big",
+        "Stay Positive"
+    ];
+
+    function showQuotes() {
+        let fav = JSON.parse(localStorage.getItem("favorites")) || [];
+
+        document.getElementById("quotes").innerHTML =
+            quotes.map((q, i) =>
+                `<p>${q}
+                <button onclick="addFavorite(${i})">❤️</button>
+                </p>`
+            ).join("");
+
+        document.getElementById("favorites").innerHTML =
+            fav.map(q => `<li>${q}</li>`).join("");
+    }
+
+    function addFavorite(index) {
+        let fav = JSON.parse(localStorage.getItem("favorites")) || [];
+
+        if (!fav.includes(quotes[index])) {
+            fav.push(quotes[index]);
+        }
+
+        localStorage.setItem("favorites", JSON.stringify(fav));
+
+        showQuotes();
+    }
+
+    showQuotes();
+</script>
+</body>
+</html>

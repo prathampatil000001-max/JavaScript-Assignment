@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="name" placeholder="Enter Name">
+<br><br>
+<textarea id="feedback" placeholder="Enter Feedback"></textarea>
+
+<script>
+    name.oninput = function() {
+        localStorage.setItem("feedbackName", name.value);
+    };
+
+    feedback.oninput = function() {
+        localStorage.setItem("feedback", feedback.value);
+    };
+</script>
+</body>
+</html>

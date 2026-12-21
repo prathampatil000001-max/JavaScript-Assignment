@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="discard()">Discard Draft</button>
+
+<script>
+    function discard() {
+        localStorage.removeItem("feedbackName");
+        localStorage.removeItem("feedback");
+
+        document.getElementById("name").value = "";
+        document.getElementById("feedback").value = "";
+
+        alert("Draft Discarded");
+    }
+</script>
+</body>
+</html>

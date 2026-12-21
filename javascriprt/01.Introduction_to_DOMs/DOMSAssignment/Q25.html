@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="email" placeholder="Enter Email">
+<label>
+    <input type="checkbox" id="saveEmail"> Save my email
+</label>
+
+<button onclick="subscribe()">Submit</button>
+
+<script>
+    email.value = localStorage.getItem("email") || "";
+
+    function subscribe() {
+        if (saveEmail.checked) {
+            localStorage.setItem("email", email.value);
+        } else {
+            localStorage.removeItem("email");
+        }
+
+        alert("Submitted");
+    }
+</script>
+</body>
+</html>

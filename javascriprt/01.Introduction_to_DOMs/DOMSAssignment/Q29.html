@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="name" placeholder="Expense Name">
+<input id="amount" type="number" placeholder="Amount">
+
+<button onclick="addExpense()">Add Expense</button>
+
+<ul id="list"></ul>
+<h2 id="total"></h2>
+
+<script>
+    function showExpenses() {
+        let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
+
+        let sum = 0;
+
+        list.innerHTML = expenses.map((e, i) => {
+            sum += e.amount;
+
+            return `<li>${e.name} - ${e.amount}
+            <button onclick="deleteExpense(${i})">Delete</button></li>`;
+        }).join("");
+
+        total.innerHTML = "Total: " + sum;
+    }
+
+    function addExpense() {
+        let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
+
+        if (name.value.trim() === "" || amount.value === "" || Number(amount.value) <= 0) return;
+
+        expenses.push({
+            name: name.value,
+            amount: Number(amount.value)
+        });
+
+        localStorage.setItem("expenses", JSON.stringify(expenses));
+
+        name.value = "";
+        amount.value = "";
+
+        showExpenses();
+    }
+
+    function deleteExpense(index) {
+        let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
+
+        expenses.splice(index, 1);
+
+        localStorage.setItem("expenses", JSON.stringify(expenses));
+
+        showExpenses();
+    }
+
+    showExpenses();
+</script>
+</body>
+</html>
