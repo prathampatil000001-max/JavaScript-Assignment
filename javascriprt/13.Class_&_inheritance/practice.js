@@ -185,3 +185,38 @@ const cat = new Cat();
 
 dog.makeSound(); // Barking
 cat.makeSound(); // Meowing
+
+class Payment {
+  processPayment() {
+    console.log("Processing a generic payment...");
+  }
+}
+
+class UPI extends Payment {
+  processPayment() {
+    super.processPayment(); // Parent class ka message call karega
+    console.log("Payment processed via UPI.");
+  }
+}
+
+class CreditCard extends Payment {
+  processPayment() {
+    super.processPayment();
+    console.log("Payment processed via Credit Card.");
+  }
+}
+
+class NetBanking extends Payment {
+  processPayment() {
+    super.processPayment();
+    console.log("Payment processed via Net Banking.");
+  }
+}
+
+const upiPayment = new UPI();
+const cardPayment = new CreditCard();
+const netBankingPayment = new NetBanking();
+
+upiPayment.processPayment();
+cardPayment.processPayment();
+netBankingPayment.processPayment();
