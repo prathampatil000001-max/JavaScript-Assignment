@@ -237,3 +237,109 @@ class EmailNotifications extends Notifications {
 }
 
 new EmailNotifications().send();
+
+// b] Multilevel Inheritance => One class inherits from child class
+class Person {
+  info() {
+    console.log("Hi, I am Person");
+  }
+}
+
+class Employee extends Person {
+  details() {
+    console.log("Hi, I am Employee");
+  }
+}
+
+class Manager extends Employee {
+  introduce() {
+    console.log("Hi, I am Manager");
+  }
+}
+
+const managers = new Manager();
+manages.info();      // Hi, I am Person
+manages.details();   // Hi, I am Employee
+managers.introduce(); // Hi, I am Manager
+
+
+class Person {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
+
+  getPersonInfo() {
+    console.log(`Person: ${this.name}, Age: ${this.age}`);
+  }
+}
+
+class Employee extends Person {
+  constructor(name, age, employeeId, salary) {
+    super(name, age);
+    this.employeeId = employeeId;
+    this.salary = salary;
+  }
+
+  getEmployeeDetails() {
+    console.log(`Employee ID: ${this.employeeId}, Salary: ${this.salary}`);
+  }
+}
+
+class Manager extends Employee {
+  constructor(name, age, employeeId, salary, teamSize) {
+    super(name, age, employeeId, salary);
+    this.teamSize = teamSize;
+  }
+
+  getManagerDetails() {
+    console.log(`Manager Team Size: ${this.teamSize}`);
+  }
+}
+
+const manager = new Manager("Aarav", 32, "EMP101", 85000, 10);
+
+manager.getPersonInfo();      // Person: Aarav, Age: 32
+manager.getEmployeeDetails(); // Employee ID: EMP101, Salary: 85000
+manager.getManagerDetails();  // Manager Team Size: 10
+
+
+class Shape {
+  calculateArea() {
+    console.log("Calculating area...");
+    return 0;
+  }
+}
+
+class Circle extends Shape {
+  constructor(radius) {
+    super();
+    this.radius = radius;
+  }
+
+  calculateArea() {
+    const area = Math.PI * this.radius * this.radius;
+    console.log(`Circle Area: ${area}`);
+    return area;
+  }
+}
+
+class Rectangle extends Shape {
+  constructor(length, breadth) {
+    super();
+    this.length = length;
+    this.breadth = breadth;
+  }
+
+  calculateArea() {
+    const area = this.length * this.breadth;
+    console.log(`Rectangle Area: ${area}`);
+    return area;
+  }
+}
+
+const circle = new Circle(5);
+const rectangle = new Rectangle(10, 4);
+
+circle.calculateArea();    // Circle Area: 78.53981633974483
+rectangle.calculateArea(); // Rectangle Area: 40
