@@ -161,3 +161,27 @@ class Manager extends Employee {
 
 const manager1 = new Manager("Aniket", 101, "IT", 10);
 manager1.displayDetails();
+
+class Animal {
+  makeSound() {
+    console.log("Some generic animal sound");
+  }
+}
+
+class Dog extends Animal {
+  makeSound() {
+    console.log("Barking");
+  }
+}
+
+class Cat extends Animal {
+  makeSound() {
+    console.log("Meowing");
+  }
+}
+
+const dog = new Dog();
+const cat = new Cat();
+
+dog.makeSound(); // Barking
+cat.makeSound(); // Meowing
