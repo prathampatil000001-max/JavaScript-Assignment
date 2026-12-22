@@ -27,3 +27,13 @@ for (let i = 1; i <= 10; i++) {
 }
 
 console.log("Loop finished!");
+
+
+
+console.log("Program Started");
+
+setTimeout(() => {
+  console.log("Task Completed");
+}, 3000);
+
+console.log("Program Ended");
