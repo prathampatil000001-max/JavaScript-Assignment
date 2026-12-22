@@ -220,3 +220,20 @@ const netBankingPayment = new NetBanking();
 upiPayment.processPayment();
 cardPayment.processPayment();
 netBankingPayment.processPayment();
+
+
+// Single Inheritance => one child inherits from one parent
+class Notifications {
+  send() {
+    console.log("Notifications processing...");
+  }
+}
+
+class EmailNotifications extends Notifications {
+  send() {
+    super.send();
+    console.log("Email notifications send...");
+  }
+}
+
+new EmailNotifications().send();
