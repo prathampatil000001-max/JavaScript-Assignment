@@ -67,11 +67,8 @@ console.log(3)
 // 3//yaha pr code 3 sec late chalega kyu ki time 3000 matlb 3 sec he toh pehle 3 output hoga phir 2 ayega .
 // 2
 
-Conversation with Gemini
-likka hua dede 
-Aapki screen par index.js me jo notes/code likha hai, wo saaf-suthra aur corrected form me niche hai:
 
-JavaScript
+// JavaScript
 // Sync => execute the code line by line.
 // JS is sync & single-threaded (one task at one time) by default.
 
@@ -101,3 +98,6 @@ while (Date.now() - start < 5000) {
 }
 
 console.log("End");
+
+// Sync => functions, loops;
+// Async => setTimeout, setInterval, Promises, Async-Await, fetch
