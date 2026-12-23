@@ -137,3 +137,43 @@ setTimeout(() => {
   console.log("Hello Students");
 }, 2000);
 
+setInterval(()=>{
+  console.log("Hii..!!")
+},3000)
+console.log("Pratham ")
+
+// output:-
+// Pratham
+// Hii..!! 
+// Hii..!! 
+// Hii..!! 
+// Hii..!! 
+// Hii..!! 
+// Hii..!! 2sec Complete hone tak chalega 
+
+
+// Create a digital timer using setInterval() that starts counting from 1, displays the count automatically when the count reaches 10 using clearInterval().
+
+
+let count = 1;
+const timer = setInterval(() => {
+  console.log(count);
+
+  if (count === 10) {
+    clearInterval(timer);
+  }
+
+  count++;
+}, 1000);
+
+
+// let count = 10;
+// const timer = setInterval(() => {
+//   console.log(count);
+
+//   if (count === 0) {
+//     clearInterval(timer);
+//   }
+
+//   count--;
+// }, 1000);
