@@ -90,3 +90,14 @@ setTimeout(() => {
 }, 3000);
 
 console.log("Program Ended");
+
+
+// Q1. Write a program that prints "Start", then uses a while loop to block execution for 5 seconds, and finally prints "End".
+console.log("Start");
+
+let start = Date.now();
+while (Date.now() - start < 5000) {
+  // 5 seconds (5000 ms) tak main thread block rahega
+}
+
+console.log("End");
