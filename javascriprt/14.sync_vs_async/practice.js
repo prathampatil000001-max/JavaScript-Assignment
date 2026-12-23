@@ -37,3 +37,56 @@ setTimeout(() => {
 }, 3000);
 
 console.log("Program Ended");
+
+// Sync => execute the code line by line.
+// JS is sync & single-threaded (one task at one time) by default.
+
+console.log("Program Started");
+
+setTimeout(() => {
+  console.log("Task Completed");
+}, 3000);
+
+console.log("Program Ended");
+
+// output:-
+// Program Started
+// Program Ended
+// Task Completed
+
+// Async => allows JS to start time-consuming tasks without blocking the main thread.
+
+console.log(1)
+setTimeout(()=>{
+console.log(2)
+},3000)
+console.log(3)
+
+// output:-
+// 1
+// 3//yaha pr code 3 sec late chalega kyu ki time 3000 matlb 3 sec he toh pehle 3 output hoga phir 2 ayega .
+// 2
+
+Conversation with Gemini
+likka hua dede 
+Aapki screen par index.js me jo notes/code likha hai, wo saaf-suthra aur corrected form me niche hai:
+
+JavaScript
+// Sync => execute the code line by line.
+// JS is sync & single-threaded (one task at one time) by default.
+
+// console.log(1);
+// let start = Date.now();
+// while (Date.now() - start < 3000) {
+// }
+// console.log(3);
+
+// Async => allows JS to start time-consuming tasks without blocking the main thread.
+// 
+console.log("Program Started");
+
+setTimeout(() => {
+  console.log("Task Completed");
+}, 3000);
+
+console.log("Program Ended");
