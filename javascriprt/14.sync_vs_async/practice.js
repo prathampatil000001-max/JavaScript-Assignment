@@ -101,3 +101,39 @@ console.log("End");
 
 // Sync => functions, loops;
 // Async => setTimeout, setInterval, Promises, Async-Await, fetch
+
+console.log("A")
+
+setTimeout(()=>{
+  console.log("B")
+},2000)
+console.log("c")
+
+setTimeout(()=>{
+  console.log("D")
+},1000);
+
+console.log("E")
+//A--C--E---D---B
+
+console.log("program started");
+setTimeout(() => {
+  console.log("Task Completed");
+}, 0);
+console.log("Program Ended");
+
+
+// Write a simple program using setTimeout() to simulate fetching student details after 3 seconds. Print "Loading student details..." immediately and display "Student details received" after the delay.
+console.log("Loading student details...");
+
+setTimeout(() => {
+  console.log("Student details received");
+}, 3000);
+
+
+// A. setTimeout()
+// Executes a callback function after a specified delay.
+setTimeout(() => {
+  console.log("Hello Students");
+}, 2000);
+
