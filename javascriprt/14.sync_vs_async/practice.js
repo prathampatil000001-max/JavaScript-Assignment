@@ -177,3 +177,43 @@ const timer = setInterval(() => {
 
 //   count--;
 // }, 1000);
+
+setTimeout(() => {
+  console.log("Exam Starts Now");
+}, 4000);
+
+
+
+const marks = [78, 28, 92, 35, 19, 64, 85, 41, 33, 56];
+
+const avg = marks.reduce((a, b) => a + b, 0) / marks.length;
+const pass = marks.filter(m => m >= 35).length;
+const fail = marks.length - pass;
+const aboveAvg = marks.filter(m => m > avg);
+
+console.log({ pass, fail, avg, aboveAvg });
+
+
+let fizz = 0, buzz = 0, fizzbuzz = 0;
+
+for (let i = 1; i <= 100; i++) {
+  if (i % 15 === 0) {
+    console.log("FizzBuzz");
+    fizzbuzz++;
+  } else if (i % 3 === 0) {
+    console.log("Fizz");
+    fizz++;
+  } else if (i % 5 === 0) {
+    console.log("Buzz");
+    buzz++;
+  } else {
+    console.log(i);
+  }
+}
+
+console.log({ fizz, buzz, fizzbuzz });
+
+let u = 550;
+let bill = 50 + Math.min(u, 100) * 4 + Math.max(0, Math.min(u - 100, 100)) * 6 + Math.max(0, u - 200) * 8;
+console.log(bill); // 3850
+
