@@ -274,9 +274,9 @@ processName("Aniket", function(){
 //is called Sync Cb;
 
 //example => forEach, map ,filter ,useReducer;
-[1,2,3,4].forEach(function(ele){
-  console.log(ele**2)
-})
+// [1,2,3,4].forEach(function(ele){
+//   console.log(ele**2)
+// })
 
 // const nums = [1, 2, 3, 4];
 // const squares = nums.map((ele) => ele ** 2);
@@ -288,3 +288,41 @@ const evens = nums.filter((ele) => ele % 2 === 0);
 
 console.log(evens); // [2, 4, 6]
 
+// callback => It is a func which passed as an argument to another function;
+// let newArr=[1,2,3,4].map((ele)=> ele*2)
+// console.log(newArr);
+
+// Async Callback => the cb func which runs after some delay;
+// example => setTimeout, setInterval, addEventListener, fs.readFile();
+
+setTimeout(function(){
+  console.log("Hi folk!! ,Good morning")
+},3000);
+
+const id = setInterval(function () {
+    console.log("Hello");
+}, 1000); // har 1 sec mein chalega
+
+// Rokne ke liye:
+ clearInterval(id);
+
+// const btn = document.querySelector("#btn");
+
+// btn.addEventListener("click", function () {
+//     console.log("Button clicked!");
+// });
+
+// A function that takes another function as an argument (or returns a function) is called a Higher-Order Function.
+
+// Most functions that accept callbacks are higher-order functions.
+function calculate(a, b, operation) {
+  return operation(a, b);
+}
+function add(x, y) {
+  return x + y;
+}
+function multiply(x, y) {
+  return x * y;
+}
+console.log(calculate(5, 3, add));       // 8
+console.log(calculate(5, 3, multiply));  // 15
