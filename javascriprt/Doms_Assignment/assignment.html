@@ -1,0 +1,910 @@
+<!-- Q1. Save favorite color and display on button click
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="showColor()">Show Color</button>
+    <h2 id="result"></h2>
+
+    <script>
+        localStorage.setItem("favColor", "Blue");
+
+        function showColor() {
+            let color = localStorage.getItem("favColor");
+            document.getElementById("result").innerHTML = color;
+        }
+    </script>
+</body>
+</html>
+Q2. Save user's age -->
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="number" id="age" placeholder="Enter age">
+    <button onclick="saveAge()">Save Age</button>
+
+    <script>
+        function saveAge() {
+            let age = document.getElementById("age").value;
+            localStorage.setItem("userAge", age);
+            alert("Age Saved!");
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+Q3. Show age inside h2 tag
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="result"></h2>
+
+    <script>
+        let age = localStorage.getItem("userAge");
+        document.getElementById("result").innerHTML = age;
+    </script>
+</body>
+</html><h2 id="result"></h2>
+let age=localStorage.getItem("userAge")
+document.getElementById("result").innerhtml=age
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Q4. Create saveCity() and getCity()
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="result"></h2>
+
+    <script>
+        function saveCity(city) {
+            localStorage.setItem("city", city);
+        }
+
+        function getCity() {
+            return localStorage.getItem("city") || "Not found";
+        }
+
+        saveCity("Ahmedabad");
+
+        document.getElementById("result").innerHTML = getCity();
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+Q5. Save name, hobby and country
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="showData()">Show Data</button>
+    <div id="result"></div>
+
+    <script>
+        localStorage.setItem("name", "Pratham");
+        localStorage.setItem("hobby", "Coding");
+        localStorage.setItem("country", "India");
+
+        function showData() {
+            let name = localStorage.getItem("name");
+            let hobby = localStorage.getItem("hobby");
+            let country = localStorage.getItem("country");
+
+            document.getElementById("result").innerHTML =
+                name + "<br>" + hobby + "<br>" + country;
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+Q6. Save siblings and check typeof
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="result"></h2>
+
+    <script>
+        localStorage.setItem("siblings", 2);
+
+        let siblings = Number(localStorage.getItem("siblings"));
+
+        document.getElementById("result").innerHTML =
+            siblings + " - " + typeof siblings;
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+Q7. Toggle notifications
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="toggle()">Toggle Notifications</button>
+    <h2 id="result"></h2>
+
+    <script>
+        function toggle() {
+            let value = localStorage.getItem("notificationsEnabled");
+
+            let status = value === "true" ? false : true;
+
+            localStorage.setItem("notificationsEnabled", status);
+
+            document.getElementById("result").innerHTML = status;
+        }
+    </script>
+</body>
+</html>
+
+
+
+Q8. Show notification status on page load
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="result"></h2>
+
+    <script>
+        let status = localStorage.getItem("notificationsEnabled");
+
+        if (status === "true") {
+            document.getElementById("result").innerHTML = "Notifications On";
+        } else {
+            document.getElementById("result").innerHTML = "Notifications Off";
+        }
+    </script>
+</body>
+</html>
+Q9. Score counter (+10)
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="score"></h2>
+    <button onclick="addScore()">Add 10 Points</button>
+
+    <script>
+        let score = Number(localStorage.getItem("score")) || 0;
+
+        document.getElementById("score").innerHTML = score;
+
+        function addScore() {
+            score = score + 10;
+
+            localStorage.setItem("score", score);
+
+            document.getElementById("score").innerHTML = score;
+        }
+    </script>
+</body>
+</html>
+Q10. Save floating number
+<!DOCTYPE html>
+<html>
+<body>
+    <h2 id="result"></h2>
+
+    <script>
+        localStorage.setItem("number", 4.75);
+
+        let num = Number(localStorage.getItem("number"));
+
+        document.getElementById("result").innerHTML =
+            num + " - " + typeof num;
+    </script>
+</body>
+</html>
+Section 2: Delete and Remove Data (Q11–Q13)
+Q11. Save dummy data and remove one key
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="saveData()">Save Data</button>
+    <button onclick="removeData()">Remove Name</button>
+
+    <script>
+        function saveData() {
+            localStorage.setItem("name", "Rahul");
+            localStorage.setItem("city", "Delhi");
+            localStorage.setItem("age", "20");
+            alert("Data Saved");
+        }
+
+        function removeData() {
+            localStorage.removeItem("name");
+            alert("Name Removed");
+        }
+    </script>
+</body>
+</html>
+Q12. Reset all settings
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="reset()">Reset Settings</button>
+
+    <script>
+        function reset() {
+            localStorage.clear();
+            alert("All Settings Reset!");
+        }
+    </script>
+</body>
+</html>
+Q13. Delete four keys individually
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="save()">Save Data</button>
+    <button onclick="deleteKey('name')">Delete Name</button>
+    <button onclick="deleteKey('city')">Delete City</button>
+    <button onclick="deleteKey('age')">Delete Age</button>
+    <button onclick="deleteKey('hobby')">Delete Hobby</button>
+
+    <script>
+        function save() {
+            localStorage.setItem("name", "Rahul");
+            localStorage.setItem("city", "Mumbai");
+            localStorage.setItem("age", "20");
+            localStorage.setItem("hobby", "Cricket");
+        }
+
+        function deleteKey(key) {
+            localStorage.removeItem(key);
+            alert(key + " deleted");
+        }
+    </script>
+</body>
+</html>
+Section 3: Arrays and Objects (Q14–Q18)
+Q14. Save and display 5 favorite movies
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="showMovies()">Show Movies</button>
+    <ul id="result"></ul>
+
+    <script>
+        function saveMovies() {
+            let movies = ["KGF", "3 Idiots", "Dangal", "Pushpa", "RRR"];
+
+            localStorage.setItem("movies", JSON.stringify(movies));
+        }
+
+        function showMovies() {
+            let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+            document.getElementById("result").innerHTML =
+                movies.map(movie => `<li>${movie}</li>`).join("");
+        }
+
+        saveMovies();
+    </script>
+</body>
+</html>
+Q15. Add movie to existing array
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" id="movie" placeholder="Movie name">
+    <button onclick="addMovie()">Add Movie</button>
+
+    <ul id="result"></ul>
+
+    <script>
+        function addMovie() {
+            let movie = document.getElementById("movie").value;
+
+            let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+            if (movie.trim() === "") return;
+
+            movies.push(movie);
+
+            localStorage.setItem("movies", JSON.stringify(movies));
+
+            showMovies();
+        }
+
+        function showMovies() {
+            let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+            document.getElementById("result").innerHTML =
+                movies.map(m => `<li>${m}</li>`).join("");
+        }
+
+        showMovies();
+    </script>
+</body>
+</html>
+Q16. Delete individual movies
+<!DOCTYPE html>
+<html>
+<body>
+    <ul id="result"></ul>
+
+    <script>
+        let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+        function showMovies() {
+            document.getElementById("result").innerHTML = "";
+
+            movies.forEach((movie, index) => {
+                document.getElementById("result").innerHTML +=
+                    `<li>${movie}
+                    <button onclick="deleteMovie(${index})">Delete</button>
+                    </li>`;
+            });
+        }
+
+        function deleteMovie(index) {
+            movies.splice(index, 1);
+
+            localStorage.setItem("movies", JSON.stringify(movies));
+
+            showMovies();
+        }
+
+        showMovies();
+    </script>
+</body>
+</html>
+Q17. Mark skills as Learned
+<!DOCTYPE html>
+<html>
+<body>
+    <ul id="result"></ul>
+
+    <script>
+        let skills = [
+            {name: "HTML", learned: false},
+            {name: "CSS", learned: false},
+            {name: "JavaScript", learned: false}
+        ];
+
+        function showSkills() {
+            document.getElementById("result").innerHTML = "";
+
+            skills.forEach((skill, index) => {
+                document.getElementById("result").innerHTML +=
+                    `<li>
+                    ${skill.name}
+                    <button onclick="learn(${index})">Learned</button>
+                    </li>`;
+            });
+        }
+
+        function learn(index) {
+            skills[index].learned = true;
+
+            localStorage.setItem("skills", JSON.stringify(skills));
+
+            showSkills();
+        }
+
+        skills = JSON.parse(localStorage.getItem("skills")) || skills;
+
+        showSkills();
+    </script>
+</body>
+</html>
+Q18. Show learned skills in green
+<!DOCTYPE html>
+<html>
+<body>
+    <ul id="result"></ul>
+
+    <script>
+        let skills = JSON.parse(localStorage.getItem("skills")) || [
+            {name: "HTML", learned: true},
+            {name: "CSS", learned: false},
+            {name: "JavaScript", learned: true}
+        ];
+
+        skills.forEach(skill => {
+            let color = skill.learned ? "green" : "gray";
+
+            document.getElementById("result").innerHTML +=
+                `<li style="color:${color}">${skill.name}</li>`;
+        });
+    </script>
+</body>
+</html>
+Section 4: Themes and Font Size (Q19–Q21)
+Q19. Three theme options
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="changeTheme('light')">Light</button>
+    <button onclick="changeTheme('dark')">Dark</button>
+    <button onclick="changeTheme('blue')">Blue</button>
+
+    <script>
+        function changeTheme(theme) {
+            localStorage.setItem("theme", theme);
+
+            applyTheme(theme);
+        }
+
+        function applyTheme(theme) {
+            if (theme === "light") {
+                document.body.style.backgroundColor = "white";
+                document.body.style.color = "black";
+            }
+            else if (theme === "dark") {
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+            }
+            else {
+                document.body.style.backgroundColor = "blue";
+                document.body.style.color = "white";
+            }
+        }
+    </script>
+</body>
+</html>
+Q20. Apply last selected theme after reload
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>My Website</h2>
+
+    <script>
+        let theme = localStorage.getItem("theme") || "light";
+
+        if (theme === "dark") {
+            document.body.style.backgroundColor = "black";
+            document.body.style.color = "white";
+        }
+        else if (theme === "blue") {
+            document.body.style.backgroundColor = "blue";
+            document.body.style.color = "white";
+        }
+        else {
+            document.body.style.backgroundColor = "white";
+            document.body.style.color = "black";
+        }
+    </script>
+</body>
+</html>
+Q21. Save and apply font size
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="changeSize('small')">Small</button>
+    <button onclick="changeSize('medium')">Medium</button>
+    <button onclick="changeSize('large')">Large</button>
+
+    <h2>Hello JavaScript</h2>
+    <p>This is my website.</p>
+
+    <script>
+        function changeSize(size) {
+            localStorage.setItem("fontSize", size);
+            applySize(size);
+        }
+
+        function applySize(size) {
+            if (size === "small") {
+                document.body.style.fontSize = "12px";
+            }
+            else if (size === "medium") {
+                document.body.style.fontSize = "18px";
+            }
+            else {
+                document.body.style.fontSize = "24px";
+            }
+        }
+
+        let size = localStorage.getItem("fontSize") || "medium";
+
+        applySize(size);
+    </script>
+</body>
+</html>
+Section 5: Forms and Auto Save (Q22–Q25)
+Q22. Auto-save feedback form
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" id="name" placeholder="Enter Name">
+    <br><br>
+
+    <textarea id="feedback" placeholder="Enter Feedback"></textarea>
+
+    <script>
+        document.getElementById("name").addEventListener("input", function() {
+            localStorage.setItem("name", this.value);
+        });
+
+        document.getElementById("feedback").addEventListener("input", function() {
+            localStorage.setItem("feedback", this.value);
+        });
+    </script>
+</body>
+</html>
+Q23. Restore saved feedback after reload
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" id="name" placeholder="Name">
+    <br><br>
+
+    <textarea id="feedback" placeholder="Feedback"></textarea>
+
+    <script>
+        document.getElementById("name").value =
+            localStorage.getItem("name") || "";
+
+        document.getElementById("feedback").value =
+            localStorage.getItem("feedback") || "";
+    </script>
+</body>
+</html>
+Q24. Discard feedback draft
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="text" id="name" placeholder="Name">
+    <br><br>
+
+    <textarea id="feedback" placeholder="Feedback"></textarea>
+    <br><br>
+
+    <button onclick="discard()">Discard Draft</button>
+
+    <script>
+        function discard() {
+            localStorage.removeItem("name");
+            localStorage.removeItem("feedback");
+
+            document.getElementById("name").value = "";
+            document.getElementById("feedback").value = "";
+
+            alert("Draft Discarded");
+        }
+    </script>
+</body>
+</html>
+Q25. Save newsletter email
+<!DOCTYPE html>
+<html>
+<body>
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <input type="checkbox" id="save">
+    Save my email
+
+    <button onclick="subscribe()">Subscribe</button>
+
+    <script>
+        document.getElementById("email").value =
+            localStorage.getItem("email") || "";
+
+        function subscribe() {
+            let email = document.getElementById("email").value;
+
+            if (document.getElementById("save").checked) {
+                localStorage.setItem("email", email);
+            }
+            else {
+                localStorage.removeItem("email");
+            }
+
+            alert("Submitted!");
+        }
+    </script>
+</body>
+</html>
+Section 6: Mini Projects (Q26–Q30)
+Q26. Simple Notes App
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>My Notes</h2>
+
+    <input type="text" id="note" placeholder="Write a note">
+    <button onclick="addNote()">Add Note</button>
+
+    <ul id="result"></ul>
+
+    <script>
+        let notes = JSON.parse(localStorage.getItem("notes")) || [];
+
+        function showNotes() {
+            document.getElementById("result").innerHTML = "";
+
+            notes.forEach((note, index) => {
+                document.getElementById("result").innerHTML +=
+                    `<li>${note}
+                    <button onclick="deleteNote(${index})">Delete</button>
+                    </li>`;
+            });
+        }
+
+        function addNote() {
+            let note = document.getElementById("note").value;
+
+            if (note === "") return;
+
+            notes.push(note);
+
+            localStorage.setItem("notes", JSON.stringify(notes));
+
+            document.getElementById("note").value = "";
+
+            showNotes();
+        }
+
+        function deleteNote(index) {
+            notes.splice(index, 1);
+
+            localStorage.setItem("notes", JSON.stringify(notes));
+
+            showNotes();
+        }
+
+        showNotes();
+    </script>
+</body>
+</html>
+Q27. Recently Viewed Products
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Products</h2>
+
+    <button onclick="viewProduct('Laptop')">Laptop</button>
+    <button onclick="viewProduct('Mobile')">Mobile</button>
+    <button onclick="viewProduct('Watch')">Watch</button>
+    <button onclick="viewProduct('Headphones')">Headphones</button>
+
+    <h2>Recently Viewed</h2>
+    <ul id="result"></ul>
+
+    <script>
+        let products = JSON.parse(localStorage.getItem("recent")) || [];
+
+        function viewProduct(name) {
+            products = products.filter(p => p !== name);
+
+            products.unshift(name);
+
+            products = products.slice(0, 3);
+
+            localStorage.setItem("recent", JSON.stringify(products));
+
+            showProducts();
+        }
+
+        function showProducts() {
+            document.getElementById("result").innerHTML =
+                products.map(p => `<li>${p}</li>`).join("");
+        }
+
+        showProducts();
+    </script>
+</body>
+</html>
+Q28. Daily Mood Tracker
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>How is your mood today?</h2>
+
+    <select id="mood">
+        <option value="Happy">Happy</option>
+        <option value="Neutral">Neutral</option>
+        <option value="Sad">Sad</option>
+    </select>
+
+    <button onclick="saveMood()">Save Mood</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function saveMood() {
+            let mood = document.getElementById("mood").value;
+
+            let data = {
+                mood: mood,
+                date: new Date().toLocaleDateString()
+            };
+
+            localStorage.setItem("dailyMood", JSON.stringify(data));
+
+            showMood();
+        }
+
+        function showMood() {
+            let data = JSON.parse(localStorage.getItem("dailyMood"));
+
+            if (data) {
+                document.getElementById("result").innerHTML =
+                    data.mood + " - " + data.date;
+            }
+        }
+
+        showMood();
+    </script>
+</body>
+</html>
+Q29. Simple Expense Tracker
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Expense Tracker</h2>
+
+    <input type="text" id="name" placeholder="Expense Name">
+    <input type="number" id="amount" placeholder="Amount">
+
+    <button onclick="addExpense()">Add Expense</button>
+
+    <ul id="result"></ul>
+
+    <h3 id="total"></h3>
+
+    <script>
+        let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
+
+        function showExpenses() {
+            let total = 0;
+
+            document.getElementById("result").innerHTML = "";
+
+            expenses.forEach((expense, index) => {
+                total += expense.amount;
+
+                document.getElementById("result").innerHTML +=
+                    `<li>
+                    ${expense.name} - ₹${expense.amount}
+                    <button onclick="deleteExpense(${index})">Delete</button>
+                    </li>`;
+            });
+
+            document.getElementById("total").innerHTML =
+                "Total: ₹" + total;
+        }
+
+        function addExpense() {
+            let name = document.getElementById("name").value;
+            let amount = Number(document.getElementById("amount").value);
+
+            if (name === "" || amount <= 0) return;
+
+            expenses.push({name: name, amount: amount});
+
+            localStorage.setItem("expenses", JSON.stringify(expenses));
+
+            document.getElementById("name").value = "";
+            document.getElementById("amount").value = "";
+
+            showExpenses();
+        }
+
+        function deleteExpense(index) {
+            expenses.splice(index, 1);
+
+            localStorage.setItem("expenses", JSON.stringify(expenses));
+
+            showExpenses();
+        }
+
+        showExpenses();
+    </script>
+</body>
+</html>
+Q30. Favorite Quotes App
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Favorite Quotes</h2>
+
+    <div id="quotes"></div>
+
+    <h2>My Favorites</h2>
+    <ul id="favorites"></ul>
+
+    <script>
+        let quotes = [
+            "Believe in yourself",
+            "Never give up",
+            "Work hard",
+            "Dream big",
+            "Stay positive"
+        ];
+
+        let fav = JSON.parse(localStorage.getItem("favorites")) || [];
+
+        function showQuotes() {
+            document.getElementById("quotes").innerHTML = "";
+
+            quotes.forEach((quote, index) => {
+                document.getElementById("quotes").innerHTML +=
+                    `<p>${quote}
+                    <button onclick="addFavorite(${index})">Favorite</button>
+                    </p>`;
+            });
+        }
+
+        function addFavorite(index) {
+            let quote = quotes[index];
+
+            if (!fav.includes(quote)) {
+                fav.push(quote);
+            }
+
+            localStorage.setItem("favorites", JSON.stringify(fav));
+
+            showFavorites();
+        }
+
+        function showFavorites() {
+            document.getElementById("favorites").innerHTML =
+                fav.map(q => `<li>${q}</li>`).join("");
+        }
+
+        showQuotes();
+        showFavorites();
+    </script>
+</body>
+</html>
+Important LocalStorage methods to remember
+Method	Work
+setItem()	Save data
+getItem()	Get data
+removeItem()	Delete one key
+clear()	Delete all data
+JSON.stringify()	Convert array/object into string
+JSON.parse()	Convert string into array/object
+Important: LocalStorage always stores values as strings. That's why we use Number() for numbers and JSON.stringify() / JSON.parse() for arrays and objects.
+
+One small correction: Q14's saveMovies() should be called only when initializing the movie list, not every time the page loads, otherwise it overwrites changes made in Q15 and Q16.
+
+All 30 assignments are covered.

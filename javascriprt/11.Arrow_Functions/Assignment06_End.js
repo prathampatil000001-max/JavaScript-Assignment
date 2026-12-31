@@ -322,6 +322,10 @@ console.log(result);
 
 // 03]What is the purpose of the filter() method? What does it return?
 
+// The filter() method in JavaScript is used to filter elements from an array based on a given condition.
+
+// It returns a new array containing only the elements that satisfy the condition. It does not change the original array.
+
 const numbers = [5, 12, 18, 7, 25];
 
 const result = numbers.filter(num => num > 10);

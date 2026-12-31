@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Information Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            max-width: 400px;
+            margin: auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        .gender input {
+            width: auto;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .card {
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Personal Information Form</h2>
+
+    <form id="inform">
+
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <label>Address</label>
+        <input type="text" id="address" placeholder="Enter Address">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <p>Select Gender:</p>
+
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <div id="cards"></div>
+
+    <script>
+
+
+        let form = document.getElementById("inform");
+
+    
+        form.addEventListener("submit", function(event) {
+
+        
+            event.preventDefault();
+
+
+            let name = document.getElementById("name").value;
+
+            let address = document.getElementById("address").value;
+
+            let email = document.getElementById("email").value;
+
+            
+            let gender = document.querySelector(
+                'input[name="gender"]:checked'
+            );
+
+        
+            if (name.trim() === "" || address.trim() === "") {
+                alert("Name and Address cannot be empty");
+                return;
+            }
+
+            if (gender === null) {
+                alert("Please select gender");
+                return;
+            }
+
+            
+            let card = document.createElement("div");
+
+            card.className = "card";
+
+            card.innerHTML = `
+                <h3>Personal Details</h3>
+                <p>Name: ${name}</p>
+                <p>Address: ${address}</p>
+                <p>Email: ${email}</p>
+                <p>Gender: ${gender.value}</p>
+            `;
+
+            
+            document.getElementById("cards").appendChild(card);
+
+            
+            form.reset();
+
+        });
+
+    </script>
+
+</body>
+</html>

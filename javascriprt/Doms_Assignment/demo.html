@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prathamesh Bonde — Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #121826;
+      --surface-2: #182033;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --border: rgba(148, 163, 184, 0.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+
+    /* Nav */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(12px);
+      background: rgba(11, 15, 25, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .brand { font-weight: 700; letter-spacing: 0.3px; }
+    .nav-links { display: flex; gap: 22px; color: var(--muted); font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero { padding: 76px 0 52px; }
+    .badge {
+      display: inline-block; padding: 6px 12px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3); font-size: 0.85rem; margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      line-height: 1.15; margin-bottom: 16px;
+      background: linear-gradient(90deg, #fff, var(--accent), var(--accent-2));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p { color: var(--muted); max-width: 640px; font-size: 1.05rem; margin-bottom: 26px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+      border: 1px solid var(--border); transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101d; border: none;
+    }
+    .btn-ghost { background: var(--surface); color: var(--text); }
+
+    /* Sections */
+    section { padding: 48px 0; }
+    h2 { font-size: 1.5rem; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px;
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .tag {
+      font-size: 0.78rem; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0;
+      color: var(--muted); font-size: 0.9rem; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Prathamesh Bonde</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#highlights">Highlights</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <div class="badge">AI / ML &amp; Full-Stack Builder</div>
+      <h1>Building practical products with curiosity and speed.</h1>
+      <p>
+        Computer Science student focused on AI/ML, web development, and rapid prototyping.
+        Experienced in turning ideas into working demos during hackathons and college builds.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <h2>Hackathons &amp; Milestones</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Zero Code Hackathon — IIT Gandhinagar</h3>
+          <p>Secured <strong>3rd Prize</strong> in my first hackathon experience—focused on rapid problem framing, UX flow, and pitching.</p>
+          <div class="tags"><span class="tag">3rd Prize</span><span class="tag">First Hackathon</span></div>
+        </div>
+        <div class="card">
+          <h3>Techfest — IIT Bombay</h3>
+          <p>Participated in techfest sessions and competitions, building momentum around applied AI and product engineering.</p>
+          <div class="tags"><span class="tag">Techfest</span><span class="tag">Community</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Royal Spice Restaurant Web UI</h3>
+          <p>Responsive restaurant landing page draft with clean menu sections and modern layout styling.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+        </div>
+        <div class="card">
+          <h3>LocalStorage Todo App</h3>
+          <p>Lightweight task manager supporting add, toggle, and persistent browser storage.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">localStorage</span></div>
+        </div>
+        <div class="card">
+          <h3>ES Modules &amp; Product Utilities</h3>
+          <p>Modular JS helpers and class prototypes structured for clean front-end reuse.</p>
+          <div class="tags"><span class="tag">ES Modules</span><span class="tag">OOP</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Open to internships, hackathon teams, and collaborative builds.</p>
+        <div class="actions" style="margin-top: 14px;">
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/pratham-bonde-82aaab427/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn btn-ghost" href="mailto:your-email@example.com">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Prathamesh Bonde · Built with HTML &amp; CSS</div>
+  </footer>
+</body>
+</html>

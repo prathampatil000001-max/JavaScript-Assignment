@@ -95,7 +95,7 @@ greet("Rahul");
 const printMessage = () => {
     console.log("Learning JavaScript is fun!");
 };
-printMessage();
+
 
 
 // 05]Write three arrow functions:
@@ -103,6 +103,7 @@ printMessage();
 const printNoParams = () => {
     console.log("No parameters");
 };
+printNoParams()
 
 // One with a single parameter (to find the cube of a number)
 const findCube = num => {

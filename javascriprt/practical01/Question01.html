@@ -1,0 +1,95 @@
+<!-- Q1]create a form with id="inform" under the heading "personal" information Form .include the following.
+
+form structure tag /type form  id ="inform"
+full name input tag type input type "text" id="fullNmane",placeholder,required,minlength="3"
+Email and Phone input type="email",input type="tel" id="email",id="phone"required,pattern=[0-9]{10}for phone
+date of birth input type="date" id="dob",required
+gender (male female other)input type="radio" same name ="gender",value,required
+course selesct id =course ,requored first option 
+addres text area id ="adrress" rows="3"required
+lable for all field label for for mathing the field id 
+submit and reset button button type +"submit",type="reset" -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Information Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Personal Information Form</h2>
+
+    <form id="inform">
+
+       
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName"
+               placeholder="Enter your full name"
+               required minlength="3">
+        <br><br>
+
+       
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+       
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone"
+               pattern="[0-9]{10}"
+               placeholder="Enter 10 digit number"
+               required>
+        <br><br>
+
+       
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" required>
+        <br><br>
+
+        
+        <label>Gender:</label>
+
+        <input type="radio" id="male"
+               name="gender" value="Male" required>
+        <label for="male">Male</label>
+
+        <input type="radio" id="female"
+               name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other"
+               name="gender" value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        
+        <label for="course">Course:</label>
+
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option value="BTech">BTech</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="BBA">BBA</option>
+        </select>
+
+        <br><br>
+
+
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address" rows="3" required></textarea>
+
+        <br><br>
+
+       
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
