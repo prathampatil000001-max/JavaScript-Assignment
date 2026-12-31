@@ -315,14 +315,33 @@ const id = setInterval(function () {
 // A function that takes another function as an argument (or returns a function) is called a Higher-Order Function.
 
 // Most functions that accept callbacks are higher-order functions.
-function calculate(a, b, operation) {
+function calculate(a, b, operation) {//higher order function
   return operation(a, b);
 }
-function add(x, y) {
+function add(x, y) { //callback function 
   return x + y;
 }
-function multiply(x, y) {
+function multiply(x, y) {//callback function
   return x * y;
 }
 console.log(calculate(5, 3, add));       // 8
 console.log(calculate(5, 3, multiply));  // 15
+
+let filArr=['a','e','c','o'].filter(function(char){
+  if (char =="a"||char=="e"||char=="i"||char=="o"||char=="u"){
+    return char
+  }
+})
+console.log(filArr)
+
+function calculate(a, b, operation) {//higher order function
+  return operation(a, b);
+}
+function division(x, y) { //callback function 
+  return x / y;
+}
+function subtraction(x, y) {//callback function
+  return x - y;
+}
+console.log(calculate(5, 3, division));       // 8
+console.log(calculate(5, 3, subtraction));  // 15
