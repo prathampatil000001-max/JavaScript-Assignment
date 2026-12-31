@@ -259,3 +259,11 @@ function B(cb){
 }
 
 B(A)
+
+function processName(name, callback){
+    console.log("Good Morning,",name+"!")
+    callback();
+}
+processName("Aniket", function(){
+    console.log("Welcome!")
+})
