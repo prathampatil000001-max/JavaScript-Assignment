@@ -244,3 +244,18 @@ function showWelcome() {
 }
 
 processName("Pratham", showWelcome);
+
+function A(){
+    let start = Date.now();
+    while(Date.now()-start<=3000){
+
+    }
+    console.log("Welcome!")
+}
+
+function B(cb){
+    console.log("Good morning");
+    cb()
+}
+
+B(A)
