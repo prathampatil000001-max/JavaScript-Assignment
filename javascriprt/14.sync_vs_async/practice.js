@@ -345,3 +345,25 @@ function subtraction(x, y) {//callback function
 }
 console.log(calculate(5, 3, division));       // 8
 console.log(calculate(5, 3, subtraction));  // 15
+
+// 1. What is a Promise?
+// Imagine you order food online.
+// You get an order confirmation (a “promise”) that the food will arrive later.
+
+// While waiting → Pending
+// Food arrives → Fulfilled (success)
+// Something goes wrong → Rejected (failure)
+// In JavaScript, a Promise is an object that represents a value that will be available in the future (after some time-consuming work finishes).
+
+// Why do we need Promises?
+// Older code used nested callbacks (callback hell), which becomes hard to read. Promises make asynchronous code cleaner and easier to manage.
+
+// callback => It is a func which passed as an argument to another function;
+//   }));
+//   }});
+//   }});
+
+// 1. Promises;
+// 2. Async - Await;
+
+// What is a Promise?=> It is a object in JS that given a value in future;
