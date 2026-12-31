@@ -373,4 +373,11 @@ console.log(calculate(5, 3, subtraction));  // 15
 
 // How to create a promise in JS=>
 
-new Promise(func
+// How to create a promise in JS=>
+
+new Promise(function(resolve, reject){
+
+    resolve("Success Message or Value")
+
+    reject("Err message")
+})
