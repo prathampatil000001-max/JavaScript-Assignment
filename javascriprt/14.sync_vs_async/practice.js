@@ -381,3 +381,17 @@ new Promise(function(resolve, reject){
 
     reject("Err message")
 })
+
+// Example =>
+
+let orderFood = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    let isFoodPrepared = true;
+    if (isFoodPrepared) {
+      resolve("Your Pizza is READY!!!");
+    } else {
+      reject("Pizza is not prepared");
+    }
+  }, 3000);
+});
+console.log(orderFood)
