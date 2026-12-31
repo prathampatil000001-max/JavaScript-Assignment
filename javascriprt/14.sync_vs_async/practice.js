@@ -217,3 +217,15 @@ let u = 550;
 let bill = 50 + Math.min(u, 100) * 4 + Math.max(0, Math.min(u - 100, 100)) * 6 + Math.max(0, u - 200) * 8;
 console.log(bill); // 3850
 
+// callback => It is a func which passed as an argument to another function;
+
+function greet(name, callback) {
+    console.log("Hello", name + "!");
+    callback();
+}
+
+function afterGreet() {
+    console.log("bye");
+}
+
+greet("Ayush", afterGreet); // afterGreet is cb func
