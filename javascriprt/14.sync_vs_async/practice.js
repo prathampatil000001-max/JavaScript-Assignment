@@ -1,221 +1,221 @@
-// JS is Sync(line by line) & single Threaded(one task at one time)
-// lang by default;
+// // JS is Sync(line by line) & single Threaded(one task at one time)
+// // lang by default;
 
-console.log("step-1");
-// console.log("step-2")
-for (let i = 0; i <= 1000000000; i++) {} // heavy blocking loop (screen par abhi incomplete hai)
-console.log("step-3");
+// console.log("step-1");
+// // console.log("step-2")
+// for (let i = 0; i <= 1000000000; i++) {} // heavy blocking loop (screen par abhi incomplete hai)
+// console.log("step-3");
 
-// console.log("step-3")
+// // console.log("step-3")
 
-// Async => Asynchronous execution allows JavaScript
-// to start a time-consuming task and continue executing
-// other code without waiting for that task to finish.
+// // Async => Asynchronous execution allows JavaScript
+// // to start a time-consuming task and continue executing
+// // other code without waiting for that task to finish.
 
-// console.log("Step-1");
+// // console.log("Step-1");
+// // let start = Date.now();
+// // while (Date.now() - start < 5000) {
+// //   if (Date.now() - start == 5000) {
+// //     console.log("Step-2");
+// //   }
+// // }
+// // console.log("step-3");
+// // Q2. Write a program using a for loop that prints numbers from 1 to 10. Observe whether the statement after the loop executes before or after all iterations are completed.
+
+// for (let i = 1; i <= 10; i++) {
+//   console.log(i);
+// }
+
+// console.log("Loop finished!");
+
+
+
+// console.log("Program Started");
+
+// setTimeout(() => {
+//   console.log("Task Completed");
+// }, 3000);
+
+// console.log("Program Ended");
+
+// // Sync => execute the code line by line.
+// // JS is sync & single-threaded (one task at one time) by default.
+
+// console.log("Program Started");
+
+// setTimeout(() => {
+//   console.log("Task Completed");
+// }, 3000);
+
+// console.log("Program Ended");
+
+// // output:-
+// // Program Started
+// // Program Ended
+// // Task Completed
+
+// // Async => allows JS to start time-consuming tasks without blocking the main thread.
+
+// console.log(1)
+// setTimeout(()=>{
+// console.log(2)
+// },3000)
+// console.log(3)
+
+// // output:-
+// // 1
+// // 3//yaha pr code 3 sec late chalega kyu ki time 3000 matlb 3 sec he toh pehle 3 output hoga phir 2 ayega .
+// // 2
+
+
+// // JavaScript
+// // Sync => execute the code line by line.
+// // JS is sync & single-threaded (one task at one time) by default.
+
+// // console.log(1);
+// // let start = Date.now();
+// // while (Date.now() - start < 3000) {
+// // }
+// // console.log(3);
+
+// // Async => allows JS to start time-consuming tasks without blocking the main thread.
+// // 
+// console.log("Program Started");
+
+// setTimeout(() => {
+//   console.log("Task Completed");
+// }, 3000);
+
+// console.log("Program Ended");
+
+
+// // Q1. Write a program that prints "Start", then uses a while loop to block execution for 5 seconds, and finally prints "End".
+// console.log("Start");
+
 // let start = Date.now();
 // while (Date.now() - start < 5000) {
-//   if (Date.now() - start == 5000) {
-//     console.log("Step-2");
-//   }
+//   // 5 seconds (5000 ms) tak main thread block rahega
 // }
-// console.log("step-3");
-// Q2. Write a program using a for loop that prints numbers from 1 to 10. Observe whether the statement after the loop executes before or after all iterations are completed.
 
-for (let i = 1; i <= 10; i++) {
-  console.log(i);
-}
+// console.log("End");
 
-console.log("Loop finished!");
+// // Sync => functions, loops;
+// // Async => setTimeout, setInterval, Promises, Async-Await, fetch
 
+// console.log("A")
 
+// setTimeout(()=>{
+//   console.log("B")
+// },2000)
+// console.log("c")
 
-console.log("Program Started");
+// setTimeout(()=>{
+//   console.log("D")
+// },1000);
 
-setTimeout(() => {
-  console.log("Task Completed");
-}, 3000);
+// console.log("E")
+// //A--C--E---D---B
 
-console.log("Program Ended");
-
-// Sync => execute the code line by line.
-// JS is sync & single-threaded (one task at one time) by default.
-
-console.log("Program Started");
-
-setTimeout(() => {
-  console.log("Task Completed");
-}, 3000);
-
-console.log("Program Ended");
-
-// output:-
-// Program Started
-// Program Ended
-// Task Completed
-
-// Async => allows JS to start time-consuming tasks without blocking the main thread.
-
-console.log(1)
-setTimeout(()=>{
-console.log(2)
-},3000)
-console.log(3)
-
-// output:-
-// 1
-// 3//yaha pr code 3 sec late chalega kyu ki time 3000 matlb 3 sec he toh pehle 3 output hoga phir 2 ayega .
-// 2
+// console.log("program started");
+// setTimeout(() => {
+//   console.log("Task Completed");
+// }, 0);
+// console.log("Program Ended");
 
 
-// JavaScript
-// Sync => execute the code line by line.
-// JS is sync & single-threaded (one task at one time) by default.
+// // Write a simple program using setTimeout() to simulate fetching student details after 3 seconds. Print "Loading student details..." immediately and display "Student details received" after the delay.
+// console.log("Loading student details...");
 
-// console.log(1);
-// let start = Date.now();
-// while (Date.now() - start < 3000) {
-// }
-// console.log(3);
-
-// Async => allows JS to start time-consuming tasks without blocking the main thread.
-// 
-console.log("Program Started");
-
-setTimeout(() => {
-  console.log("Task Completed");
-}, 3000);
-
-console.log("Program Ended");
+// setTimeout(() => {
+//   console.log("Student details received");
+// }, 3000);
 
 
-// Q1. Write a program that prints "Start", then uses a while loop to block execution for 5 seconds, and finally prints "End".
-console.log("Start");
+// // A. setTimeout()
+// // Executes a callback function after a specified delay.
+// setTimeout(() => {
+//   console.log("Hello Students");
+// }, 2000);
 
-let start = Date.now();
-while (Date.now() - start < 5000) {
-  // 5 seconds (5000 ms) tak main thread block rahega
-}
+// setInterval(()=>{
+//   console.log("Hii..!!")
+// },3000)
+// console.log("Pratham ")
 
-console.log("End");
-
-// Sync => functions, loops;
-// Async => setTimeout, setInterval, Promises, Async-Await, fetch
-
-console.log("A")
-
-setTimeout(()=>{
-  console.log("B")
-},2000)
-console.log("c")
-
-setTimeout(()=>{
-  console.log("D")
-},1000);
-
-console.log("E")
-//A--C--E---D---B
-
-console.log("program started");
-setTimeout(() => {
-  console.log("Task Completed");
-}, 0);
-console.log("Program Ended");
+// // output:-
+// // Pratham
+// // Hii..!! 
+// // Hii..!! 
+// // Hii..!! 
+// // Hii..!! 
+// // Hii..!! 
+// // Hii..!! 2sec Complete hone tak chalega 
 
 
-// Write a simple program using setTimeout() to simulate fetching student details after 3 seconds. Print "Loading student details..." immediately and display "Student details received" after the delay.
-console.log("Loading student details...");
-
-setTimeout(() => {
-  console.log("Student details received");
-}, 3000);
+// // Create a digital timer using setInterval() that starts counting from 1, displays the count automatically when the count reaches 10 using clearInterval().
 
 
-// A. setTimeout()
-// Executes a callback function after a specified delay.
-setTimeout(() => {
-  console.log("Hello Students");
-}, 2000);
-
-setInterval(()=>{
-  console.log("Hii..!!")
-},3000)
-console.log("Pratham ")
-
-// output:-
-// Pratham
-// Hii..!! 
-// Hii..!! 
-// Hii..!! 
-// Hii..!! 
-// Hii..!! 
-// Hii..!! 2sec Complete hone tak chalega 
-
-
-// Create a digital timer using setInterval() that starts counting from 1, displays the count automatically when the count reaches 10 using clearInterval().
-
-
-let count = 1;
-const timer = setInterval(() => {
-  console.log(count);
-
-  if (count === 10) {
-    clearInterval(timer);
-  }
-
-  count++;
-}, 1000);
-
-
-// let count = 10;
+// let count = 1;
 // const timer = setInterval(() => {
 //   console.log(count);
 
-//   if (count === 0) {
+//   if (count === 10) {
 //     clearInterval(timer);
 //   }
 
-//   count--;
+//   count++;
 // }, 1000);
 
-setTimeout(() => {
-  console.log("Exam Starts Now");
-}, 4000);
+
+// // let count = 10;
+// // const timer = setInterval(() => {
+// //   console.log(count);
+
+// //   if (count === 0) {
+// //     clearInterval(timer);
+// //   }
+
+// //   count--;
+// // }, 1000);
+
+// setTimeout(() => {
+//   console.log("Exam Starts Now");
+// }, 4000);
 
 
 
-const marks = [78, 28, 92, 35, 19, 64, 85, 41, 33, 56];
+// const marks = [78, 28, 92, 35, 19, 64, 85, 41, 33, 56];
 
-const avg = marks.reduce((a, b) => a + b, 0) / marks.length;
-const pass = marks.filter(m => m >= 35).length;
-const fail = marks.length - pass;
-const aboveAvg = marks.filter(m => m > avg);
+// const avg = marks.reduce((a, b) => a + b, 0) / marks.length;
+// const pass = marks.filter(m => m >= 35).length;
+// const fail = marks.length - pass;
+// const aboveAvg = marks.filter(m => m > avg);
 
-console.log({ pass, fail, avg, aboveAvg });
+// console.log({ pass, fail, avg, aboveAvg });
 
 
-let fizz = 0, buzz = 0, fizzbuzz = 0;
+// let fizz = 0, buzz = 0, fizzbuzz = 0;
 
-for (let i = 1; i <= 100; i++) {
-  if (i % 15 === 0) {
-    console.log("FizzBuzz");
-    fizzbuzz++;
-  } else if (i % 3 === 0) {
-    console.log("Fizz");
-    fizz++;
-  } else if (i % 5 === 0) {
-    console.log("Buzz");
-    buzz++;
-  } else {
-    console.log(i);
-  }
-}
+// for (let i = 1; i <= 100; i++) {
+//   if (i % 15 === 0) {
+//     console.log("FizzBuzz");
+//     fizzbuzz++;
+//   } else if (i % 3 === 0) {
+//     console.log("Fizz");
+//     fizz++;
+//   } else if (i % 5 === 0) {
+//     console.log("Buzz");
+//     buzz++;
+//   } else {
+//     console.log(i);
+//   }
+// }
 
-console.log({ fizz, buzz, fizzbuzz });
+// console.log({ fizz, buzz, fizzbuzz });
 
-let u = 550;
-let bill = 50 + Math.min(u, 100) * 4 + Math.max(0, Math.min(u - 100, 100)) * 6 + Math.max(0, u - 200) * 8;
-console.log(bill); // 3850
+// let u = 550;
+// let bill = 50 + Math.min(u, 100) * 4 + Math.max(0, Math.min(u - 100, 100)) * 6 + Math.max(0, u - 200) * 8;
+// console.log(bill); // 3850
 
 // callback => It is a func which passed as an argument to another function;
 
@@ -229,3 +229,18 @@ function afterGreet() {
 }
 
 greet("Ayush", afterGreet); // afterGreet is cb func
+
+
+// Create a function called processName that takes a name and a callback.Create
+// Print a greeting and then callback.
+// Pass a callback that print "Welcome"
+function processName(name, callback) {
+    console.log("Hello, " + name + "!");
+    callback();
+}
+
+function showWelcome() {
+    console.log("Welcome!");
+}
+
+processName("Pratham", showWelcome);
