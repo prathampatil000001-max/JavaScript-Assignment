@@ -367,3 +367,10 @@ console.log(calculate(5, 3, subtraction));  // 15
 // 2. Async - Await;
 
 // What is a Promise?=> It is a object in JS that given a value in future;
+
+//3.stages of promise=>
+  //Pending ,fullfill(sucess!!),Reject
+
+// How to create a promise in JS=>
+
+new Promise(func
