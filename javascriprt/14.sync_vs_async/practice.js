@@ -288,30 +288,3 @@ const evens = nums.filter((ele) => ele % 2 === 0);
 
 console.log(evens); // [2, 4, 6]
 
-import { useReducer } from "react";
-
-function counterReducer(state, action) {
-  switch (action.type) {
-    case "INC":
-      return { count: state.count + 1 };
-    case "DEC":
-      return { count: state.count - 1 };
-    case "RESET":
-      return { count: 0 };
-    default:
-      return state;
-  }
-}
-
-export default function Counter() {
-  const [state, dispatch] = useReducer(counterReducer, { count: 0 });
-
-  return (
-    <div>
-      <p>Count: {state.count}</p>
-      <button onClick={() => dispatch({ type: "INC" })}>+</button>
-      <button onClick={() => dispatch({ type: "DEC" })}>-</button>
-      <button onClick={() => dispatch({ type: "RESET" })}>Reset</button>
-    </div>
-  );
-}
