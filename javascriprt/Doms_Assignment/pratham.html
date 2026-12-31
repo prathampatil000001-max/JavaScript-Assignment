@@ -1,0 +1,33 @@
+<html>
+<body>
+    <input type="text" id="movie" placeholder="Movie name">
+    <button onclick="addMovie()">Add Movie</button>
+
+    <ul id="result"></ul>
+
+    <script>
+        function addMovie() {
+            let movie = document.getElementById("movie").value;
+
+            let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+           if (movie.trim() === "") return;
+
+            movies.push(movie);
+
+            localStorage.setItem("movies", JSON.stringify(movies));
+
+            showMovies();
+        }
+
+        function showMovies() {
+            let movies = JSON.parse(localStorage.getItem("movies")) || [];
+
+                document.getElementById("result").innerHTML =
+                movies.map(m => `<li>${m}</li>`).join(" ");
+        }
+
+        showMovies();
+    </script>
+</body>
+</html>
