@@ -267,3 +267,23 @@ function processName(name, callback){
 processName("Aniket", function(){
     console.log("Welcome!")
 })
+
+// Types of Callbacks=>
+
+//1. Sync Callback => The callback which executes immediately or almost immediately
+//is called Sync Cb;
+
+//example => forEach, map ,filter ,useReducer;
+[1,2,3,4].forEach(function(ele){
+  console.log(ele**2)
+})
+
+// const nums = [1, 2, 3, 4];
+// const squares = nums.map((ele) => ele ** 2);
+
+// console.log(squares); // [1, 4, 9, 16]
+
+const nums = [1, 2, 3, 4, 5, 6];
+const evens = nums.filter((ele) => ele % 2 === 0);
+
+console.log(evens); // [2, 4, 6]
