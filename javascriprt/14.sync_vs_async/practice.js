@@ -476,6 +476,9 @@ new Promise((resolve) => {
     console.log(err);
   });//
 
+
+// Write a Promise that resolves successfully, then throw an error inside the first .then(). Catch the error and print "Oops! Something went wrong."
+  
   new Promise((resolve) => {
   resolve("Step 1 complete");
 })
