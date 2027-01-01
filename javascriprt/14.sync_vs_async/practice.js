@@ -475,3 +475,14 @@ new Promise((resolve) => {
   .catch((err) => {
     console.log(err);
   });//
+
+  new Promise((resolve) => {
+  resolve("Step 1 complete");
+})
+  .then((res) => {
+    console.log(res);
+    throw new Error("Something went wrong!");
+  })
+  .catch((err) => {
+    console.log("Oops! Something went wrong.");
+  });
