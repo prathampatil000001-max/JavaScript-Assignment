@@ -384,14 +384,94 @@ new Promise(function(resolve, reject){
 
 // Example =>
 
+// let orderFood = new Promise((resolve, reject) => {
+//   setTimeout(() => {
+//     let isFoodPrepared = true;
+//     if (isFoodPrepared) {
+//       resolve("Your Pizza is READY!!!");
+//     } else {
+//       reject("Pizza is not prepared");
+//     }
+//   }, 3000);
+// });
+// console.log(orderFood)
+
 let orderFood = new Promise((resolve, reject) => {
   setTimeout(() => {
     let isFoodPrepared = true;
+
     if (isFoodPrepared) {
-      resolve("Your Pizza is READY!!!");
+      resolve("Food is ready!!!");
     } else {
-      reject("Pizza is not prepared");
+      reject("Food order is denied from Restaurant");
     }
-  }, 3000);
+  }, 1500);
 });
-console.log(orderFood)
+
+orderFood
+  .then((message) => {
+    console.log(message);
+  })
+  .catch((error) => {
+    console.error(error);
+  });
+
+
+
+  // Create a Promise that resolves with your name after 1 second. (Just write the Promise - you don't need to use it yet.)
+  let myNamePromise = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    resolve("Pratham");
+  }, 1000);
+});
+
+
+let fetchData = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    let isdataAvailable = true;
+
+    if (isdataAvailable) {
+      resolve("Data Fetched Successfully!!!");
+    } else {
+      reject("Error: Something went wrong on server side!!!");
+    }
+  }, 2000);
+});
+
+fetchData
+  .then((result) => {
+    console.log(result);
+  })
+  .catch((error) => {
+    console.error(error);
+  });
+
+
+  // Take the orderFood Promise above and add a .then() that prints "Enjoy your meal!" after the success message.
+  orderFood
+  .then((message) => {
+    console.log(message);
+    return message;
+  })
+  .then(() => {
+    console.log("Enjoy your meal!");
+  })
+  .catch((error) => {
+    console.error(error);
+  });
+
+  // 4. Promise Chaining => Connect multiple .then functions;
+
+new Promise((resolve) => {
+  resolve("Promise is Resolved!!");
+})
+  .then((res) => {
+    console.log(res);
+    return res.toUpperCase();
+  })
+  .then((res) => {
+    console.log(res);
+  })
+  .catch((err) => {
+    console.log(err);
+  });
