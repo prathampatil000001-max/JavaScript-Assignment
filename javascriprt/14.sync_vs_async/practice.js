@@ -491,7 +491,7 @@ new Promise((resolve) => {
   });
 
 
-  let p1 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 1") }, 3000));
+let p1 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 1") }, 3000));
 let p2 = new Promise((reject) => setTimeout(() => { reject("Failed promise 2") }, 2000));
 let p3 = new Promise((reject) => setTimeout(() => { reject("Failed promise 3") }, 2000));
 let p4 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 4") }, 1000));
@@ -499,3 +499,9 @@ let p4 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 4
 Promise.all([p1, p2, p3, p4])
   .then(res => console.log(res))
   .catch(err => console.log(err));
+
+
+let p1 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 1") }, 3000));
+let p2 = new Promise((reject) => setTimeout(() => { reject("Failed promise 2") }, 2000));
+let p3 = new Promise((reject) => setTimeout(() => { reject("Failed promise 3") }, 2000));
+let p4 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 4") }, 1000));
