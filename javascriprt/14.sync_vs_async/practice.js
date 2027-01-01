@@ -501,7 +501,36 @@ Promise.all([p1, p2, p3, p4])
   .catch(err => console.log(err));
 
 
-let p1 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 1") }, 3000));
-let p2 = new Promise((reject) => setTimeout(() => { reject("Failed promise 2") }, 2000));
-let p3 = new Promise((reject) => setTimeout(() => { reject("Failed promise 3") }, 2000));
-let p4 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 4") }, 1000));
+let t1 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 1") }, 3000));
+let t2 = new Promise((reject) => setTimeout(() => { reject("Failed promise 2") }, 2000));
+let t3 = new Promise((reject) => setTimeout(() => { reject("Failed promise 3") }, 500));
+let t4 = new Promise((resolve) => setTimeout(() => { resolve("Succeded promise 4") }, 1000));
+
+Promise.race([t1, t2, t3, t4])
+  .then(res => console.log(res))
+  .catch(err => console.log(err));
+
+
+  const fail1 = Promise.reject("Error 1");
+const success = new Promise(resolve => setTimeout(() => resolve("I won!"), 800));
+const fail2 = Promise.reject("Error 2");
+
+Promise.any([fail1, success, fail2])
+  .then(result => console.log(result))     // "I won!"
+  .catch(err => console.log("All failed"));
+
+
+
+const s1 = Promise.resolve("Success");
+const s2 = Promise.reject("Failed");
+const s3 = Promise.resolve("Also success");
+
+Promise.allSettled([s1, s2, s3])
+  .then(results => console.log(results));
+/* Output:
+[
+  { status: "fulfilled", value: "Success" },
+  { status: "rejected", reason: "Failed" },
+  { status: "fulfilled", value: "Also success" }
+]
+*/
